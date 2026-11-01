@@ -7,22 +7,27 @@ import { AdminNavLink } from "@/components/admin/admin-nav-link";
 import { BrandMark } from "@/components/brand/brand-mark";
 import {
   Users, CalendarDays, ChartNoAxesCombined,
-  Clock3, Newspaper, Settings, Hammer, ShieldCheck, LockKeyhole,
+  Hammer, ShieldCheck, LockKeyhole,
 } from "lucide-react";
 
 const ACTIVE_NAV = [
   { href: "/admin/dashboard", label: "Overview", iconName: "overview" },
   { href: "/admin/projects", label: "Projects", iconName: "projects" },
   { href: "/admin/enquiries", label: "Enquiries", iconName: "enquiries" },
+  { href: "/admin/followups", label: "Follow-ups", iconName: "followups" },
+  { href: "/admin/notifications", label: "Notifications", iconName: "notifications" },
+  { href: "/admin/analytics", label: "Analytics", iconName: "analytics" },
+  { href: "/admin/settings", label: "Settings", iconName: "settings" },
+  { href: "/admin/journal", label: "Journal", iconName: "enquiries" },
 ] as const;
 const LATER_NAV = [
   { label: "Construction services", icon: Hammer },
   { label: "Customers", icon: Users },
   { label: "Site visits", icon: CalendarDays },
   { label: "Sales pipeline", icon: ChartNoAxesCombined },
-  { label: "Follow-ups", icon: Clock3 },
-  { label: "Journal CMS", icon: Newspaper },
-  { label: "Settings", icon: Settings },
+
+
+
 ];
 
 async function ProtectedAdminShell({ children }: { children: React.ReactNode }) {
@@ -34,7 +39,7 @@ async function ProtectedAdminShell({ children }: { children: React.ReactNode }) 
       <aside className="relative z-20 flex w-full shrink-0 flex-col border-b border-[#dce7d5] bg-[#f8f9f2] md:sticky md:top-0 md:h-screen md:w-[258px] md:border-b-0 md:border-r">
         <div className="flex items-center justify-between border-b border-[#dce7d5] px-5 py-5 sm:px-6 md:block md:px-6 md:py-7">
           <BrandMark href="/admin/dashboard" />
-          <div className="mt-3 hidden items-center gap-2 md:flex"><ShieldCheck size={13} className="text-[#2b8a45]" /><span className="text-[9px] font-bold uppercase tracking-[.2em] text-[#596b5d]">Private workspace</span></div>
+          <div className="mt-3 hidden items-center gap-2 md:flex"><ShieldCheck size={13} className="text-[#246b37]" /><span className="text-[9px] font-bold uppercase tracking-[.2em] text-[#596b5d]">Private workspace</span></div>
           <Link href="/" className="text-[10px] font-semibold text-[#8a8175] underline decoration-[#2b8a45]/50 underline-offset-4 transition hover:text-[#174f35] md:hidden">View site ↗</Link>
         </div>
 
@@ -62,7 +67,7 @@ async function ProtectedAdminShell({ children }: { children: React.ReactNode }) 
 
       <div className="flex min-h-screen min-w-0 flex-1 flex-col">
         <header className="sticky top-0 z-10 flex h-[68px] shrink-0 items-center justify-between gap-4 border-b border-[#dce7d5] bg-[#f8f9f2]/90 px-5 backdrop-blur-xl sm:px-8 lg:px-10">
-          <div className="min-w-0"><p className="editorial-kicker text-[#2b8a45]">Viruksham / Admin</p><h2 className="mt-1 truncate text-sm font-semibold text-[#174f35]">Management workspace</h2></div>
+          <div className="min-w-0"><p className="editorial-kicker text-[#246b37]">Viruksham / Admin</p><h2 className="mt-1 truncate text-sm font-semibold text-[#174f35]">Management workspace</h2></div>
           <div className="flex items-center gap-3"><span className="hidden items-center gap-2 text-[10px] font-semibold uppercase tracking-[.12em] text-[#6d7768] sm:inline-flex"><span className="h-1.5 w-1.5 rounded-full bg-[#4c8a5c]" /> Session verified</span><span className="hidden h-5 w-px bg-[#ded7cb] sm:block" /><AdminSignOutButton /></div>
         </header>
         <main className="min-w-0 flex-1 p-4 sm:p-6 lg:p-9 xl:p-10">

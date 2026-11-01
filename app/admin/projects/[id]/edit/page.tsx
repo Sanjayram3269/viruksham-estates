@@ -1,5 +1,6 @@
 "use client";
 
+import { ProjectMediaEditor } from "@/components/admin/project-media-editor";
 import React, { useState, useEffect } from "react";
 import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
@@ -398,6 +399,7 @@ export default function AdminProjectEditPage() {
                 </Button>
               </div>
             </form>
+            <ProjectMediaEditor projectId={projectId}/>
           </Container>
         </Section>
       )}

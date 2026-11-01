@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { createClient } from "@/lib/supabase/server";
 import { getAdminUser } from "@/lib/auth/admin";
 
-const ENQUIRY_STATUSES = ["NEW", "IN_REVIEW", "CONTACTED", "CONVERTED", "ARCHIVED"] as const;
+const ENQUIRY_STATUSES = ["NEW", "IN_REVIEW", "CONTACTED", "FOLLOW_UP", "QUALIFIED", "CONVERTED", "CLOSED", "NOT_INTERESTED", "ARCHIVED"] as const;
 type EnquiryStatus = (typeof ENQUIRY_STATUSES)[number];
 
 export async function GET() {
@@ -44,33 +44,17 @@ export async function PATCH(request: NextRequest) {
     const supabase = await createClient();
     const { data: current, error: currentError } = await supabase
       .from("enquiries")
-      .select("id,status")
+      .select("id,status,priority,assigned_to")
       .eq("id", record.id.trim())
       .single();
     if (currentError || !current) return NextResponse.json({ error: "Enquiry could not be found." }, { status: 404 });
 
     const nextStatus = record.status as EnquiryStatus;
-    const { data, error } = await supabase
-      .from("enquiries")
-      .update({ status: nextStatus })
-      .eq("id", record.id.trim())
-      .select("id,status")
-      .single();
-    if (error || !data) return NextResponse.json({ error: "Enquiry status could not be updated." }, { status: 400 });
-
-    const { data: { user } } = await supabase.auth.getUser();
-    const { error: auditError } = await supabase.from("activity_logs").insert({
-      actor_id: user?.id ?? null,
-      action: "ENQUIRY_STATUS_CHANGED",
-      target_table: "enquiries",
-      target_id: data.id,
-      metadata: { from: current.status, to: data.status },
+    const { data, error } = await supabase.rpc("update_enquiry", {
+      enquiry_id: record.id.trim(), next_status: nextStatus,
+      next_priority: current.priority || "NORMAL", next_assignee: current.assigned_to || null,
     });
-    if (auditError) {
-      // The status is already saved. Tell the client so it can refresh, while
-      // avoiding an unsafe attempt to update/delete the append-only log.
-      return NextResponse.json({ enquiry: data, warning: "Status saved, but the audit event could not be recorded. Please review database permissions." });
-    }
+    if (error || !data) return NextResponse.json({ error: "Status could not be saved. Check the permitted transition and operations migration." }, { status: 400 });
 
     return NextResponse.json({ enquiry: data });
   } catch {

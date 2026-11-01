@@ -2,6 +2,9 @@ import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { createClient } from "@/lib/supabase/server";
 import { getAdminUser } from "@/lib/auth/admin";
+import { createHash } from "node:crypto";
+import { revalidateTag } from "next/cache";
+import { projectPayload } from "@/lib/validations/project";
 
 export async function GET(_request: NextRequest) {
   void _request;
@@ -28,7 +31,7 @@ export async function GET(_request: NextRequest) {
       );
     }
 
-    return NextResponse.json({ projects: data });
+    return NextResponse.json({ projects: data, ...(process.env.APP_INTEGRATION_TEST_MODE === "true" ? { integrationTestTarget: createHash("sha256").update(process.env.NEXT_PUBLIC_SUPABASE_URL || "").digest("hex") } : {}) });
   } catch {
     return NextResponse.json(
       { error: "Failed to fetch projects" },
@@ -114,6 +117,9 @@ export async function POST(request: NextRequest) {
       );
     }
 
+    const validation = projectPayload.safeParse(body);
+    if (!validation.success) return NextResponse.json({ error: validation.error.issues[0]?.message || "Invalid project details." }, { status: 400 });
+
     const title = body.title;
     if (typeof title !== "string" || title.trim().length === 0) {
       return NextResponse.json(
@@ -186,6 +192,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
+    revalidateTag("public-content", { expire: 0 });
     return NextResponse.json({ project: data }, { status: 201 });
   } catch {
     return NextResponse.json(
@@ -267,6 +274,7 @@ export async function DELETE(request: NextRequest) {
       );
     }
 
+    revalidateTag("public-content", { expire: 0 });
     return NextResponse.json({ success: true });
   } catch {
     return NextResponse.json(
@@ -313,6 +321,9 @@ export async function PUT(request: NextRequest) {
         { status: 400 }
       );
     }
+
+    const validation = projectPayload.safeParse(body);
+    if (!validation.success) return NextResponse.json({ error: validation.error.issues[0]?.message || "Invalid project details." }, { status: 400 });
 
     const title = body.title;
     const slugCandidate = normalizeSlug(body.slug);
@@ -384,6 +395,7 @@ export async function PUT(request: NextRequest) {
       );
     }
 
+    revalidateTag("public-content", { expire: 0 });
     return NextResponse.json({ project: data });
   } catch {
     return NextResponse.json(
