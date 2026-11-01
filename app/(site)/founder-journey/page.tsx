@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight, Compass, Landmark, BriefcaseBusiness, Scale, Users, Building2, Sprout } from "lucide-react";
 import { Container } from "@/components/ui/container";
@@ -55,7 +56,7 @@ export default function FounderJourneyPage() {
                     <div className={reverse ? "md:order-2" : ""}>
                       <div className="group relative overflow-hidden rounded-2xl bg-[#dedfd4] shadow-[0_20px_55px_rgba(22,45,31,.12)]">
                         <div className="aspect-[5/3] overflow-hidden">
-                          <img src={item.image} alt={item.imageAlt} loading="lazy" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
+                          <Image width={1400} height={1000} sizes="(max-width: 768px) 100vw, 50vw" src={item.image} alt={item.imageAlt} loading="lazy" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
                         </div>
                         <div className="absolute inset-0 bg-gradient-to-t from-[#10271d]/65 via-transparent to-transparent" />
                         <div className="absolute bottom-5 left-5 flex items-center gap-3 text-white"><span className="rounded-full border border-white/35 bg-[#10271d]/55 px-4 py-2 text-sm font-extrabold backdrop-blur">{item.year}</span><span className="text-xs font-bold uppercase tracking-[.14em]">{item.tag}</span></div>

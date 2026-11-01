@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Container } from "@/components/ui/container";
 import { PublishedProjectGrid } from "@/components/projects/published-project-grid";
 import { createClient } from "@/lib/supabase/server";
-import { PROJECT_CATALOG } from "@/components/projects/catalog";
+
 
 export const metadata = {
   title: "Our Projects | Viruksham Estates",
@@ -18,9 +18,7 @@ export default async function ProjectsPage() {
     .eq("is_published", true)
     .order("display_order", { ascending: true });
 
-  const databaseProjects = data ?? [];
-  const databaseSlugs = new Set(databaseProjects.map((project) => project.slug));
-  const projects = [...databaseProjects, ...PROJECT_CATALOG.filter((project) => !databaseSlugs.has(project.slug))];
+  const projects = data ?? [];
 
   return (
     <div className="min-h-screen bg-[#f8f9f2]">

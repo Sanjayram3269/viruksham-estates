@@ -7,7 +7,7 @@ import { Eyebrow } from "@/components/ui/eyebrow";
 import { ProjectMedia } from "@/components/projects/project-media";
 import { EnquiryForm } from "@/components/forms/enquiry-form";
 import { createClient } from "@/lib/supabase/server";
-import { getCatalogProject } from "@/components/projects/catalog";
+
 
 interface ProjectDetailPageProps {
   params: Promise<{ slug: string }>;
@@ -31,7 +31,7 @@ export default async function ProjectDetailPage({ params }: ProjectDetailPagePro
     .eq("is_published", true)
     .single();
 
-  const project = data ?? getCatalogProject(slug);
+  const project = data;
   if (!project) notFound();
   const highlights = Array.isArray(project.highlights) ? project.highlights.filter((item: unknown): item is string => typeof item === "string") : [];
   const amenities = Array.isArray(project.amenities) ? project.amenities.filter((item: unknown): item is string => typeof item === "string") : [];

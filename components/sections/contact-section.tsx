@@ -1,3 +1,4 @@
+import Image from "next/image";
 import React from "react";
 import Link from "next/link";
 import { ArrowUpRight, Clock3, Mail, MapPin, MessageCircle } from "lucide-react";
@@ -5,17 +6,20 @@ import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
 import { Eyebrow } from "@/components/ui/eyebrow";
 import { EnquiryForm } from "@/components/forms/enquiry-form";
+import { createClient } from "@/lib/supabase/server";
 
 const officeAddress = "10, Gandhi St, State Bank Of India Colony, Chitlapakkam, Tambaram, Tamil Nadu 600064";
 const mapUrl = "https://www.google.com/maps/search/?api=1&query=10%2C%20Gandhi%20St%2C%20State%20Bank%20Of%20India%20Colony%2C%20Chitlapakkam%2C%20Tambaram%2C%20Tamil%20Nadu%20600064";
 
-export function ContactSection() {
+export async function ContactSection() {
+  const supabase = await createClient();
+  const { data: projects } = await supabase.from("projects").select("title,slug").eq("is_published", true).order("display_order");
   return (
     <div className="bg-[#f8f9f2]">
       <section className="relative overflow-hidden border-b border-[#dce7d5] bg-[#edf3e5]">
         <Container className="relative grid gap-10 py-14 sm:py-18 lg:grid-cols-[.85fr_1.15fr] lg:items-end lg:py-20">
           <div><Eyebrow>Get in touch</Eyebrow><h1 className="display-serif mt-5 max-w-2xl text-4xl leading-[1.03] text-[#143e2a] sm:text-5xl lg:text-6xl">The first step is a <span className="italic text-[#2b8a45]">conversation.</span></h1><p className="mt-6 max-w-lg text-sm leading-7 text-[#596b5d] sm:text-base">Tell us what you are looking for. Whether it is a future home, a site visit or a conversation about our work, we will help you find the right next step.</p></div>
-          <div className="relative mx-auto h-[230px] w-full max-w-xl overflow-hidden lg:ml-auto"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85" alt="Contemporary residential architecture and landscaped outdoor space" className="h-full w-full object-cover" loading="lazy" /></div>
+          <div className="relative mx-auto h-[230px] w-full max-w-xl overflow-hidden lg:ml-auto"><Image width={1400} height={1000} sizes="(max-width: 768px) 100vw, 50vw" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85" alt="Contemporary residential architecture and landscaped outdoor space" className="h-full w-full object-cover" loading="lazy" /></div>
         </Container>
       </section>
       <Section className="bg-[#f8f9f2]">
@@ -32,7 +36,7 @@ export function ContactSection() {
             </div>
             <div className="border border-[#d5e1cf] bg-white p-5 shadow-[0_20px_60px_rgba(20,62,42,.08)] sm:p-8 lg:col-span-8 lg:p-10">
               <div className="mb-7 flex items-start justify-between gap-4"><div><p className="editorial-kicker text-[#2b8a45]">Your enquiry</p><h2 className="display-serif mt-2 text-3xl text-[#143e2a]">Tell us a little more.</h2><p className="mt-2 text-sm text-[#718171]">Fields marked required help us respond to your request.</p></div><span className="hidden h-11 w-11 shrink-0 items-center justify-center border border-[#dce7d5] bg-[#f0f6e9] text-[#174f35] sm:flex"><Mail size={18} /></span></div>
-              <EnquiryForm />
+              <EnquiryForm projects={projects || []} />
             </div>
           </div>
         </Container>

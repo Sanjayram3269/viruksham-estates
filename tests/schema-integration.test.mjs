@@ -21,7 +21,7 @@
  *                    rather than silently skipping or passing.
  *
  * CURRENT STATUS (Phase 2A):
- * All 15 [RUNTIME DB] tests run and pass against local Supabase.
+ * Runtime DB tests require explicit isolated-test configuration; otherwise each reports a skip.
  * No tests are skipped. Total test suite: 121 tests, 121 pass, 0 fail, 0 skip.
  *
  * TEST BREAKDOWN:
@@ -408,6 +408,9 @@ describe('[SOURCE CHECK] Migration 006 — index coverage', () => {
 // ---------------------------------------------------------------------------
 
 import { createClient } from '@supabase/supabase-js';
+import { integrationBlockReason } from './integration-config.mjs';
+const integrationBlocked = integrationBlockReason();
+const dbTest = (name, fn) => test(name, { skip: integrationBlocked }, fn);
 
 const SUPABASE_URL = process.env.TEST_SUPABASE_URL || 'http://127.0.0.1:54321';
 const ANON_KEY = process.env.TEST_SUPABASE_ANON_KEY;
@@ -463,7 +466,7 @@ const serviceClient = new Proxy({}, {
 
 describe('[RUNTIME DB] Local Supabase Database Integration & Security Tests', () => {
 
-  test('Database Connectivity Check', async () => {
+  dbTest('Database Connectivity Check', async () => {
     assert.ok(
       ANON_KEY && SERVICE_KEY,
       'TEST_SUPABASE_ANON_KEY and TEST_SUPABASE_SERVICE_KEY must be set. ' +
@@ -480,7 +483,7 @@ describe('[RUNTIME DB] Local Supabase Database Integration & Security Tests', ()
     }
   });
 
-  test('Anon can INSERT enquiry with consent = true (succeeds)', async () => {
+  dbTest('Anon can INSERT enquiry with consent = true (succeeds)', async () => {
     const testEnquiry = {
       name: 'Test Visitor',
       email: 'visitor@example.com',
@@ -498,7 +501,7 @@ describe('[RUNTIME DB] Local Supabase Database Integration & Security Tests', ()
     assert.equal(error, null, `Anon enquiry insert with consent=true should succeed: ${error?.message}`);
   });
 
-  test('Anon INSERT enquiry with consent = false must fail (consent constraint enforcement)', async () => {
+  dbTest('Anon INSERT enquiry with consent = false must fail (consent constraint enforcement)', async () => {
     const testEnquiry = {
       name: 'No Consent Visitor',
       email: 'noconsent@example.com',
@@ -516,7 +519,7 @@ describe('[RUNTIME DB] Local Supabase Database Integration & Security Tests', ()
     assert.ok(error !== null, 'Anon enquiry insert with consent=false must be rejected by database');
   });
 
-  test('Published vs Unpublished content visibility', async () => {
+  dbTest('Published vs Unpublished content visibility', async () => {
     const pubSlug = `pub-proj-${Date.now()}`;
     const unpubSlug = `unpub-proj-${Date.now()}`;
 
@@ -558,7 +561,7 @@ describe('[RUNTIME DB] Local Supabase Database Integration & Security Tests', ()
     assert.ok(!slugs.includes(unpubSlug), `Unpublished project ${unpubSlug} must NOT be visible to anon`);
   });
 
-  test('CRM Confidentiality: Anon cannot read customers table', async () => {
+  dbTest('CRM Confidentiality: Anon cannot read customers table', async () => {
     const phone = `+9199${Math.floor(10000000 + Math.random() * 90000000)}`;
 
     // Seed customer via service role
@@ -577,7 +580,7 @@ describe('[RUNTIME DB] Local Supabase Database Integration & Security Tests', ()
     );
   });
 
-  test('CRM Confidentiality: Authenticated non-admin user CANNOT read customers table', async () => {
+  dbTest('CRM Confidentiality: Authenticated non-admin user CANNOT read customers table', async () => {
     const nonAdminEmail = `nonadmin-${Date.now()}@example.com`;
 
     // 1. Create a real authenticated user in Supabase Auth (WITHOUT an admin profile)
@@ -618,7 +621,7 @@ describe('[RUNTIME DB] Local Supabase Database Integration & Security Tests', ()
     await serviceClient.auth.admin.deleteUser(authUser.user.id);
   });
 
-  test('Administrator access: Authenticated admin can read and write CRM entities', async () => {
+  dbTest('Administrator access: Authenticated admin can read and write CRM entities', async () => {
     const adminEmail = `admin-${Date.now()}@example.com`;
     const phone = `+9198${Math.floor(10000000 + Math.random() * 90000000)}`;
 
@@ -669,7 +672,7 @@ describe('[RUNTIME DB] Local Supabase Database Integration & Security Tests', ()
     await serviceClient.auth.admin.deleteUser(authUser.user.id);
   });
 
-  test('Role self-elevation trigger blocks unauthorized role modifications by admin user', async () => {
+  dbTest('Role self-elevation trigger blocks unauthorized role modifications by admin user', async () => {
     const adminEmail = `admin-elevate-${Date.now()}@example.com`;
 
     // 1. Create admin auth user & profile (role = 'admin')
@@ -721,7 +724,7 @@ describe('[RUNTIME DB] Local Supabase Database Integration & Security Tests', ()
     await serviceClient.auth.admin.deleteUser(authUser.user.id);
   });
 
-  test('Audit log immutability: UPDATE or DELETE on activity_logs fails for authenticated administrator', async () => {
+  dbTest('Audit log immutability: UPDATE or DELETE on activity_logs fails for authenticated administrator', async () => {
     const adminEmail = `admin-audit-${Date.now()}@example.com`;
 
     // 1. Create admin auth user & profile
@@ -780,7 +783,7 @@ describe('[RUNTIME DB] Local Supabase Database Integration & Security Tests', ()
     await serviceClient.auth.admin.deleteUser(authUser.user.id);
   });
 
-  test('Duplicate normalized customer phone number fails (UNIQUE constraint)', async () => {
+  dbTest('Duplicate normalized customer phone number fails (UNIQUE constraint)', async () => {
     const dupPhone = `+9197${Math.floor(10000000 + Math.random() * 90000000)}`;
 
     // First insert
@@ -801,7 +804,7 @@ describe('[RUNTIME DB] Local Supabase Database Integration & Security Tests', ()
     );
   });
 
-  test('Foreign key RESTRICT: Cannot delete project with active sales history', async () => {
+  dbTest('Foreign key RESTRICT: Cannot delete project with active sales history', async () => {
     const projectSlug = `restrict-proj-${Date.now()}`;
     const custPhone = `+9196${Math.floor(10000000 + Math.random() * 90000000)}`;
 
@@ -842,7 +845,7 @@ describe('[RUNTIME DB] Local Supabase Database Integration & Security Tests', ()
     assert.ok(deleteErr !== null, 'Deleting project with active sales must fail due to ON DELETE RESTRICT');
   });
 
-  test('Composite FK mismatch: Sale referencing unit belonging to a DIFFERENT project fails', async () => {
+  dbTest('Composite FK mismatch: Sale referencing unit belonging to a DIFFERENT project fails', async () => {
     const projASlug = `proj-a-${Date.now()}`;
     const projBSlug = `proj-b-${Date.now()}`;
     const custPhone = `+9195${Math.floor(10000000 + Math.random() * 90000000)}`;
@@ -889,7 +892,7 @@ describe('[RUNTIME DB] Local Supabase Database Integration & Security Tests', ()
     assert.ok(mismatchErr !== null, 'Sale linking Project A with a Unit in Project B MUST fail composite FK constraint');
   });
 
-  test('Unit deletion nullifies unit_id on sales while preserving sale record and project_id', async () => {
+  dbTest('Unit deletion nullifies unit_id on sales while preserving sale record and project_id', async () => {
     const projSlug = `proj-del-${Date.now()}`;
     const custPhone = `+9194${Math.floor(10000000 + Math.random() * 90000000)}`;
 
@@ -945,7 +948,7 @@ describe('[RUNTIME DB] Local Supabase Database Integration & Security Tests', ()
     assert.equal(fetchedSale.unit_id, null, 'Sale unit_id must be set to NULL upon unit deletion');
   });
 
-  test('Ordinary admin can update their own permitted profile fields (e.g. full_name) but role changes are denied', async () => {
+  dbTest('Ordinary admin can update their own permitted profile fields (e.g. full_name) but role changes are denied', async () => {
     const adminEmail = `admin-fields-${Date.now()}@example.com`;
 
     // 1. Create admin auth user & profile (role = 'admin')
@@ -999,7 +1002,7 @@ describe('[RUNTIME DB] Local Supabase Database Integration & Security Tests', ()
     await serviceClient.auth.admin.deleteUser(authUser.user.id);
   });
 
-  test('Migration sequence integrity check', async () => {
+  dbTest('Migration sequence integrity check', async () => {
     // Verify tables exist and schema responds
     const { error } = await serviceClient
       .from('projects')

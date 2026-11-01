@@ -4,7 +4,7 @@ import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
 import { ProjectCard } from "@/components/projects/project-card";
 import { createClient } from "@/lib/supabase/server";
-import { PROJECT_CATALOG } from "@/components/projects/catalog";
+
 
 export async function FeaturedProjects() {
   const supabase = await createClient();
@@ -15,7 +15,7 @@ export async function FeaturedProjects() {
     .order("display_order", { ascending: true })
     .limit(3);
 
-  const projects = data?.length ? data : PROJECT_CATALOG.slice(0, 3);
+  const projects = data ?? [];
 
   return (
     <Section className="relative overflow-hidden bg-[#f0ebe1]">

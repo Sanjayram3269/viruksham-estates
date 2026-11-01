@@ -29,7 +29,7 @@ export function PublishedProjectGrid({ projects }: { projects: PublishedProject[
         </label>
         <p className="text-xs text-[#596b5d]">{filtered.length} {filtered.length === 1 ? "project" : "projects"} shown</p>
       </div>
-      <ProjectFilters className="mt-4" onFilterChange={setFilters} />
+      <ProjectFilters className="mt-4" value={filters} onFilterChange={setFilters} />
       {filtered.length ? (
         <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
           {filtered.map((project, index) => <ProjectCard key={project.id} project={project} index={index} />)}

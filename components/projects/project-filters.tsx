@@ -11,6 +11,7 @@ interface ProjectFiltersProps {
     status: ProjectStatus | "ALL";
   }) => void;
   className?: string;
+  value?: { category: ProjectCategory | "ALL"; status: ProjectStatus | "ALL" };
 }
 
 const categories: Array<ProjectCategory | "ALL"> = ["ALL", "RESIDENTIAL", "PLOTS", "CONSTRUCTION", "COMMERCIAL"];
@@ -20,9 +21,11 @@ function label(value: string) {
   return value === "ALL" ? "All projects" : value.replaceAll("_", " ").toLowerCase().replace(/\b\w/g, (letter) => letter.toUpperCase());
 }
 
-export function ProjectFilters({ onFilterChange, className }: ProjectFiltersProps) {
-  const [selectedCategory, setSelectedCategory] = useState<ProjectCategory | "ALL">("ALL");
-  const [selectedStatus, setSelectedStatus] = useState<ProjectStatus | "ALL">("ALL");
+export function ProjectFilters({ onFilterChange, className, value }: ProjectFiltersProps) {
+  const [categoryState, setSelectedCategory] = useState<ProjectCategory | "ALL">("ALL");
+  const [statusState, setSelectedStatus] = useState<ProjectStatus | "ALL">("ALL");
+  const selectedCategory = value?.category ?? categoryState;
+  const selectedStatus = value?.status ?? statusState;
 
   const publish = (category: ProjectCategory | "ALL", status: ProjectStatus | "ALL") => {
     onFilterChange?.({ category, status });

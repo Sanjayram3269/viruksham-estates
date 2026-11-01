@@ -1,3 +1,4 @@
+import Image from "next/image";
 import React from "react";
 import Link from "next/link";
 import { ArrowUpRight, Compass, Leaf } from "lucide-react";
@@ -12,7 +13,7 @@ export function AboutStory() {
         <div className="absolute inset-0 architecture-grid opacity-[0.07]" aria-hidden="true" />
         <Container className="relative grid gap-10 lg:grid-cols-[1fr_.7fr] lg:items-end">
           <div><Eyebrow className="text-[#d7f29b]">Our philosophy</Eyebrow><h1 className="display-serif mt-6 max-w-4xl text-4xl leading-[1.02] text-[#f8f9f2] sm:text-5xl lg:text-7xl">Building spaces rooted in <span className="italic text-[#d7f29b]">trust, permanence</span> and clarity.</h1><p className="mt-7 max-w-xl text-base leading-8 text-white/85 sm:text-lg">We believe the right space does more than meet a need. It creates room for belonging, possibility and a stronger connection to place.</p><Link href="/founder-journey" className="mt-7 inline-flex items-center gap-2 rounded-full border border-white/30 px-5 py-3 text-sm font-bold text-white transition hover:border-[#d7f29b] hover:bg-white/10">Explore the founder’s journey <ArrowUpRight size={16} /></Link></div>
-          <div className="relative mx-auto w-full max-w-lg lg:ml-auto"><div className="absolute -right-3 -top-3 h-full w-full border border-[#a8cf24]/60" /><div className="relative aspect-[4/4.2] overflow-hidden"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85" alt="Warm, carefully considered contemporary living space" className="h-full w-full object-cover" loading="lazy" /></div></div>
+          <div className="relative mx-auto w-full max-w-lg lg:ml-auto"><div className="absolute -right-3 -top-3 h-full w-full border border-[#a8cf24]/60" /><div className="relative aspect-[4/4.2] overflow-hidden"><Image width={1400} height={1000} sizes="(max-width: 768px) 100vw, 50vw" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85" alt="Warm, carefully considered contemporary living space" className="h-full w-full object-cover" loading="lazy" /></div></div>
         </Container>
       </Section>
       <Section className="bg-[#f8f9f2]">

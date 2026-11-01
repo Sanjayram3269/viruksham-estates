@@ -1,3 +1,4 @@
+import Image from "next/image";
 import React from "react";
 import Link from "next/link";
 import { ArrowDownRight, ArrowRight, ArrowUpRight } from "lucide-react";
@@ -39,8 +40,8 @@ export function Hero() {
                 <Link href="/projects" className="group inline-flex min-h-13 items-center justify-center gap-8 rounded-full bg-[#174f35] px-6 py-4 text-sm font-semibold text-[#f8f9f2] shadow-[0_14px_30px_rgba(24,51,39,.16)] transition hover:-translate-y-1 hover:bg-[#284c3a]">
                   Explore our projects <ArrowUpRight size={16} className="transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </Link>
-                <Link href="/about" className="inline-flex min-h-13 items-center justify-center gap-3 rounded-full border border-[#d7d0c4] px-6 py-4 text-sm font-semibold text-[#174f35] transition hover:border-[#174f35] hover:bg-white/60">
-                  The Viruksham story <ArrowRight size={15} />
+                <Link href="/contact" className="inline-flex min-h-13 items-center justify-center gap-3 rounded-full border border-[#d7d0c4] px-6 py-4 text-sm font-semibold text-[#174f35] transition hover:border-[#174f35] hover:bg-white/60">
+                  Start an enquiry <ArrowRight size={15} />
                 </Link>
               </div>
             </HeroFadeIn>
@@ -63,7 +64,7 @@ export function Hero() {
             <div className="relative">
               <div className="absolute -right-3 -top-3 h-full w-full border border-[#2b8a45]/35 sm:-right-5 sm:-top-5" />
               <div className="relative aspect-[4/4.65] overflow-hidden shadow-[0_30px_90px_rgba(24,51,39,.17)] sm:aspect-[4/4.2]">
-                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=90" alt="Contemporary home opening onto a landscaped terrace" className="h-full min-h-[420px] w-full object-cover" fetchPriority="high" />
+                <Image width={1400} height={1000} sizes="(max-width: 768px) 100vw, 50vw" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=90" alt="Contemporary home opening onto a landscaped terrace" className="h-full min-h-[420px] w-full object-cover" fetchPriority="high" />
               </div>
               <div className="float-slow absolute -bottom-6 left-3 max-w-[270px] border border-[#e3dcd1] bg-[#f8f9f2] p-4 shadow-[0_18px_40px_rgba(24,51,39,.12)] sm:-left-8 sm:p-5">
                 <p className="editorial-kicker text-[#2b8a45]">The Viruksham outlook</p>

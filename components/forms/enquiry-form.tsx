@@ -8,9 +8,10 @@ import { CheckCircle2, LoaderCircle, Send } from "lucide-react";
 interface EnquiryFormProps {
   defaultProjectSlug?: string;
   className?: string;
+  projects?: { slug: string; title: string }[];
 }
 
-export function EnquiryForm({ defaultProjectSlug = "", className }: EnquiryFormProps) {
+export function EnquiryForm({ defaultProjectSlug = "", className, projects = [] }: EnquiryFormProps) {
   const [formData, setFormData] = useState<EnquiryFormValues>({
     name: "",
     email: "",
@@ -20,6 +21,7 @@ export function EnquiryForm({ defaultProjectSlug = "", className }: EnquiryFormP
     preferredContact: "EMAIL",
     message: "",
     consent: false,
+    website: "",
   });
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [status, setStatus] = useState<{ kind: "success" | "error"; message: string } | null>(null);
@@ -69,6 +71,8 @@ export function EnquiryForm({ defaultProjectSlug = "", className }: EnquiryFormP
 
   return (
     <form onSubmit={handleSubmit} className={`space-y-5 ${className || ""}`} noValidate>
+      <div className="absolute -left-[10000px]" aria-hidden="true"><label htmlFor="website">Leave this field empty</label><input id="website" name="website" value={formData.website || ""} onChange={handleChange} tabIndex={-1} autoComplete="off" /></div>
+      {defaultProjectSlug ? <p className="text-sm font-semibold">Project interest: {projects.find(project => project.slug === defaultProjectSlug)?.title || defaultProjectSlug.replaceAll("-", " ")}</p> : <div><label htmlFor="projectSlug">Project interest</label><select id="projectSlug" name="projectSlug" value={formData.projectSlug} onChange={handleChange} className={fieldClass}><option value="">General enquiry / help me choose</option>{projects.map(project => <option key={project.slug} value={project.slug}>{project.title}</option>)}</select>{errors.projectSlug && <p role="alert">{errors.projectSlug}</p>}</div>}
       {status && <div role={status.kind === "error" ? "alert" : "status"} className={`flex items-start gap-3 border p-4 text-sm leading-6 ${status.kind === "success" ? "border-[#bcd2bf] bg-[#edf4eb] text-[#28543a]" : "border-[#e5beb4] bg-[#fff1ed] text-[#943e30]"}`}>{status.kind === "success" ? <CheckCircle2 size={18} className="mt-0.5 shrink-0" /> : <Send size={18} className="mt-0.5 shrink-0" />}<span>{status.message}</span></div>}
 
       <div className="grid gap-5 sm:grid-cols-2">
