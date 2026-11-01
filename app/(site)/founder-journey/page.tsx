@@ -1,3 +1,5 @@
+import { pageMetadata } from "@/lib/seo";
+import { Reveal } from "@/components/experience/reveal";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight, Compass, Landmark, BriefcaseBusiness, Scale, Users, Building2, Sprout } from "lucide-react";
@@ -13,10 +15,7 @@ const milestones = [
   { year: "2022", title: "Digital Assets Advisor", tag: "Exploring new asset classes", icon: Compass, body: "The roadmap adds a Digital Assets Advisor chapter in 2022 with the line “Unlock your Potential”. It signals an additional professional interest alongside the earlier chapters.", image: "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&w=1200&q=85", imageAlt: "Abstract digital network and technology concept" },
 ];
 
-export const metadata = {
-  title: "The Founder’s Roadmap | Viruksham Estates",
-  description: "Explore the milestones shown in the founder’s supplied professional roadmap and the values behind the Viruksham Estates story.",
-};
+export const metadata = pageMetadata("The Founder’s Roadmap | Viruksham Estates", "Explore the milestones shown in the supplied founder roadmap, with source and verification notes.", "/founder-journey");
 
 export default function FounderJourneyPage() {
   return (
@@ -51,7 +50,7 @@ export default function FounderJourneyPage() {
                 const Icon = item.icon;
                 const reverse = index % 2 === 1;
                 return (
-                  <article key={item.year} className="relative grid gap-6 pl-12 md:grid-cols-2 md:gap-14 md:pl-0">
+                  <Reveal key={item.year}><article className="relative grid gap-6 pl-12 md:grid-cols-2 md:gap-14 md:pl-0">
                     <span className="absolute left-[8px] top-7 z-10 flex h-6 w-6 items-center justify-center rounded-full border-4 border-[#f8f7f1] bg-[#2b8749] shadow-[0_0_0_1px_#a8c4a4] md:left-1/2 md:-translate-x-1/2" />
                     <div className={reverse ? "md:order-2" : ""}>
                       <div className="group relative overflow-hidden rounded-2xl bg-[#dedfd4] shadow-[0_20px_55px_rgba(22,45,31,.12)]">
@@ -68,7 +67,7 @@ export default function FounderJourneyPage() {
                       <p className="mt-4 text-base font-medium leading-8 text-[#536256]">{item.body}</p>
                       <div className="mt-6 h-px w-20 bg-[#a8cf24]" />
                     </div>
-                  </article>
+                  </article></Reveal>
                 );
               })}
             </div>

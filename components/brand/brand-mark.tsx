@@ -48,7 +48,7 @@ export function BrandMark({ inverse = false, compact = false, href = "/" }: Bran
           <span className="font-serif text-[1.2rem] font-semibold tracking-[-0.045em]" style={{ color: ink }}>
             Viruksham <span className="font-normal">Estates</span>
           </span>
-          <span className="mt-1.5 text-[9px] font-semibold uppercase tracking-[0.28em]" style={{ color: inverse ? "#b7d96a" : leaf }}>
+          <span className="mt-1.5 text-[9px] font-semibold uppercase tracking-[0.28em]" style={{ color: inverse ? "#b7d96a" : "#246b37" }}>
             Spaces with meaning
           </span>
         </span>

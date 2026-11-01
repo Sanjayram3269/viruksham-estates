@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo";
 import { ArrowRight, Building2, Compass, Layers3 } from "lucide-react";
 import Link from "next/link";
 import { Container } from "@/components/ui/container";
@@ -5,10 +6,7 @@ import { PublishedProjectGrid } from "@/components/projects/published-project-gr
 import { createClient } from "@/lib/supabase/server";
 
 
-export const metadata = {
-  title: "Our Projects | Viruksham Estates",
-  description: "Explore considered residential, plotted and commercial developments by Viruksham Estates.",
-};
+export const metadata = pageMetadata("Our Projects | Viruksham Estates", "Explore published residential, plotted and commercial developments by Viruksham Estates.", "/projects");
 
 export default async function ProjectsPage() {
   const supabase = await createClient();
@@ -43,7 +41,7 @@ export default async function ProjectsPage() {
 
       <section className="mx-auto max-w-[1440px] px-5 py-14 sm:px-8 sm:py-18 lg:px-12 lg:py-20">
         <div className="mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-          <div><p className="editorial-kicker text-[#2b8a45]">Selected developments</p><h2 className="display-serif mt-3 text-4xl text-[#174f35] sm:text-5xl">Find your next place.</h2></div>
+          <div><p className="editorial-kicker text-[#246b37]">Selected developments</p><h2 className="display-serif mt-3 text-4xl text-[#174f35] sm:text-5xl">Find your next place.</h2></div>
           <p className="max-w-sm text-sm leading-6 text-[#596b5d]">Browse the projects currently published by our team. Each listing includes the details available at this stage.</p>
         </div>
 
@@ -58,7 +56,7 @@ export default async function ProjectsPage() {
 
       <section className="border-y border-[#dce7d5] bg-[#edf3e5]">
         <Container className="flex flex-col gap-5 py-10 sm:flex-row sm:items-center sm:justify-between sm:py-12">
-          <div><p className="editorial-kicker text-[#2b8a45]">Need a little guidance?</p><h2 className="display-serif mt-2 text-3xl text-[#174f35]">Let’s find the right fit.</h2></div>
+          <div><p className="editorial-kicker text-[#246b37]">Need a little guidance?</p><h2 className="display-serif mt-2 text-3xl text-[#174f35]">Let’s find the right fit.</h2></div>
           <Link href="/contact" className="inline-flex items-center gap-3 self-start rounded-full border border-[#c9c0b3] px-5 py-3.5 text-xs font-semibold text-[#174f35] transition hover:border-[#174f35] hover:bg-white sm:self-auto">Talk to our team <ArrowRight size={15} /></Link>
         </Container>
       </section>

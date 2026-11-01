@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { createServerClient } from '@supabase/ssr';
 import { createClient } from '@supabase/supabase-js';
 import { integrationBlockReason } from './integration-config.mjs';
+import { createHash } from 'node:crypto';
 const base = process.env.TEST_APP_URL;
 const reason = integrationBlockReason() || (!base && 'BLOCKED: TEST_APP_URL must point to the running isolated-test application');
 const apiTest = (name, fn) => test(name, { skip: reason }, fn);
@@ -31,6 +32,7 @@ apiTest('administrator validation and persisted project lifecycle', async(t)=>{
   const cookie=await cookiesFor(process.env.TEST_ADMIN_EMAIL,process.env.TEST_ADMIN_PASSWORD);
   const service=createClient(process.env.TEST_SUPABASE_URL,process.env.TEST_SUPABASE_SERVICE_KEY,{auth:{persistSession:false}});
   const listed=await request('GET',cookie); assert.equal(listed.status,200);
+  assert.equal(listed.body.integrationTestTarget,createHash('sha256').update(process.env.TEST_SUPABASE_URL).digest('hex'),'Start the test app with APP_INTEGRATION_TEST_MODE=true and the same isolated Supabase URL; no write is permitted otherwise');
   const {data: projects,error}=await service.from('projects').select('id'); assert.ifError(error);
   assert.deepEqual(listed.body.projects.map(x=>x.id).sort(),projects.map(x=>x.id).sort(),'Application must use the isolated database');
   assert.equal((await request('POST',cookie,{})).status,400);

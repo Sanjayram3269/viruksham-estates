@@ -12,6 +12,8 @@ export const enquirySchema = z.object({
   consent: z.boolean().refine((val) => val === true, {
     message: "You must consent to be contacted regarding your enquiry",
   }),
+}).superRefine((value, context) => {
+  if (value.enquiryType === "PROJECT" && !value.projectSlug?.trim()) context.addIssue({ code: "custom", path: ["projectSlug"], message: "Select a published project, or choose a general enquiry." });
 });
 
 export type EnquiryFormValues = z.infer<typeof enquirySchema>;

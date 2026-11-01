@@ -24,7 +24,7 @@ export function PublishedProjectGrid({ projects }: { projects: PublishedProject[
     <>
       <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <label className="flex w-full max-w-md items-center gap-3 border border-[#cfe0c6] bg-white px-3.5 py-3">
-          <Search size={15} className="shrink-0 text-[#2b8a45]" />
+          <Search size={15} className="shrink-0 text-[#246b37]" />
           <input value={query} onChange={(event) => setQuery(event.target.value)} aria-label="Search projects" placeholder="Search by project or location…" className="w-full bg-transparent text-sm text-[#174f35] outline-none placeholder:text-[#899889]" />
         </label>
         <p className="text-xs text-[#596b5d]">{filtered.length} {filtered.length === 1 ? "project" : "projects"} shown</p>

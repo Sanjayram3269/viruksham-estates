@@ -12,7 +12,9 @@ export async function POST(request: NextRequest) {
   if (!consumeEnquiryLimit(identity)) return NextResponse.json({ error: "Too many enquiries. Please try again in 15 minutes." }, { status: 429, headers: { "Retry-After": "900" } });
   let body: unknown;
   try {
-    body = await request.json();
+    const text = await request.text();
+    if (Buffer.byteLength(text, "utf8") > 16_384) return NextResponse.json({ error: "Enquiry is too large." }, { status: 413 });
+    body = JSON.parse(text);
   } catch {
     return NextResponse.json({ error: "Please check the form and try again." }, { status: 400 });
   }

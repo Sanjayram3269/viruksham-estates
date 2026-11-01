@@ -33,4 +33,6 @@ export interface Project {
   availability?: string;
   coordinates?: ProjectCoordinates;
   catalogOnly?: boolean;
+  archived_at?: string | null;
+  model_url?: string | null;
 }

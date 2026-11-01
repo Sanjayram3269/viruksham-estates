@@ -17,12 +17,12 @@
  *                      TEST_SUPABASE_ANON_KEY      (required — local anon key)
  *                      TEST_SUPABASE_SERVICE_KEY   (required — local service-role key)
  *                    If TEST_SUPABASE_ANON_KEY or TEST_SUPABASE_SERVICE_KEY are not
- *                    set, the runtime DB suite will fail with a clear connection error
- *                    rather than silently skipping or passing.
+ *                    set, each runtime DB test explicitly skips with a BLOCKED reason
+ *                    rather than producing vacuous passing assertions.
  *
  * CURRENT STATUS (Phase 2A):
  * Runtime DB tests require explicit isolated-test configuration; otherwise each reports a skip.
- * No tests are skipped. Total test suite: 121 tests, 121 pass, 0 fail, 0 skip.
+ * Historical totals are not acceptance evidence. Read the current runner output.
  *
  * TEST BREAKDOWN:
  *   [SOURCE CHECK]  Suites 1–9  — DDL/SQL assertions, no DB
@@ -418,11 +418,10 @@ const SERVICE_KEY = process.env.TEST_SUPABASE_SERVICE_KEY;
 
 // ---------------------------------------------------------------------------
 // Validate that required credentials are configured before attempting DB tests.
-// Fail immediately with a clear message rather than a cryptic undefined-key error.
+// Report missing configuration; individual runtime tests explicitly skip.
 // ---------------------------------------------------------------------------
 if (!ANON_KEY || !SERVICE_KEY) {
-  // Print a descriptive error but still let the test runner manage process exit.
-  // The "Database Connectivity Check" test below will also fail, surfacing this.
+  // Individual runtime cases also include the exact blocked reason in TAP output.
   process.stderr.write(
     '\n[RUNTIME DB] BLOCKED: TEST_SUPABASE_ANON_KEY and TEST_SUPABASE_SERVICE_KEY ' +
     'must be set to run the runtime database test suite.\n' +

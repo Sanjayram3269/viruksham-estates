@@ -1,3 +1,4 @@
+// Historical unapproved inventory reference only. Never merge these records into public database queries.
 import type { Project, ProjectCategory } from "@/types/project";
 
 export type CatalogProject = Project & { catalogOnly: true };

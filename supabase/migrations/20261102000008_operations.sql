@@ -136,8 +136,9 @@ BEGIN
    detail:=jsonb_build_object('from',OLD.status,'to',NEW.status,'priority',NEW.priority,'assigned_to',NEW.assigned_to);
   END IF;
  ELSIF TG_TABLE_NAME='projects' THEN
-  IF TG_OP='UPDATE' AND NEW.is_published IS NOT DISTINCT FROM OLD.is_published AND NEW.status IS NOT DISTINCT FROM OLD.status AND NEW.archived_at IS NOT DISTINCT FROM OLD.archived_at THEN RETURN NEW; END IF;
-  event:=CASE WHEN NEW.is_published AND (TG_OP='INSERT' OR NOT OLD.is_published) THEN 'PROJECT_PUBLISHED' WHEN TG_OP='UPDATE' AND NEW.status IS DISTINCT FROM OLD.status THEN 'PROJECT_STATUS_CHANGED' ELSE 'PROJECT_UPDATED' END;
+  IF TG_OP='UPDATE' AND (to_jsonb(NEW)-'updated_at') IS NOT DISTINCT FROM (to_jsonb(OLD)-'updated_at') THEN RETURN NEW; END IF;
+  event:=CASE WHEN NEW.is_published AND (TG_OP='INSERT' OR NOT OLD.is_published) THEN 'PROJECT_PUBLISHED' WHEN TG_OP='UPDATE' AND NEW.status IS DISTINCT FROM OLD.status THEN 'PROJECT_STATUS_CHANGED' WHEN TG_OP='UPDATE' AND NEW.availability IS DISTINCT FROM OLD.availability THEN 'PROJECT_AVAILABILITY_CHANGED' ELSE 'PROJECT_UPDATED' END;
+  detail:=jsonb_build_object('published',NEW.is_published,'status',NEW.status,'archived_at',NEW.archived_at);
  ELSIF TG_TABLE_NAME='enquiry_notes' THEN event:='NOTE_ADDED';target:=NEW.enquiry_id;
  ELSE event:='FOLLOWUP_'||NEW.status;target:=NEW.enquiry_id;detail:=jsonb_build_object('due_at',NEW.due_at,'task_id',NEW.id,'assigned_to',NEW.assigned_to); END IF;
  INSERT INTO public.activity_logs(actor_id,action,target_table,target_id,metadata) VALUES(auth.uid(),event,TG_TABLE_NAME,target,coalesce(detail,'{}'));

@@ -48,11 +48,11 @@ export function ProjectCard({ project, className, index = 0, featured = false }:
         </div>
       </Link>
       <div className="flex flex-1 flex-col p-5 sm:p-6 lg:p-7">
-        <div className="mb-3 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[.17em] text-[#777267]">
-          <MapPin size={12} className="text-[#2b8a45]" />
+        <div className="mb-3 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[.17em] text-[#625e53]">
+          <MapPin size={12} className="text-[#246b37]" />
           <span>{project.location || "Location details coming soon"}</span>
         </div>
-        <h3 className="display-serif text-[1.8rem] leading-tight text-[#174f35] transition-colors group-hover:text-[#2b8a45] sm:text-[2rem]">
+        <h3 className="display-serif text-[1.8rem] leading-tight text-[#174f35] transition-colors group-hover:text-[#246b37] sm:text-[2rem]">
           <Link href={`/projects/${project.slug}`}>{project.title}</Link>
         </h3>
         {project.subtitle && <p className="mt-2 text-sm font-medium text-[#867c6d]">{project.subtitle}</p>}

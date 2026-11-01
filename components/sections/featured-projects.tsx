@@ -3,19 +3,12 @@ import { ArrowRight, ArrowUpRight, Compass, House, Leaf, Sparkles } from "lucide
 import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
 import { ProjectCard } from "@/components/projects/project-card";
-import { createClient } from "@/lib/supabase/server";
+import { getPublishedProjects } from "@/lib/projects/public";
 
 
 export async function FeaturedProjects() {
-  const supabase = await createClient();
-  const { data } = await supabase
-    .from("projects")
-    .select("*")
-    .eq("is_published", true)
-    .order("display_order", { ascending: true })
-    .limit(3);
-
-  const projects = data ?? [];
+  const { data } = await getPublishedProjects();
+  const projects = (data ?? []).slice(0,3);
 
   return (
     <Section className="relative overflow-hidden bg-[#f0ebe1]">
@@ -24,9 +17,9 @@ export async function FeaturedProjects() {
           <div className="max-w-2xl">
             <div className="mb-5 flex items-center gap-3">
               <span className="h-px w-9 bg-[#2b8a45]" />
-              <span className="editorial-kicker text-[#777267]">A considered collection</span>
+              <span className="editorial-kicker text-[#625e53]">A considered collection</span>
             </div>
-            <h2 className="display-serif text-4xl leading-[1.02] text-[#174f35] sm:text-5xl lg:text-6xl">Places with a <span className="italic text-[#2b8a45]">point of view.</span></h2>
+            <h2 className="display-serif text-4xl leading-[1.02] text-[#174f35] sm:text-5xl lg:text-6xl">Places with a <span className="italic text-[#246b37]">point of view.</span></h2>
             <p className="mt-5 max-w-xl text-sm leading-7 text-[#596b5d] sm:text-base">Discover spaces shaped with care — from thoughtfully planned homes to places that bring people together.</p>
           </div>
           <Link href="/projects" className="group inline-flex w-fit items-center gap-3 border-b border-[#2b8a45]/70 pb-2 text-xs font-bold uppercase tracking-[.14em] text-[#174f35]">
@@ -67,7 +60,7 @@ export async function FeaturedProjects() {
                     <h3 className="display-serif text-2xl text-[#174f35]">{item.title}</h3>
                     <p className="mt-3 min-h-[48px] text-sm leading-6 text-[#596b5d]">{item.text}</p>
                     <div className="mt-6 flex items-center justify-between border-t border-[#dce7d5] pt-4">
-                      <span className="text-[10px] uppercase tracking-[.15em] text-[#918879]">Portfolio preview</span>
+                      <span className="text-[10px] uppercase tracking-[.15em] text-[#675f53]">Portfolio preview</span>
                       <Link href="/projects" aria-label={`Explore ${item.title}`} className="flex h-9 w-9 items-center justify-center rounded-full border border-[#d8d0c4] text-[#174f35] transition hover:border-[#2b8a45] hover:bg-[#2b8a45] hover:text-white"><ArrowUpRight size={15} /></Link>
                     </div>
                   </div>
@@ -77,8 +70,8 @@ export async function FeaturedProjects() {
           </div>
         )}
         <div className="flex flex-col items-start gap-4 border-t border-[#d7cfc2] pt-6 text-xs text-[#596b5d] sm:flex-row sm:items-center sm:justify-between">
-          <p className="flex items-center gap-2"><Sparkles size={14} className="text-[#2b8a45]" /> Original project photography will replace these portfolio previews as assets are supplied.</p>
-          <Link href="/contact" className="font-semibold text-[#174f35] underline decoration-[#2b8a45]/60 underline-offset-4 transition hover:text-[#2b8a45]">Ask about upcoming projects</Link>
+          <p className="flex items-center gap-2"><Sparkles size={14} className="text-[#246b37]" /> Original project photography will replace these portfolio previews as assets are supplied.</p>
+          <Link href="/contact" className="font-semibold text-[#174f35] underline decoration-[#2b8a45]/60 underline-offset-4 transition hover:text-[#246b37]">Ask about upcoming projects</Link>
         </div>
       </Container>
     </Section>

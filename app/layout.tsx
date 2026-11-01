@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { siteOrigin } from "@/lib/seo";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -13,6 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteOrigin() || "http://localhost:3000"),
   title: "Viruksham Estates | Your Trust, Our Commitment",
   description:
     "Viruksham Estates — premium real-estate projects, developments and property solutions.",

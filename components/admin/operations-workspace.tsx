@@ -1,5 +1,5 @@
 "use client";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 
 type Enquiry = {
   id: string;
@@ -128,27 +128,35 @@ export function OperationsWorkspace({
     new Date(Date.now() - 30 * 86400000).toISOString().slice(0, 10),
   );
   const [end, setEnd] = useState(() => new Date().toISOString().slice(0, 10));
+  const activeRequest = useRef<AbortController | null>(null);
   const load = useCallback(
-    () =>
-      fetch(
+    () => {
+      activeRequest.current?.abort();
+      const controller = new AbortController();
+      activeRequest.current = controller;
+      return fetch(
         `/api/admin/operations?view=${view}&start=${start}T00:00:00.000Z&end=${end}T23:59:59.999Z`,
+        { signal: controller.signal },
       )
         .then(async (response) => {
           const body = await response.json();
+          if (controller.signal.aborted) return;
           setError("");
           if (!response.ok) throw new Error(body.error);
           setData(body);
           if (body.preferences) setPreferences(body.preferences);
           if (body.business) setBusiness(body.business);
         })
-        .catch((e) =>
-          setError(e instanceof Error ? e.message : "Workspace unavailable"),
-        )
-        .finally(() => setBusy(false)),
+        .catch((e) => {
+          if (!controller.signal.aborted) setError(e instanceof Error ? e.message : "Workspace unavailable");
+        })
+        .finally(() => { if (!controller.signal.aborted) setBusy(false); });
+    },
     [view, start, end],
   );
   useEffect(() => {
     void load();
+    return () => activeRequest.current?.abort();
   }, [load]);
   async function save(body: Record<string, unknown>) {
     setBusy(true);

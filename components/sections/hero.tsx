@@ -16,14 +16,14 @@ export function Hero() {
             <HeroFadeIn delay={0.1}>
               <div className="mb-8 flex items-center gap-3">
                 <span className="h-px w-10 bg-[#2b8a45]" />
-                <span className="editorial-kicker text-[#6b766b]">Considered living · enduring value</span>
+                <span className="editorial-kicker text-[#596459]">Considered living · enduring value</span>
               </div>
             </HeroFadeIn>
             <HeroFadeIn delay={0.2}>
               <h1 className="display-serif max-w-[760px] text-[clamp(3.5rem,7.4vw,7rem)] leading-[.94] text-[#182e23]">
                 A place to
                 <br />
-                <span className="italic text-[#2b8a45]">belong.</span>
+                <span className="italic text-[#246b37]">belong.</span>
                 <br />
                 A future to
                 <br />
@@ -54,7 +54,7 @@ export function Hero() {
                 </div>
                 <div>
                   <p className="text-xs font-semibold text-[#263c2d]">Every detail has a purpose</p>
-                  <p className="mt-0.5 text-[11px] text-[#777267]">A considered approach to every space.</p>
+                  <p className="mt-0.5 text-[11px] text-[#625e53]">A considered approach to every space.</p>
                 </div>
               </div>
             </HeroFadeIn>
@@ -64,15 +64,15 @@ export function Hero() {
             <div className="relative">
               <div className="absolute -right-3 -top-3 h-full w-full border border-[#2b8a45]/35 sm:-right-5 sm:-top-5" />
               <div className="relative aspect-[4/4.65] overflow-hidden shadow-[0_30px_90px_rgba(24,51,39,.17)] sm:aspect-[4/4.2]">
-                <Image width={1400} height={1000} sizes="(max-width: 768px) 100vw, 50vw" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=90" alt="Contemporary home opening onto a landscaped terrace" className="h-full min-h-[420px] w-full object-cover" fetchPriority="high" />
+                <Image width={1400} height={1000} sizes="(max-width: 768px) 100vw, 50vw" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=90" alt="Contemporary home opening onto a landscaped terrace" className="h-full min-h-[420px] w-full object-cover" fetchPriority="high" /><span className="absolute bottom-3 right-3 bg-[#182320]/85 px-3 py-1.5 text-[10px] text-white">Illustrative imagery</span>
               </div>
               <div className="float-slow absolute -bottom-6 left-3 max-w-[270px] border border-[#e3dcd1] bg-[#f8f9f2] p-4 shadow-[0_18px_40px_rgba(24,51,39,.12)] sm:-left-8 sm:p-5">
-                <p className="editorial-kicker text-[#2b8a45]">The Viruksham outlook</p>
+                <p className="editorial-kicker text-[#246b37]">The Viruksham outlook</p>
                 <p className="display-serif mt-2 text-xl leading-tight text-[#174f35] sm:text-2xl">Designed for the life you imagine.</p>
               </div>
               <div className="absolute -right-2 top-8 hidden -rotate-90 origin-right text-[9px] font-semibold uppercase tracking-[.32em] text-[#174f35]/55 sm:block">Spaces with meaning · Est. with intention</div>
             </div>
-            <a href="#discover" className="mt-12 inline-flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[.22em] text-[#6e7065] transition hover:text-[#2b8a45]">
+            <a href="#discover" className="mt-12 inline-flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[.22em] text-[#6e7065] transition hover:text-[#246b37]">
               Discover the difference <ArrowDownRight size={16} />
             </a>
           </HeroFadeIn>

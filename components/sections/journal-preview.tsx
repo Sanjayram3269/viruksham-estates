@@ -4,9 +4,10 @@ import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { EmptyState } from "@/components/ui/empty-state";
 import { JournalCard } from "@/components/journal/journal-card";
-import { journalPosts } from "@/lib/content";
+import { getJournalPosts } from "@/lib/journal/public";
 
-export function JournalPreview() {
+export async function JournalPreview() {
+  const journalPosts = (await getJournalPosts()).slice(0,3);
   return (
     <Section className="border-t border-[#e7e2d9] bg-[#f2ece4]/30">
       <Container className="space-y-12">
