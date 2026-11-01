@@ -1,3 +1,5 @@
+Current implementation and verification: [acceptance update](docs/execution/ACCEPTANCE_UPDATE.md), [459-ID checklist](docs/IMPLEMENTATION_CHECKLIST.md), [operations runbook](docs/OPERATIONS_RUNBOOK.md). The operations migration is not deployed; use isolated test credentials only. Production release is not yet signed off.
+
 # Viruksham Estates
 
 A refined real-estate portfolio and private administration workspace built with Next.js App Router, React, Tailwind CSS v4, and Supabase.

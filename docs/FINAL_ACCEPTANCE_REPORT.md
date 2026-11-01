@@ -1,3 +1,13 @@
+# Current implementation update — 2 November 2026
+
+Implementation has progressed beyond the original audit. Read the [current acceptance update](execution/ACCEPTANCE_UPDATE.md), [current 459-ID checklist](IMPLEMENTATION_CHECKLIST.md), [latest screenshots](execution/screenshots.html) and [operations runbook](OPERATIONS_RUNBOOK.md).
+
+Current verified results: lint/build succeed; 118 automated passes with 18 explicit external integration skips; 37/37 non-destructive HTTP checks; real 3D interactions and isolated PostgreSQL notification/retry/audit execution. Latest mobile Lighthouse: homepage **95/100/100/100**, contact **80/100/100/100**. Production release remains BLOCKED by the owner-confirmed absence of isolated Supabase access, hosted migration/cron verification, approved public data/domain and deployment.
+
+The original assessment and its evidence are preserved below as historical baseline; its statements about absent 3D/notifications and the build blocker describe the earlier revision, not the current implementation.
+
+---
+
 # Viruksham Estates — final acceptance report
 
 **Assessment date:** 2 November 2026, Asia/Kolkata.  

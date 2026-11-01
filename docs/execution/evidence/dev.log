@@ -1,0 +1,70 @@
+
+> viruksham-estates@0.1.0 dev
+> next dev --port 3000
+
+▲ Next.js 16.4.3 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://10.67.8.154:3000
+- Environments: .env.local
+✓ Ready in 1209ms
+✓ Running next.config.ts took 97ms
+- Experiments (use with caution):
+  ✓ agentFeedback
+
+✓ Generated AGENTS.md for AI agents. Set `agentRules: false` in next.config to disable.
+✓ Generated agent feedback instructions in AGENTS.md. Set `experimental.agentFeedback: false` in next.config to disable.
+  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: "\\\\?\\D:\\viruksham-estates\\node_modules\\next\\dist\\esm\\client\\dev").
+○ Compiling / ...
+ GET / 200 in 8.2s (next.js: 5.5s, proxy.ts: 328ms, application-code: 2.4s)
+[browser] Image with src "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=90" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[browser] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead. (components/experience/architectural-showcase.tsx:97:54)
+ GET / 200 in 526ms (next.js: 214ms, proxy.ts: 29ms, application-code: 283ms)
+✓ Compiled in 161ms
+✓ Compiled in 103ms
+ GET / 200 in 985ms (next.js: 29ms, proxy.ts: 13ms, application-code: 943ms)
+ GET / 200 in 828ms (next.js: 20ms, proxy.ts: 25ms, application-code: 783ms)
+ GET / 200 in 652ms (next.js: 21ms, proxy.ts: 58ms, application-code: 573ms)
+ GET / 200 in 435ms (next.js: 24ms, proxy.ts: 23ms, application-code: 389ms)
+ GET / 200 in 256ms (next.js: 21ms, proxy.ts: 20ms, application-code: 215ms)
+✓ Compiled in 195ms
+ GET / 200 in 496ms (next.js: 75ms, proxy.ts: 17ms, application-code: 403ms)
+ GET / 200 in 238ms (next.js: 23ms, proxy.ts: 26ms, application-code: 188ms)
+✓ Compiled in 148ms
+ GET / 200 in 686ms (next.js: 94ms, proxy.ts: 10ms, application-code: 582ms)
+ GET / 200 in 463ms (next.js: 18ms, proxy.ts: 21ms, application-code: 424ms)
+ GET / 200 in 288ms (next.js: 54ms, proxy.ts: 42ms, application-code: 192ms)
+✓ Compiled in 142ms
+ GET / 200 in 901ms (next.js: 56ms, proxy.ts: 8ms, application-code: 837ms)
+✓ Compiled in 90ms
+✓ Compiled in 71ms
+✓ Compiled in 969ms
+✓ Compiled in 119ms
+ GET / 200 in 1846ms (next.js: 956ms, proxy.ts: 11ms, application-code: 878ms)
+ GET / 200 in 556ms (next.js: 21ms, proxy.ts: 11ms, application-code: 525ms)
+ GET / 200 in 716ms (next.js: 37ms, proxy.ts: 15ms, application-code: 664ms)
+✓ Compiled in 151ms
+ GET / 200 in 596ms (next.js: 95ms, proxy.ts: 7ms, application-code: 493ms)
+ GET / 200 in 394ms (next.js: 12ms, proxy.ts: 13ms, application-code: 370ms)
+ GET / 200 in 386ms (next.js: 35ms, proxy.ts: 15ms, application-code: 336ms)
+✓ Compiled in 119ms
+✓ Compiled in 402ms
+ GET / 200 in 718ms (next.js: 45ms, proxy.ts: 15ms, application-code: 657ms)
+✓ Compiled in 283ms
+✓ Compiled in 1061ms
+[browser] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead. (components/experience/architectural-showcase.tsx:98:34)
+✓ Compiled in 1032ms
+ GET / 200 in 2.2s (next.js: 1055ms, proxy.ts: 15ms, application-code: 1140ms)
+ GET / 200 in 571ms (next.js: 68ms, proxy.ts: 17ms, application-code: 486ms)
+ GET / 200 in 926ms (next.js: 73ms, proxy.ts: 20ms, application-code: 833ms)
+✓ Compiled in 173ms
+ GET / 200 in 577ms (next.js: 46ms, proxy.ts: 13ms, application-code: 518ms)
+✓ Compiled in 156ms
+ GET / 200 in 384ms (next.js: 36ms, proxy.ts: 9ms, application-code: 338ms)
+✓ Compiled in 124ms
+[browser] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead. (components/experience/architectural-showcase.tsx:203:20)
+✓ Compiled in 127ms
+ GET / 200 in 331ms (next.js: 50ms, proxy.ts: 12ms, application-code: 269ms)
+✓ Compiled in 207ms
+✓ Compiled in 78ms
+ GET / 200 in 254ms (next.js: 46ms, proxy.ts: 7ms, application-code: 200ms)

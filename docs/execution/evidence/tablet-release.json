@@ -1,0 +1,44 @@
+[
+  {
+    "path": "/",
+    "metrics": {
+      "scrollWidth": 753,
+      "width": 768
+    }
+  },
+  {
+    "path": "/about",
+    "metrics": {
+      "scrollWidth": 753,
+      "width": 768
+    }
+  },
+  {
+    "path": "/projects",
+    "metrics": {
+      "scrollWidth": 753,
+      "width": 768
+    }
+  },
+  {
+    "path": "/journal",
+    "metrics": {
+      "scrollWidth": 753,
+      "width": 768
+    }
+  },
+  {
+    "path": "/contact",
+    "metrics": {
+      "scrollWidth": 753,
+      "width": 768
+    }
+  },
+  {
+    "path": "/founder-journey",
+    "metrics": {
+      "scrollWidth": 753,
+      "width": 768
+    }
+  }
+]

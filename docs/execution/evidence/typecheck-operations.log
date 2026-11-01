@@ -1,0 +1,6 @@
+
+> viruksham-estates@0.1.0 typecheck
+> tsc --noEmit
+
+app/api/admin/operations/route.ts(66,63): error TS2345: Argument of type '{ enquiry_id: string; body: string; } | { id: string; status: "NEW" | "IN_REVIEW" | "CONTACTED" | "FOLLOW_UP" | "QUALIFIED" | "CONVERTED" | "CLOSED" | "NOT_INTERESTED" | "ARCHIVED"; priority: "NORMAL" | ... 2 more ... | "URGENT"; assigned_to: string | null; } | ... 5 more ... | { ...; }' is not assignable to parameter of type 'RejectExcessProperties<any, { enquiry_id: string; body: string; }> | RejectExcessProperties<any, { enquiry_id: string; body: string; }>[]'.
+  Type '{ id: string; status: "NEW" | "IN_REVIEW" | "CONTACTED" | "FOLLOW_UP" | "QUALIFIED" | "CONVERTED" | "CLOSED" | "NOT_INTERESTED" | "ARCHIVED"; priority: "NORMAL" | "LOW" | "HIGH" | "URGENT"; assigned_to: string | null; }' is not assignable to type 'RejectExcessProperties<any, { enquiry_id: string; body: string; }> | RejectExcessProperties<any, { enquiry_id: string; body: string; }>[]'.

@@ -1,3 +1,13 @@
+# Current milestone position — 2 November 2026
+
+Engineering and frontend/operations increments are committed. The build/security blocker is resolved; real 3D, CRM/notification SQL, operational screens, journal/SEO and measured performance improvements are implemented. See [EXECUTION_LOG.md](EXECUTION_LOG.md) and [current acceptance](execution/ACCEPTANCE_UPDATE.md).
+
+Next dependencies are the owner-confirmed missing isolated Supabase test project, approved inventory/editorial/business information, migration and hosted scheduler verification, production domain and rollout approval. Continue authenticated QA and production rollout from [OPERATIONS_RUNBOOK.md](OPERATIONS_RUNBOOK.md) when access exists. Advanced motion and journal discovery polish remain PARTIAL; none is implied complete by a commit.
+
+The original planning estimates remain below as historical context, not a new proposal or a completion promise.
+
+---
+
 # Acceptance exit roadmap
 
 See [final report](FINAL_ACCEPTANCE_REPORT.md) and [complete checklist](IMPLEMENTATION_CHECKLIST.md). Existing public/CMS work should be extended incrementally.

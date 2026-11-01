@@ -1,0 +1,933 @@
+
+> viruksham-estates@0.1.0 test:foundation
+> node --experimental-strip-types --test tests/*.test.mjs
+
+TAP version 13
+# (node:16328) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///D:/viruksham-estates/lib/auth/redirect.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to D:\\viruksham-estates\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: [AUTH UNIT] Open Redirect Prevention (getSafeRedirectPath)
+    # Subtest: Null or empty rawNext returns default dashboard path
+    ok 1 - Null or empty rawNext returns default dashboard path
+      ---
+      duration_ms: 1.7497
+      type: 'test'
+      ...
+    # Subtest: Valid relative /admin subpaths are preserved
+    ok 2 - Valid relative /admin subpaths are preserved
+      ---
+      duration_ms: 0.5157
+      type: 'test'
+      ...
+    # Subtest: Protocol-relative and external domain URLs are rejected
+    ok 3 - Protocol-relative and external domain URLs are rejected
+      ---
+      duration_ms: 1.8952
+      type: 'test'
+      ...
+    # Subtest: /admin/login is rejected to prevent redirect loops
+    ok 4 - /admin/login is rejected to prevent redirect loops
+      ---
+      duration_ms: 0.2874
+      type: 'test'
+      ...
+    1..4
+ok 1 - [AUTH UNIT] Open Redirect Prevention (getSafeRedirectPath)
+  ---
+  duration_ms: 6.6252
+  type: 'suite'
+  ...
+# Subtest: [AUTH UNIT] Supabase Environment Config Validation
+    # Subtest: Valid local HTTP configuration is accepted in development
+    ok 1 - Valid local HTTP configuration is accepted in development
+      ---
+      duration_ms: 0.7463
+      type: 'test'
+      ...
+    # Subtest: Missing URL throws descriptive error without disclosing secret values
+    ok 2 - Missing URL throws descriptive error without disclosing secret values
+      ---
+      duration_ms: 0.9952
+      type: 'test'
+      ...
+    # Subtest: Legacy JWT or secret keys are strictly rejected
+    ok 3 - Legacy JWT or secret keys are strictly rejected
+      ---
+      duration_ms: 0.6261
+      type: 'test'
+      ...
+    1..3
+ok 2 - [AUTH UNIT] Supabase Environment Config Validation
+  ---
+  duration_ms: 3.1451
+  type: 'suite'
+  ...
+# Subtest: [AUTH SECURITY AUDIT] Secret & Client Bundle Isolation
+    # Subtest: Client file does not contain service-role key: lib/supabase/client.ts
+    ok 1 - Client file does not contain service-role key: lib/supabase/client.ts
+      ---
+      duration_ms: 2.6136
+      type: 'test'
+      ...
+    # Subtest: Client file does not contain service-role key: lib/supabase/env.ts
+    ok 2 - Client file does not contain service-role key: lib/supabase/env.ts
+      ---
+      duration_ms: 0.6585
+      type: 'test'
+      ...
+    # Subtest: Client file does not contain service-role key: lib/supabase/middleware.ts
+    ok 3 - Client file does not contain service-role key: lib/supabase/middleware.ts
+      ---
+      duration_ms: 0.7034
+      type: 'test'
+      ...
+    # Subtest: Client file does not contain service-role key: lib/auth/sign-out.ts
+    ok 4 - Client file does not contain service-role key: lib/auth/sign-out.ts
+      ---
+      duration_ms: 1.4965
+      type: 'test'
+      ...
+    # Subtest: Client file does not contain service-role key: components/admin/admin-login-form.tsx
+    ok 5 - Client file does not contain service-role key: components/admin/admin-login-form.tsx
+      ---
+      duration_ms: 0.7732
+      type: 'test'
+      ...
+    # Subtest: Client file does not contain service-role key: components/admin/admin-sign-out.tsx
+    ok 6 - Client file does not contain service-role key: components/admin/admin-sign-out.tsx
+      ---
+      duration_ms: 0.4497
+      type: 'test'
+      ...
+    # Subtest: Client file does not contain service-role key: app/admin/login/page.tsx
+    ok 7 - Client file does not contain service-role key: app/admin/login/page.tsx
+      ---
+      duration_ms: 0.3822
+      type: 'test'
+      ...
+    # Subtest: No password or secret credentials logged in client or middleware code
+    ok 8 - No password or secret credentials logged in client or middleware code
+      ---
+      duration_ms: 0.5721
+      type: 'test'
+      ...
+    1..8
+ok 3 - [AUTH SECURITY AUDIT] Secret & Client Bundle Isolation
+  ---
+  duration_ms: 8.3772
+  type: 'suite'
+  ...
+# Subtest: [AUTH UNIT] Administrator Sign-Out Handler (executeAdminSignOut)
+    # Subtest: Successful sign-out returns success = true and no error
+    ok 1 - Successful sign-out returns success = true and no error
+      ---
+      duration_ms: 0.4339
+      type: 'test'
+      ...
+    # Subtest: Failed sign-out with API error message returns actionable feedback and success = false
+    ok 2 - Failed sign-out with API error message returns actionable feedback and success = false
+      ---
+      duration_ms: 0.2482
+      type: 'test'
+      ...
+    # Subtest: Failed sign-out with empty error object falls back to standard message
+    ok 3 - Failed sign-out with empty error object falls back to standard message
+      ---
+      duration_ms: 0.234
+      type: 'test'
+      ...
+    # Subtest: Thrown exception in sign-out is safely caught and returns user-facing error
+    ok 4 - Thrown exception in sign-out is safely caught and returns user-facing error
+      ---
+      duration_ms: 0.3208
+      type: 'test'
+      ...
+    # Subtest: AdminSignOutButton component does not redirect on failure and renders error
+    ok 5 - AdminSignOutButton component does not redirect on failure and renders error
+      ---
+      duration_ms: 0.8561
+      type: 'test'
+      ...
+    1..5
+ok 4 - [AUTH UNIT] Administrator Sign-Out Handler (executeAdminSignOut)
+  ---
+  duration_ms: 2.4147
+  type: 'suite'
+  ...
+# Subtest: anonymous requests cannot list, create, edit or delete projects
+ok 5 - anonymous requests cannot list, create, edit or delete projects # SKIP BLOCKED: isolated TEST_SUPABASE_ANON_KEY and TEST_SUPABASE_SERVICE_KEY are required
+  ---
+  duration_ms: 1.3396
+  type: 'test'
+  ...
+# Subtest: authenticated non-administrator is denied all project operations
+ok 6 - authenticated non-administrator is denied all project operations # SKIP BLOCKED: isolated TEST_SUPABASE_ANON_KEY and TEST_SUPABASE_SERVICE_KEY are required
+  ---
+  duration_ms: 0.284
+  type: 'test'
+  ...
+# Subtest: administrator validation and persisted project lifecycle
+ok 7 - administrator validation and persisted project lifecycle # SKIP BLOCKED: isolated TEST_SUPABASE_ANON_KEY and TEST_SUPABASE_SERVICE_KEY are required
+  ---
+  duration_ms: 0.1643
+  type: 'test'
+  ...
+# (node:20300) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///D:/viruksham-estates/lib/validations/enquiry.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to D:\\viruksham-estates\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: normalizes phone formatting and rejects invalid contact values
+ok 8 - normalizes phone formatting and rejects invalid contact values
+  ---
+  duration_ms: 6.0316
+  type: 'test'
+  ...
+# Subtest: submission window limits attempts and expires correctly
+ok 9 - submission window limits attempts and expires correctly
+  ---
+  duration_ms: 2.5766
+  type: 'test'
+  ...
+# Subtest: integration writes require credentials, isolation declaration and explicit target
+ok 10 - integration writes require credentials, isolation declaration and explicit target
+  ---
+  duration_ms: 2.188
+  type: 'test'
+  ...
+# Subtest: real PostgreSQL migrations, atomic CRM audit, durable reminders, idempotency and RLS
+ok 11 - real PostgreSQL migrations, atomic CRM audit, durable reminders, idempotency and RLS
+  ---
+  duration_ms: 2648.8177
+  type: 'test'
+  ...
+# (node:22804) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///D:/viruksham-estates/lib/validations/project.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to D:\\viruksham-estates\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: project payload restricts lifecycle values, content lengths and coordinates
+ok 12 - project payload restricts lifecycle values, content lengths and coordinates
+  ---
+  duration_ms: 9.5372
+  type: 'test'
+  ...
+# [RUNTIME DB] BLOCKED: TEST_SUPABASE_ANON_KEY and TEST_SUPABASE_SERVICE_KEY must be set to run the runtime database test suite.
+# Run `npx supabase start` then export the keys shown in its output.
+# Subtest: [SOURCE CHECK] Draft migration relocation
+    # Subtest: Draft design artifact is NOT in supabase/migrations/
+    ok 1 - Draft design artifact is NOT in supabase/migrations/
+      ---
+      duration_ms: 1.3839
+      type: 'test'
+      ...
+    # Subtest: Draft design artifact is located in docs/database/
+    ok 2 - Draft design artifact is located in docs/database/
+      ---
+      duration_ms: 0.7727
+      type: 'test'
+      ...
+    1..2
+ok 13 - [SOURCE CHECK] Draft migration relocation
+  ---
+  duration_ms: 4.1032
+  type: 'suite'
+  ...
+# Subtest: [SOURCE CHECK] Migration files exist with correct names
+    # Subtest: Migration exists: 20261010000001_enums.sql
+    ok 1 - Migration exists: 20261010000001_enums.sql
+      ---
+      duration_ms: 0.5691
+      type: 'test'
+      ...
+    # Subtest: Migration exists: 20261010000002_profiles_and_auth.sql
+    ok 2 - Migration exists: 20261010000002_profiles_and_auth.sql
+      ---
+      duration_ms: 0.3092
+      type: 'test'
+      ...
+    # Subtest: Migration exists: 20261010000003_public_content.sql
+    ok 3 - Migration exists: 20261010000003_public_content.sql
+      ---
+      duration_ms: 0.2764
+      type: 'test'
+      ...
+    # Subtest: Migration exists: 20261010000004_enquiries.sql
+    ok 4 - Migration exists: 20261010000004_enquiries.sql
+      ---
+      duration_ms: 0.2835
+      type: 'test'
+      ...
+    # Subtest: Migration exists: 20261010000005_crm.sql
+    ok 5 - Migration exists: 20261010000005_crm.sql
+      ---
+      duration_ms: 0.3778
+      type: 'test'
+      ...
+    # Subtest: Migration exists: 20261010000006_indexes.sql
+    ok 6 - Migration exists: 20261010000006_indexes.sql
+      ---
+      duration_ms: 0.4697
+      type: 'test'
+      ...
+    # Subtest: Migration exists: 20261010000007_rls.sql
+    ok 7 - Migration exists: 20261010000007_rls.sql
+      ---
+      duration_ms: 0.3145
+      type: 'test'
+      ...
+    1..7
+ok 14 - [SOURCE CHECK] Migration files exist with correct names
+  ---
+  duration_ms: 3.6393
+  type: 'suite'
+  ...
+# Subtest: [SOURCE CHECK] Migration 001 — ENUM types
+    # Subtest: ENUM type declared: project_category
+    ok 1 - ENUM type declared: project_category
+      ---
+      duration_ms: 0.3393
+      type: 'test'
+      ...
+    # Subtest: ENUM type declared: project_status
+    ok 2 - ENUM type declared: project_status
+      ---
+      duration_ms: 0.069
+      type: 'test'
+      ...
+    # Subtest: ENUM type declared: project_media_type
+    ok 3 - ENUM type declared: project_media_type
+      ---
+      duration_ms: 0.0602
+      type: 'test'
+      ...
+    # Subtest: ENUM type declared: unit_status
+    ok 4 - ENUM type declared: unit_status
+      ---
+      duration_ms: 0.049
+      type: 'test'
+      ...
+    # Subtest: ENUM type declared: construction_service_type
+    ok 5 - ENUM type declared: construction_service_type
+      ---
+      duration_ms: 0.0511
+      type: 'test'
+      ...
+    # Subtest: ENUM type declared: enquiry_type
+    ok 6 - ENUM type declared: enquiry_type
+      ---
+      duration_ms: 0.0424
+      type: 'test'
+      ...
+    # Subtest: ENUM type declared: preferred_contact
+    ok 7 - ENUM type declared: preferred_contact
+      ---
+      duration_ms: 0.0424
+      type: 'test'
+      ...
+    # Subtest: ENUM type declared: enquiry_status
+    ok 8 - ENUM type declared: enquiry_status
+      ---
+      duration_ms: 0.0463
+      type: 'test'
+      ...
+    # Subtest: ENUM type declared: visit_status
+    ok 9 - ENUM type declared: visit_status
+      ---
+      duration_ms: 0.0664
+      type: 'test'
+      ...
+    # Subtest: ENUM type declared: sale_stage
+    ok 10 - ENUM type declared: sale_stage
+      ---
+      duration_ms: 0.054
+      type: 'test'
+      ...
+    # Subtest: ENUM type declared: followup_status
+    ok 11 - ENUM type declared: followup_status
+      ---
+      duration_ms: 0.0505
+      type: 'test'
+      ...
+    1..11
+ok 15 - [SOURCE CHECK] Migration 001 — ENUM types
+  ---
+  duration_ms: 1.1559
+  type: 'suite'
+  ...
+# Subtest: [SOURCE CHECK] Migration 002 — is_admin() security hardening
+    # Subtest: is_admin() is declared SECURITY DEFINER
+    ok 1 - is_admin() is declared SECURITY DEFINER
+      ---
+      duration_ms: 0.1628
+      type: 'test'
+      ...
+    # Subtest: is_admin() sets row_security = off
+    ok 2 - is_admin() sets row_security = off
+      ---
+      duration_ms: 0.0759
+      type: 'test'
+      ...
+    # Subtest: is_admin() sets fixed search_path
+    ok 3 - is_admin() sets fixed search_path
+      ---
+      duration_ms: 0.071
+      type: 'test'
+      ...
+    # Subtest: REVOKE EXECUTE FROM PUBLIC on is_admin()
+    ok 4 - REVOKE EXECUTE FROM PUBLIC on is_admin()
+      ---
+      duration_ms: 0.0689
+      type: 'test'
+      ...
+    # Subtest: GRANT EXECUTE TO authenticated on is_admin()
+    ok 5 - GRANT EXECUTE TO authenticated on is_admin()
+      ---
+      duration_ms: 0.0688
+      type: 'test'
+      ...
+    # Subtest: Role self-elevation prevention trigger declared
+    ok 6 - Role self-elevation prevention trigger declared
+      ---
+      duration_ms: 0.0595
+      type: 'test'
+      ...
+    # Subtest: profiles table references auth.users
+    ok 7 - profiles table references auth.users
+      ---
+      duration_ms: 0.0636
+      type: 'test'
+      ...
+    1..7
+ok 16 - [SOURCE CHECK] Migration 002 — is_admin() security hardening
+  ---
+  duration_ms: 0.7317
+  type: 'suite'
+  ...
+# Subtest: [SOURCE CHECK] All 15 entities declared across migrations
+    # Subtest: Public entity declared: projects
+    ok 1 - Public entity declared: projects
+      ---
+      duration_ms: 0.2109
+      type: 'test'
+      ...
+    # Subtest: Public entity declared: project_media
+    ok 2 - Public entity declared: project_media
+      ---
+      duration_ms: 1.4165
+      type: 'test'
+      ...
+    # Subtest: Public entity declared: project_units
+    ok 3 - Public entity declared: project_units
+      ---
+      duration_ms: 0.0912
+      type: 'test'
+      ...
+    # Subtest: Public entity declared: construction_services
+    ok 4 - Public entity declared: construction_services
+      ---
+      duration_ms: 0.0575
+      type: 'test'
+      ...
+    # Subtest: Public entity declared: journal_posts
+    ok 5 - Public entity declared: journal_posts
+      ---
+      duration_ms: 0.0444
+      type: 'test'
+      ...
+    # Subtest: Public entity declared: company_timeline
+    ok 6 - Public entity declared: company_timeline
+      ---
+      duration_ms: 0.0437
+      type: 'test'
+      ...
+    # Subtest: Public entity declared: team_members
+    ok 7 - Public entity declared: team_members
+      ---
+      duration_ms: 0.0435
+      type: 'test'
+      ...
+    # Subtest: Public entity declared: testimonials
+    ok 8 - Public entity declared: testimonials
+      ---
+      duration_ms: 0.0425
+      type: 'test'
+      ...
+    # Subtest: CRM entity declared: customers
+    ok 9 - CRM entity declared: customers
+      ---
+      duration_ms: 0.1271
+      type: 'test'
+      ...
+    # Subtest: CRM entity declared: site_visits
+    ok 10 - CRM entity declared: site_visits
+      ---
+      duration_ms: 0.0904
+      type: 'test'
+      ...
+    # Subtest: CRM entity declared: sales
+    ok 11 - CRM entity declared: sales
+      ---
+      duration_ms: 0.0486
+      type: 'test'
+      ...
+    # Subtest: CRM entity declared: followups
+    ok 12 - CRM entity declared: followups
+      ---
+      duration_ms: 0.0464
+      type: 'test'
+      ...
+    # Subtest: CRM entity declared: activity_logs
+    ok 13 - CRM entity declared: activity_logs
+      ---
+      duration_ms: 0.0439
+      type: 'test'
+      ...
+    # Subtest: construction_services is a separate table from projects
+    ok 14 - construction_services is a separate table from projects
+      ---
+      duration_ms: 0.0859
+      type: 'test'
+      ...
+    1..14
+ok 17 - [SOURCE CHECK] All 15 entities declared across migrations
+  ---
+  duration_ms: 2.7762
+  type: 'suite'
+  ...
+# Subtest: [SOURCE CHECK] Critical schema constraints
+    # Subtest: enquiries.consent has CHECK (consent = true)
+    ok 1 - enquiries.consent has CHECK (consent = true)
+      ---
+      duration_ms: 0.4304
+      type: 'test'
+      ...
+    # Subtest: customers.phone is NOT NULL UNIQUE
+    ok 2 - customers.phone is NOT NULL UNIQUE
+      ---
+      duration_ms: 0.3111
+      type: 'test'
+      ...
+    # Subtest: sales uses ON DELETE RESTRICT for customer and project FKs
+    ok 3 - sales uses ON DELETE RESTRICT for customer and project FKs
+      ---
+      duration_ms: 0.2767
+      type: 'test'
+      ...
+    # Subtest: activity_logs has no updated_at column definition
+    ok 4 - activity_logs has no updated_at column definition
+      ---
+      duration_ms: 0.4004
+      type: 'test'
+      ...
+    # Subtest: journal_posts has denormalized author_name alongside author_id FK
+    ok 5 - journal_posts has denormalized author_name alongside author_id FK
+      ---
+      duration_ms: 0.3569
+      type: 'test'
+      ...
+    1..5
+ok 18 - [SOURCE CHECK] Critical schema constraints
+  ---
+  duration_ms: 1.9704
+  type: 'suite'
+  ...
+# Subtest: [SOURCE CHECK] Migration 007 — RLS coverage
+    # Subtest: RLS enabled on: profiles
+    ok 1 - RLS enabled on: profiles
+      ---
+      duration_ms: 0.5019
+      type: 'test'
+      ...
+    # Subtest: RLS enabled on: projects
+    ok 2 - RLS enabled on: projects
+      ---
+      duration_ms: 0.1055
+      type: 'test'
+      ...
+    # Subtest: RLS enabled on: project_media
+    ok 3 - RLS enabled on: project_media
+      ---
+      duration_ms: 0.0922
+      type: 'test'
+      ...
+    # Subtest: RLS enabled on: project_units
+    ok 4 - RLS enabled on: project_units
+      ---
+      duration_ms: 0.0828
+      type: 'test'
+      ...
+    # Subtest: RLS enabled on: construction_services
+    ok 5 - RLS enabled on: construction_services
+      ---
+      duration_ms: 0.0759
+      type: 'test'
+      ...
+    # Subtest: RLS enabled on: journal_posts
+    ok 6 - RLS enabled on: journal_posts
+      ---
+      duration_ms: 0.0744
+      type: 'test'
+      ...
+    # Subtest: RLS enabled on: company_timeline
+    ok 7 - RLS enabled on: company_timeline
+      ---
+      duration_ms: 0.0862
+      type: 'test'
+      ...
+    # Subtest: RLS enabled on: team_members
+    ok 8 - RLS enabled on: team_members
+      ---
+      duration_ms: 0.0656
+      type: 'test'
+      ...
+    # Subtest: RLS enabled on: testimonials
+    ok 9 - RLS enabled on: testimonials
+      ---
+      duration_ms: 0.1475
+      type: 'test'
+      ...
+    # Subtest: RLS enabled on: enquiries
+    ok 10 - RLS enabled on: enquiries
+      ---
+      duration_ms: 0.0548
+      type: 'test'
+      ...
+    # Subtest: RLS enabled on: customers
+    ok 11 - RLS enabled on: customers
+      ---
+      duration_ms: 0.0457
+      type: 'test'
+      ...
+    # Subtest: RLS enabled on: site_visits
+    ok 12 - RLS enabled on: site_visits
+      ---
+      duration_ms: 0.0416
+      type: 'test'
+      ...
+    # Subtest: RLS enabled on: sales
+    ok 13 - RLS enabled on: sales
+      ---
+      duration_ms: 0.0422
+      type: 'test'
+      ...
+    # Subtest: RLS enabled on: followups
+    ok 14 - RLS enabled on: followups
+      ---
+      duration_ms: 0.0408
+      type: 'test'
+      ...
+    # Subtest: RLS enabled on: activity_logs
+    ok 15 - RLS enabled on: activity_logs
+      ---
+      duration_ms: 0.044
+      type: 'test'
+      ...
+    # Subtest: activity_logs has NO UPDATE policy (immutable audit)
+    ok 16 - activity_logs has NO UPDATE policy (immutable audit)
+      ---
+      duration_ms: 0.2057
+      type: 'test'
+      ...
+    # Subtest: activity_logs has NO DELETE policy (immutable audit)
+    ok 17 - activity_logs has NO DELETE policy (immutable audit)
+      ---
+      duration_ms: 0.1314
+      type: 'test'
+      ...
+    # Subtest: Enquiry INSERT policy requires consent = true
+    ok 18 - Enquiry INSERT policy requires consent = true
+      ---
+      duration_ms: 0.1307
+      type: 'test'
+      ...
+    # Subtest: Public projects policy checks is_published = true
+    ok 19 - Public projects policy checks is_published = true
+      ---
+      duration_ms: 0.0698
+      type: 'test'
+      ...
+    # Subtest: Admin policies use public.is_admin()
+    ok 20 - Admin policies use public.is_admin()
+      ---
+      duration_ms: 0.0549
+      type: 'test'
+      ...
+    1..20
+ok 19 - [SOURCE CHECK] Migration 007 — RLS coverage
+  ---
+  duration_ms: 2.5808
+  type: 'suite'
+  ...
+# Subtest: [SOURCE CHECK] Migration 006 — index coverage
+    # Subtest: Index declared: idx_projects_slug
+    ok 1 - Index declared: idx_projects_slug
+      ---
+      duration_ms: 0.1683
+      type: 'test'
+      ...
+    # Subtest: Index declared: idx_projects_public_filter
+    ok 2 - Index declared: idx_projects_public_filter
+      ---
+      duration_ms: 0.0399
+      type: 'test'
+      ...
+    # Subtest: Index declared: idx_construction_services_slug
+    ok 3 - Index declared: idx_construction_services_slug
+      ---
+      duration_ms: 0.0393
+      type: 'test'
+      ...
+    # Subtest: Index declared: idx_construction_services_public
+    ok 4 - Index declared: idx_construction_services_public
+      ---
+      duration_ms: 0.0413
+      type: 'test'
+      ...
+    # Subtest: Index declared: idx_journal_posts_slug
+    ok 5 - Index declared: idx_journal_posts_slug
+      ---
+      duration_ms: 0.0397
+      type: 'test'
+      ...
+    # Subtest: Index declared: idx_journal_posts_published
+    ok 6 - Index declared: idx_journal_posts_published
+      ---
+      duration_ms: 0.0564
+      type: 'test'
+      ...
+    # Subtest: Index declared: idx_project_media_project
+    ok 7 - Index declared: idx_project_media_project
+      ---
+      duration_ms: 0.0548
+      type: 'test'
+      ...
+    # Subtest: Index declared: idx_customers_phone
+    ok 8 - Index declared: idx_customers_phone
+      ---
+      duration_ms: 0.052
+      type: 'test'
+      ...
+    # Subtest: Index declared: idx_customers_email
+    ok 9 - Index declared: idx_customers_email
+      ---
+      duration_ms: 0.0644
+      type: 'test'
+      ...
+    # Subtest: Index declared: idx_enquiries_status_date
+    ok 10 - Index declared: idx_enquiries_status_date
+      ---
+      duration_ms: 0.0721
+      type: 'test'
+      ...
+    # Subtest: Index declared: idx_site_visits_scheduled
+    ok 11 - Index declared: idx_site_visits_scheduled
+      ---
+      duration_ms: 0.0441
+      type: 'test'
+      ...
+    # Subtest: Index declared: idx_sales_pipeline
+    ok 12 - Index declared: idx_sales_pipeline
+      ---
+      duration_ms: 0.0647
+      type: 'test'
+      ...
+    # Subtest: Index declared: idx_followups_due
+    ok 13 - Index declared: idx_followups_due
+      ---
+      duration_ms: 0.07
+      type: 'test'
+      ...
+    1..13
+ok 20 - [SOURCE CHECK] Migration 006 — index coverage
+  ---
+  duration_ms: 1.1366
+  type: 'suite'
+  ...
+# Subtest: [RUNTIME DB] Local Supabase Database Integration & Security Tests
+    # Subtest: Database Connectivity Check
+    ok 1 - Database Connectivity Check # SKIP BLOCKED: isolated TEST_SUPABASE_ANON_KEY and TEST_SUPABASE_SERVICE_KEY are required
+      ---
+      duration_ms: 0.3738
+      type: 'test'
+      ...
+    # Subtest: Anon can INSERT enquiry with consent = true (succeeds)
+    ok 2 - Anon can INSERT enquiry with consent = true (succeeds) # SKIP BLOCKED: isolated TEST_SUPABASE_ANON_KEY and TEST_SUPABASE_SERVICE_KEY are required
+      ---
+      duration_ms: 0.1046
+      type: 'test'
+      ...
+    # Subtest: Anon INSERT enquiry with consent = false must fail (consent constraint enforcement)
+    ok 3 - Anon INSERT enquiry with consent = false must fail (consent constraint enforcement) # SKIP BLOCKED: isolated TEST_SUPABASE_ANON_KEY and TEST_SUPABASE_SERVICE_KEY are required
+      ---
+      duration_ms: 0.0787
+      type: 'test'
+      ...
+    # Subtest: Published vs Unpublished content visibility
+    ok 4 - Published vs Unpublished content visibility # SKIP BLOCKED: isolated TEST_SUPABASE_ANON_KEY and TEST_SUPABASE_SERVICE_KEY are required
+      ---
+      duration_ms: 0.0716
+      type: 'test'
+      ...
+    # Subtest: CRM Confidentiality: Anon cannot read customers table
+    ok 5 - CRM Confidentiality: Anon cannot read customers table # SKIP BLOCKED: isolated TEST_SUPABASE_ANON_KEY and TEST_SUPABASE_SERVICE_KEY are required
+      ---
+      duration_ms: 0.0894
+      type: 'test'
+      ...
+    # Subtest: CRM Confidentiality: Authenticated non-admin user CANNOT read customers table
+    ok 6 - CRM Confidentiality: Authenticated non-admin user CANNOT read customers table # SKIP BLOCKED: isolated TEST_SUPABASE_ANON_KEY and TEST_SUPABASE_SERVICE_KEY are required
+      ---
+      duration_ms: 0.0901
+      type: 'test'
+      ...
+    # Subtest: Administrator access: Authenticated admin can read and write CRM entities
+    ok 7 - Administrator access: Authenticated admin can read and write CRM entities # SKIP BLOCKED: isolated TEST_SUPABASE_ANON_KEY and TEST_SUPABASE_SERVICE_KEY are required
+      ---
+      duration_ms: 0.0959
+      type: 'test'
+      ...
+    # Subtest: Role self-elevation trigger blocks unauthorized role modifications by admin user
+    ok 8 - Role self-elevation trigger blocks unauthorized role modifications by admin user # SKIP BLOCKED: isolated TEST_SUPABASE_ANON_KEY and TEST_SUPABASE_SERVICE_KEY are required
+      ---
+      duration_ms: 0.0781
+      type: 'test'
+      ...
+    # Subtest: Audit log immutability: UPDATE or DELETE on activity_logs fails for authenticated administrator
+    ok 9 - Audit log immutability: UPDATE or DELETE on activity_logs fails for authenticated administrator # SKIP BLOCKED: isolated TEST_SUPABASE_ANON_KEY and TEST_SUPABASE_SERVICE_KEY are required
+      ---
+      duration_ms: 0.0745
+      type: 'test'
+      ...
+    # Subtest: Duplicate normalized customer phone number fails (UNIQUE constraint)
+    ok 10 - Duplicate normalized customer phone number fails (UNIQUE constraint) # SKIP BLOCKED: isolated TEST_SUPABASE_ANON_KEY and TEST_SUPABASE_SERVICE_KEY are required
+      ---
+      duration_ms: 0.0736
+      type: 'test'
+      ...
+    # Subtest: Foreign key RESTRICT: Cannot delete project with active sales history
+    ok 11 - Foreign key RESTRICT: Cannot delete project with active sales history # SKIP BLOCKED: isolated TEST_SUPABASE_ANON_KEY and TEST_SUPABASE_SERVICE_KEY are required
+      ---
+      duration_ms: 0.087
+      type: 'test'
+      ...
+    # Subtest: Composite FK mismatch: Sale referencing unit belonging to a DIFFERENT project fails
+    ok 12 - Composite FK mismatch: Sale referencing unit belonging to a DIFFERENT project fails # SKIP BLOCKED: isolated TEST_SUPABASE_ANON_KEY and TEST_SUPABASE_SERVICE_KEY are required
+      ---
+      duration_ms: 0.0918
+      type: 'test'
+      ...
+    # Subtest: Unit deletion nullifies unit_id on sales while preserving sale record and project_id
+    ok 13 - Unit deletion nullifies unit_id on sales while preserving sale record and project_id # SKIP BLOCKED: isolated TEST_SUPABASE_ANON_KEY and TEST_SUPABASE_SERVICE_KEY are required
+      ---
+      duration_ms: 0.0893
+      type: 'test'
+      ...
+    # Subtest: Ordinary admin can update their own permitted profile fields (e.g. full_name) but role changes are denied
+    ok 14 - Ordinary admin can update their own permitted profile fields (e.g. full_name) but role changes are denied # SKIP BLOCKED: isolated TEST_SUPABASE_ANON_KEY and TEST_SUPABASE_SERVICE_KEY are required
+      ---
+      duration_ms: 0.0839
+      type: 'test'
+      ...
+    # Subtest: Migration sequence integrity check
+    ok 15 - Migration sequence integrity check # SKIP BLOCKED: isolated TEST_SUPABASE_ANON_KEY and TEST_SUPABASE_SERVICE_KEY are required
+      ---
+      duration_ms: 0.0693
+      type: 'test'
+      ...
+    1..15
+ok 21 - [RUNTIME DB] Local Supabase Database Integration & Security Tests
+  ---
+  duration_ms: 2.306
+  type: 'suite'
+  ...
+# Subtest: Schema Invariants: DDL draft file exists and contains unapproved draft banner
+ok 22 - Schema Invariants: DDL draft file exists and contains unapproved draft banner
+  ---
+  duration_ms: 4.5776
+  type: 'test'
+  ...
+# Subtest: Schema Invariants: All 15 required domain entities are defined with RLS enabled
+ok 23 - Schema Invariants: All 15 required domain entities are defined with RLS enabled
+  ---
+  duration_ms: 1.9745
+  type: 'test'
+  ...
+# Subtest: Schema Invariants: Project Categories & Statuses match TypeScript types
+ok 24 - Schema Invariants: Project Categories & Statuses match TypeScript types
+  ---
+  duration_ms: 4.3859
+  type: 'test'
+  ...
+# Subtest: Schema Invariants: Construction Services entity defined independently
+ok 25 - Schema Invariants: Construction Services entity defined independently
+  ---
+  duration_ms: 3.3723
+  type: 'test'
+  ...
+# Subtest: Schema Invariants: Non-recursive admin security function with row_security = off
+ok 26 - Schema Invariants: Non-recursive admin security function with row_security = off
+  ---
+  duration_ms: 4.111
+  type: 'test'
+  ...
+# Subtest: Schema Invariants: Mandatory legal consent constraint on enquiries
+ok 27 - Schema Invariants: Mandatory legal consent constraint on enquiries
+  ---
+  duration_ms: 4.0612
+  type: 'test'
+  ...
+# Subtest: Schema Invariants: Immutable activity_logs audit policies
+ok 28 - Schema Invariants: Immutable activity_logs audit policies
+  ---
+  duration_ms: 11.3612
+  type: 'test'
+  ...
+# Subtest: Schema Invariants: Customer phone uniqueness constraint
+ok 29 - Schema Invariants: Customer phone uniqueness constraint
+  ---
+  duration_ms: 3.0084
+  type: 'test'
+  ...
+# (node:27028) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///D:/viruksham-estates/lib/supabase/env.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to D:\\viruksham-estates\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: accepts a hosted project and normalizes surrounding whitespace
+ok 30 - accepts a hosted project and normalizes surrounding whitespace
+  ---
+  duration_ms: 2.7377
+  type: 'test'
+  ...
+# Subtest: requires both settings without disclosing their values
+ok 31 - requires both settings without disclosing their values
+  ---
+  duration_ms: 0.6344
+  type: 'test'
+  ...
+# Subtest: rejects secret keys and legacy JWTs without echoing them
+ok 32 - rejects secret keys and legacy JWTs without echoing them
+  ---
+  duration_ms: 1.0549
+  type: 'test'
+  ...
+# Subtest: rejects malformed URLs, embedded credentials, paths, queries and fragments
+ok 33 - rejects malformed URLs, embedded credentials, paths, queries and fragments
+  ---
+  duration_ms: 0.7398
+  type: 'test'
+  ...
+# Subtest: permits local HTTP only outside production
+ok 34 - permits local HTTP only outside production
+  ---
+  duration_ms: 0.5516
+  type: 'test'
+  ...
+1..34
+# tests 135
+# suites 13
+# pass 117
+# fail 0
+# cancelled 0
+# skipped 18
+# todo 0
+# duration_ms 2999.0645

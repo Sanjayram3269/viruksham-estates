@@ -1,0 +1,9 @@
+
+> viruksham-estates@0.1.0 start
+> next start --port 3001
+
+▲ Next.js 16.4.3
+- Local:         http://localhost:3001
+- Network:       http://10.67.8.154:3001
+✓ Ready in 492ms
+✓ Running next.config.ts took 69ms

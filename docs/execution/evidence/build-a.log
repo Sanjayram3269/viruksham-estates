@@ -1,0 +1,50 @@
+
+> viruksham-estates@0.1.0 build
+> next build
+
+▲ Next.js 16.4.3 (Turbopack)
+- Environments: .env.local
+✓ Running next.config.ts took 37ms
+- Experiments (use with caution):
+  ✓ agentFeedback
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1130ms
+  Running TypeScript ...
+  Finished TypeScript in 3.7s ...
+  Collecting page data using 15 workers ...
+  Generating static pages using 15 workers (0/18) ...
+  Generating static pages using 15 workers (4/18) 
+  Generating static pages using 15 workers (8/18) 
+  Generating static pages using 15 workers (13/18) 
+✓ Generating static pages using 15 workers (18/18) in 906ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ƒ /
+├ ○ /_not-found
+├ ○ /about
+├ ƒ /admin/dashboard
+├ ƒ /admin/enquiries
+├ ○ /admin/login
+├ ○ /admin/projects
+├ ƒ /admin/projects/[id]/edit
+├ ○ /admin/projects/new
+├ ƒ /api/admin/enquiries
+├ ƒ /api/admin/projects
+├ ƒ /api/enquiries
+├ ƒ /contact
+├ ○ /founder-journey
+├ ○ /journal
+├   /journal/[slug]
+│ └ ● /journal/_placeholder
+├ ƒ /projects
+└ ƒ /projects/[slug]
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+

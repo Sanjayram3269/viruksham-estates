@@ -1,0 +1,61 @@
+
+> viruksham-estates@0.1.0 build
+> next build
+
+▲ Next.js 16.4.3 (Turbopack)
+- Environments: .env.local
+✓ Running next.config.ts took 67ms
+- Experiments (use with caution):
+  ✓ agentFeedback
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 2.3s
+  Running TypeScript ...
+  Finished TypeScript in 13.0s ...
+  Collecting page data using 15 workers ...
+  Generating static pages using 15 workers (0/29) ...
+  Generating static pages using 15 workers (7/29) 
+  Generating static pages using 15 workers (14/29) 
+  Generating static pages using 15 workers (21/29) 
+✓ Generating static pages using 15 workers (29/29) in 2.4s
+  Finalizing page optimization ...
+
+Route (app)                       Revalidate  Expire
+┌ ○ /                                     1m      1y
+├ ○ /_not-found
+├ ○ /about
+├ ƒ /admin/analytics
+├ ƒ /admin/dashboard
+├ ƒ /admin/enquiries
+├ ƒ /admin/followups
+├ ƒ /admin/journal
+├ ○ /admin/login
+├ ƒ /admin/notifications
+├ ○ /admin/projects
+├ ƒ /admin/projects/[id]/edit
+├ ƒ /admin/projects/[id]/preview
+├ ○ /admin/projects/new
+├ ƒ /admin/settings
+├ ƒ /api/admin/enquiries
+├ ƒ /api/admin/journal
+├ ƒ /api/admin/operations
+├ ƒ /api/admin/projects
+├ ƒ /api/admin/projects/actions
+├ ƒ /api/admin/projects/media
+├ ƒ /api/enquiries
+├ ƒ /contact
+├ ○ /founder-journey
+├ ○ /journal                              1m      1y
+├ ƒ /journal/[slug]
+├ ○ /opengraph-image
+├ ƒ /projects
+├ ƒ /projects/[slug]
+├ ○ /robots.txt
+└ ○ /sitemap.xml
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

@@ -1,0 +1,37 @@
+
+> viruksham-estates@0.1.0 lint
+> eslint
+
+
+D:\viruksham-estates\components\admin\operations-workspace.tsx
+  21:43  error  Error: Cannot call impure function during render
+
+`Date.now` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+D:\viruksham-estates\components\admin\operations-workspace.tsx:21:43
+  19 |  const [selected,setSelected]=useState('');const [query,setQuery]=useState('');const [filter,setFilter]=useState('ALL');
+  20 |  const [preferences,setPreferences]=useState(defaults);const [business,setBusiness]=useState<Business|null>(null);
+> 21 |  const [start,setStart]=useState(new Date(Date.now()-30*86400000).toISOString().slice(0,10));const [end,setEnd]=useState(new Date().toISOString().slice(0,10));
+     |                                           ^^^^^^^^^^ Cannot call impure function
+  22 |  const load=useCallback(async()=>{setBusy(true);setError('');try{const response=await fetch(`/api/admin/operations?view=${view}&start=${start}T00:00:00.000Z&end=${end}T23:59:59.999Z`);const body=await response.json();if(!response.ok)throw new Error(body.error);setData(body);if(body.preferences)setPreferences(body.preferences);if(body.business)setBusiness(body.business);}catch(e){setError(e instanceof Error?e.message:'Workspace unavailable');}finally{setBusy(false);}},[view,start,end]);
+  23 |  useEffect(()=>{void load();},[load]);
+  24 |  async function save(body:Record<string,unknown>){setBusy(true);setError('');setMessage('');try{const response=await fetch('/api/admin/operations',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const result=await response.json();if(!response.ok)throw new Error(result.error);setMessage('Saved to the database.');await load();}catch(e){setError(e instanceof Error?e.message:'Save failed');}finally{setBusy(false);}}                                                                                                                                                                                                                                                                                                                                                             react-hooks/purity
+  23:22  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\viruksham-estates\components\admin\operations-workspace.tsx:23:22
+  21 |  const [start,setStart]=useState(new Date(Date.now()-30*86400000).toISOString().slice(0,10));const [end,setEnd]=useState(new Date().toISOString().slice(0,10));
+  22 |  const load=useCallback(async()=>{setBusy(true);setError('');try{const response=await fetch(`/api/admin/operations?view=${view}&start=${start}T00:00:00.000Z&end=${end}T23:59:59.999Z`);const body=await response.json();if(!response.ok)throw new Error(body.error);setData(body);if(body.preferences)setPreferences(body.preferences);if(body.business)setBusiness(body.business);}catch(e){setError(e instanceof Error?e.message:'Workspace unavailable');}finally{setBusy(false);}},[view,start,end]);
+> 23 |  useEffect(()=>{void load();},[load]);
+     |                      ^^^^ Avoid calling setState() directly within an effect
+  24 |  async function save(body:Record<string,unknown>){setBusy(true);setError('');setMessage('');try{const response=await fetch('/api/admin/operations',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const result=await response.json();if(!response.ok)throw new Error(result.error);setMessage('Saved to the database.');await load();}catch(e){setError(e instanceof Error?e.message:'Save failed');}finally{setBusy(false);}}
+  25 |  const lead=data.enquiries?.find(x=>x.id===selected);
+  26 |  const title={crm:'Enquiry workspace',tasks:'Follow-ups',notifications:'Notification centre',settings:'Workspace settings',analytics:'Business activity'}[view];  react-hooks/set-state-in-effect
+
+✖ 2 problems (2 errors, 0 warnings)
+

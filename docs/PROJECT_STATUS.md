@@ -1,3 +1,9 @@
+# Current status notice — 2 November 2026
+
+The historical status claims below have been superseded by [the current acceptance update](execution/ACCEPTANCE_UPDATE.md). Read that report for actual test counts, missing live verification and release blockers. No old green status below establishes current production readiness.
+
+---
+
 # Viruksham Estates — Project Status & Architectural Overview
 
 ## Current Phase: Phase 2B — Projects CMS Implementation ✅

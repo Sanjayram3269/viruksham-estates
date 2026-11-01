@@ -1,5 +1,6 @@
-import { readFileSync, writeFileSync, readdirSync, statSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 const root='docs/acceptance/';
+if(existsSync(root+'requirements.json'))throw new Error('The acceptance baseline is immutable. Use scripts/update-execution-status.mjs for current progress.');
 const brief=readFileSync('C:/Users/SANJAYRAM/.codex/attachments/eb0eb9a0-44b9-4a5b-8b72-23681783b1a2/Pasted text.txt','utf8');
 const rows=[]; let chapter=0, section='', context='';
 for(const [index,line] of brief.split(/\r?\n/).entries()){

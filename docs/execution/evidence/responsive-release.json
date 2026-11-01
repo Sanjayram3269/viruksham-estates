@@ -1,0 +1,178 @@
+[
+  {
+    "name": "home",
+    "path": "/",
+    "device": "desktop",
+    "url": "http://localhost:3001/",
+    "metrics": {
+      "h1": "A place tobelong.A future tobuild.",
+      "scrollWidth": 1440,
+      "width": 1440
+    }
+  },
+  {
+    "name": "about",
+    "path": "/about",
+    "device": "desktop",
+    "url": "http://localhost:3001/about",
+    "metrics": {
+      "h1": "Building spaces rooted in trust, permanence and clarity.",
+      "scrollWidth": 1440,
+      "width": 1440
+    }
+  },
+  {
+    "name": "projects",
+    "path": "/projects",
+    "device": "desktop",
+    "url": "http://localhost:3001/projects",
+    "metrics": {
+      "h1": "Spaces shaped by intention.",
+      "scrollWidth": 1440,
+      "width": 1440
+    }
+  },
+  {
+    "name": "journal",
+    "path": "/journal",
+    "device": "desktop",
+    "url": "http://localhost:3001/journal",
+    "metrics": {
+      "h1": "Thoughts on place, space and possibility.",
+      "scrollWidth": 1440,
+      "width": 1440
+    }
+  },
+  {
+    "name": "contact",
+    "path": "/contact",
+    "device": "desktop",
+    "url": "http://localhost:3001/contact",
+    "metrics": {
+      "h1": "The first step is a conversation.",
+      "scrollWidth": 1440,
+      "width": 1440
+    }
+  },
+  {
+    "name": "founder",
+    "path": "/founder-journey",
+    "device": "desktop",
+    "url": "http://localhost:3001/founder-journey",
+    "metrics": {
+      "h1": "A journey shaped by many chapters.",
+      "scrollWidth": 1440,
+      "width": 1440
+    }
+  },
+  {
+    "name": "project-unavailable",
+    "path": "/projects/not-a-published-project",
+    "device": "desktop",
+    "url": "http://localhost:3001/projects/not-a-published-project",
+    "metrics": {
+      "h1": "Space Not Found",
+      "scrollWidth": 1440,
+      "width": 1440
+    }
+  },
+  {
+    "name": "article-unavailable",
+    "path": "/journal/not-a-published-article",
+    "device": "desktop",
+    "url": "http://localhost:3001/journal/not-a-published-article",
+    "metrics": {
+      "h1": "Space Not Found",
+      "scrollWidth": 1440,
+      "width": 1440
+    }
+  },
+  {
+    "name": "home",
+    "path": "/",
+    "device": "mobile",
+    "url": "http://localhost:3001/",
+    "metrics": {
+      "h1": "A place tobelong.A future tobuild.",
+      "scrollWidth": 390,
+      "width": 390
+    }
+  },
+  {
+    "name": "about",
+    "path": "/about",
+    "device": "mobile",
+    "url": "http://localhost:3001/about",
+    "metrics": {
+      "h1": "Building spaces rooted in trust, permanence and clarity.",
+      "scrollWidth": 390,
+      "width": 390
+    }
+  },
+  {
+    "name": "projects",
+    "path": "/projects",
+    "device": "mobile",
+    "url": "http://localhost:3001/projects",
+    "metrics": {
+      "h1": "Spaces shaped by intention.",
+      "scrollWidth": 390,
+      "width": 390
+    }
+  },
+  {
+    "name": "journal",
+    "path": "/journal",
+    "device": "mobile",
+    "url": "http://localhost:3001/journal",
+    "metrics": {
+      "h1": "Thoughts on place, space and possibility.",
+      "scrollWidth": 390,
+      "width": 390
+    }
+  },
+  {
+    "name": "contact",
+    "path": "/contact",
+    "device": "mobile",
+    "url": "http://localhost:3001/contact",
+    "metrics": {
+      "h1": "The first step is a conversation.",
+      "scrollWidth": 390,
+      "width": 390
+    }
+  },
+  {
+    "name": "founder",
+    "path": "/founder-journey",
+    "device": "mobile",
+    "url": "http://localhost:3001/founder-journey",
+    "metrics": {
+      "h1": "A journey shaped by many chapters.",
+      "scrollWidth": 390,
+      "width": 390
+    }
+  },
+  {
+    "name": "project-unavailable",
+    "path": "/projects/not-a-published-project",
+    "device": "mobile",
+    "url": "http://localhost:3001/projects/not-a-published-project",
+    "metrics": {
+      "h1": "Space Not Found",
+      "scrollWidth": 390,
+      "width": 390
+    }
+  },
+  {
+    "name": "article-unavailable",
+    "path": "/journal/not-a-published-article",
+    "device": "mobile",
+    "url": "http://localhost:3001/journal/not-a-published-article",
+    "metrics": {
+      "h1": "Space Not Found",
+      "scrollWidth": 390,
+      "width": 390
+    }
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "desktop": {
+    "initial": "43°",
+    "dragged": "-132°",
+    "reset": "43°",
+    "zoomScreenshots": [
+      "3d-initial.jpg",
+      "3d-zoomed.jpg"
+    ]
+  },
+  "mobile": {
+    "fallbackVisible": true,
+    "keyboardBefore": "43°",
+    "keyboardAfter": "28°",
+    "physicalTouchTested": false
+  }
+}

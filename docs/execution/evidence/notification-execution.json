@@ -1,0 +1,125 @@
+{
+  "engine": "PGlite PostgreSQL (isolated in-memory test DB, not deployed Supabase)",
+  "newEnquiryExecution": {
+    "failed": 0,
+    "run_id": "f8316805-a53c-44ab-b741-49ff64adf20e",
+    "delivered": 2
+  },
+  "followupExecution": {
+    "failed": 0,
+    "run_id": "95b0e15f-bbb6-4f3c-ae46-7cc086528040",
+    "delivered": 2
+  },
+  "retryFailure": {
+    "failed": 1,
+    "run_id": "8790829c-9baf-47bf-bbb6-a0b5a042d7b1",
+    "delivered": 0
+  },
+  "recoveredExecution": {
+    "failed": 0,
+    "run_id": "9eab252d-f115-4212-92fb-5859111b7173",
+    "delivered": 1
+  },
+  "auditRollbackVerified": true,
+  "terminalFailureVerified": true,
+  "summaryIdempotencyVerified": true,
+  "staleReminderSuppressionVerified": true,
+  "nonAdminDenied": true,
+  "duplicateAndArchiveVerified": true,
+  "notifications": [
+    {
+      "category": "ENQUIRY_RECEIVED",
+      "title": "ENQUIRY RECEIVED"
+    },
+    {
+      "category": "UNCONTACTED",
+      "title": "Enquiry awaiting contact"
+    },
+    {
+      "category": "ENQUIRY_UPDATED",
+      "title": "ENQUIRY UPDATED"
+    },
+    {
+      "category": "FOLLOWUP_OVERDUE",
+      "title": "Follow-up overdue"
+    },
+    {
+      "category": "RETRY_TEST",
+      "title": "Retry test"
+    },
+    {
+      "category": "SYSTEM_HEALTH",
+      "title": "Notification needs attention"
+    },
+    {
+      "category": "DAILY_SUMMARY",
+      "title": "Daily activity"
+    },
+    {
+      "category": "WEEKLY_SUMMARY",
+      "title": "Weekly activity"
+    }
+  ],
+  "runs": [
+    {
+      "delivered": 2,
+      "failed": 0
+    },
+    {
+      "delivered": 0,
+      "failed": 0
+    },
+    {
+      "delivered": 2,
+      "failed": 0
+    },
+    {
+      "delivered": 0,
+      "failed": 0
+    },
+    {
+      "delivered": 0,
+      "failed": 1
+    },
+    {
+      "delivered": 1,
+      "failed": 0
+    },
+    {
+      "delivered": 0,
+      "failed": 0
+    },
+    {
+      "delivered": 0,
+      "failed": 1
+    },
+    {
+      "delivered": 0,
+      "failed": 1
+    },
+    {
+      "delivered": 0,
+      "failed": 1
+    },
+    {
+      "delivered": 0,
+      "failed": 1
+    },
+    {
+      "delivered": 0,
+      "failed": 1
+    },
+    {
+      "delivered": 1,
+      "failed": 0
+    },
+    {
+      "delivered": 2,
+      "failed": 0
+    },
+    {
+      "delivered": 0,
+      "failed": 0
+    }
+  ]
+}

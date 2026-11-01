@@ -1,0 +1,302 @@
+{
+  "base": "http://localhost:3001",
+  "date": "2026-11-01T19:50:20.151Z",
+  "checks": [
+    {
+      "name": "Public availability",
+      "path": "/",
+      "expected": 200,
+      "status": 200,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Public availability",
+      "path": "/about",
+      "expected": 200,
+      "status": 200,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Public availability",
+      "path": "/projects",
+      "expected": 200,
+      "status": 200,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Public availability",
+      "path": "/journal",
+      "expected": 200,
+      "status": 200,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Public availability",
+      "path": "/contact",
+      "expected": 200,
+      "status": 200,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Public availability",
+      "path": "/founder-journey",
+      "expected": 200,
+      "status": 200,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Public availability",
+      "path": "/robots.txt",
+      "expected": 200,
+      "status": 200,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Public availability",
+      "path": "/sitemap.xml",
+      "expected": 200,
+      "status": 200,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Public availability",
+      "path": "/opengraph-image",
+      "expected": 200,
+      "status": 200,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Unavailable content stays private",
+      "path": "/projects/not-a-published-project",
+      "expected": 404,
+      "status": 404,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Unavailable content stays private",
+      "path": "/journal/not-a-published-article",
+      "expected": 404,
+      "status": 404,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Protected route",
+      "path": "/admin/dashboard",
+      "expected": 307,
+      "status": 307,
+      "passed": true,
+      "redirect": "/admin/login?next=%2Fadmin%2Fdashboard"
+    },
+    {
+      "name": "Protected route",
+      "path": "/admin/projects",
+      "expected": 307,
+      "status": 307,
+      "passed": true,
+      "redirect": "/admin/login?next=%2Fadmin%2Fprojects"
+    },
+    {
+      "name": "Protected route",
+      "path": "/admin/projects/new",
+      "expected": 307,
+      "status": 307,
+      "passed": true,
+      "redirect": "/admin/login?next=%2Fadmin%2Fprojects%2Fnew"
+    },
+    {
+      "name": "Protected route",
+      "path": "/admin/enquiries",
+      "expected": 307,
+      "status": 307,
+      "passed": true,
+      "redirect": "/admin/login?next=%2Fadmin%2Fenquiries"
+    },
+    {
+      "name": "Protected route",
+      "path": "/admin/followups",
+      "expected": 307,
+      "status": 307,
+      "passed": true,
+      "redirect": "/admin/login?next=%2Fadmin%2Ffollowups"
+    },
+    {
+      "name": "Protected route",
+      "path": "/admin/notifications",
+      "expected": 307,
+      "status": 307,
+      "passed": true,
+      "redirect": "/admin/login?next=%2Fadmin%2Fnotifications"
+    },
+    {
+      "name": "Protected route",
+      "path": "/admin/settings",
+      "expected": 307,
+      "status": 307,
+      "passed": true,
+      "redirect": "/admin/login?next=%2Fadmin%2Fsettings"
+    },
+    {
+      "name": "Protected route",
+      "path": "/admin/analytics",
+      "expected": 307,
+      "status": 307,
+      "passed": true,
+      "redirect": "/admin/login?next=%2Fadmin%2Fanalytics"
+    },
+    {
+      "name": "Protected route",
+      "path": "/admin/journal",
+      "expected": 307,
+      "status": 307,
+      "passed": true,
+      "redirect": "/admin/login?next=%2Fadmin%2Fjournal"
+    },
+    {
+      "name": "Anonymous read denied",
+      "path": "/api/admin/projects",
+      "expected": 401,
+      "status": 401,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Anonymous read denied",
+      "path": "/api/admin/enquiries",
+      "expected": 401,
+      "status": 401,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Anonymous read denied",
+      "path": "/api/admin/operations",
+      "expected": 401,
+      "status": 401,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Anonymous read denied",
+      "path": "/api/admin/journal",
+      "expected": 401,
+      "status": 401,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Anonymous read denied",
+      "path": "/api/admin/projects/media",
+      "expected": 401,
+      "status": 401,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Anonymous write denied",
+      "path": "/api/admin/projects/actions",
+      "expected": 401,
+      "status": 401,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Anonymous write denied",
+      "path": "/api/admin/operations",
+      "expected": 401,
+      "status": 401,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Anonymous write denied",
+      "path": "/api/admin/journal",
+      "expected": 401,
+      "status": 401,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Anonymous write denied",
+      "path": "/api/admin/projects/media",
+      "expected": 401,
+      "status": 401,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Invalid phone rejected",
+      "path": "/api/enquiries",
+      "expected": 422,
+      "status": 422,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Honeypot rejected",
+      "path": "/api/enquiries",
+      "expected": 422,
+      "status": 422,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Project required for project enquiry",
+      "path": "/api/enquiries",
+      "expected": 422,
+      "status": 422,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Consent rejected",
+      "path": "/api/enquiries",
+      "expected": 422,
+      "status": 422,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Cross-origin rejected",
+      "path": "/api/enquiries",
+      "expected": 403,
+      "status": 403,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Oversized payload rejected",
+      "path": "/api/enquiries",
+      "expected": 413,
+      "status": 413,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Fifth invalid attempt rejected",
+      "path": "/api/enquiries",
+      "expected": 422,
+      "status": 422,
+      "passed": true,
+      "redirect": null
+    },
+    {
+      "name": "Rate limit enforced",
+      "path": "/api/enquiries",
+      "expected": 429,
+      "status": 429,
+      "passed": true,
+      "redirect": null
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "requested": "/admin/login",
+    "actual": "http://localhost:3001/admin/login",
+    "authenticatedWorkspaceCaptured": false
+  },
+  {
+    "requested": "/admin/dashboard",
+    "actual": "http://localhost:3001/admin/login?next=%2Fadmin%2Fdashboard",
+    "authenticatedWorkspaceCaptured": false
+  },
+  {
+    "requested": "/admin/projects",
+    "actual": "http://localhost:3001/admin/login?next=%2Fadmin%2Fprojects",
+    "authenticatedWorkspaceCaptured": false
+  },
+  {
+    "requested": "/admin/projects/new",
+    "actual": "http://localhost:3001/admin/login?next=%2Fadmin%2Fprojects%2Fnew",
+    "authenticatedWorkspaceCaptured": false
+  },
+  {
+    "requested": "/admin/projects/00000000-0000-4000-8000-000000000000/edit",
+    "actual": "http://localhost:3001/admin/login?next=%2Fadmin%2Fprojects%2F00000000-0000-4000-8000-000000000000%2Fedit",
+    "authenticatedWorkspaceCaptured": false
+  },
+  {
+    "requested": "/admin/projects/00000000-0000-4000-8000-000000000000/preview",
+    "actual": "http://localhost:3001/admin/login?next=%2Fadmin%2Fprojects%2F00000000-0000-4000-8000-000000000000%2Fpreview",
+    "authenticatedWorkspaceCaptured": false
+  },
+  {
+    "requested": "/admin/enquiries",
+    "actual": "http://localhost:3001/admin/login?next=%2Fadmin%2Fenquiries",
+    "authenticatedWorkspaceCaptured": false
+  },
+  {
+    "requested": "/admin/followups",
+    "actual": "http://localhost:3001/admin/login?next=%2Fadmin%2Ffollowups",
+    "authenticatedWorkspaceCaptured": false
+  },
+  {
+    "requested": "/admin/notifications",
+    "actual": "http://localhost:3001/admin/login?next=%2Fadmin%2Fnotifications",
+    "authenticatedWorkspaceCaptured": false
+  },
+  {
+    "requested": "/admin/settings",
+    "actual": "http://localhost:3001/admin/login?next=%2Fadmin%2Fsettings",
+    "authenticatedWorkspaceCaptured": false
+  },
+  {
+    "requested": "/admin/analytics",
+    "actual": "http://localhost:3001/admin/login?next=%2Fadmin%2Fanalytics",
+    "authenticatedWorkspaceCaptured": false
+  },
+  {
+    "requested": "/admin/journal",
+    "actual": "http://localhost:3001/admin/login?next=%2Fadmin%2Fjournal",
+    "authenticatedWorkspaceCaptured": false
+  }
+]

@@ -27,3 +27,14 @@ The original acceptance evidence in `docs/acceptance` is retained. Current work 
 - A database worker creates in-app reminders for enquiry/SLA/follow-up/daily/weekly events, records executions and deduplicates jobs. An optional pg_cron setup script is supplied separately; it has **not** been enabled on any deployed project.
 - Real PostgreSQL execution via isolated in-memory PGlite applied all migrations and verified enquiry notifications, SLA reminders, overdue followups, idempotency, status audit and anonymous denial. Evidence is test-database execution, **not deployed Supabase or external delivery**.
 - Migration has not been applied to the existing backend. Production schema changes, external delivery and live scheduler verification remain gated by the user's rollout constraints and missing isolated Supabase access.
+
+
+## Final verified checkpoint
+
+Source commits: `8fbf83d` (security/tests/enquiries), `16eccc0` (real 3D/motion), `00499ff` (persisted operations), `7f19358` (public content/SEO/performance), `eac4f1c` (full-frame image sizing), `f765785` (stale reminder suppression). Baseline evidence is committed as `5694c40`.
+
+Final checks: lint 0 errors/warnings; build exit 0; 118 tests pass, 18 explicit external skips, 0 fail; 37/37 HTTP checks; latest Lighthouse home 95/100/100/100 and contact 80/100/100/100. Prior higher/lower Lighthouse runs are retained to show measurement variation.
+
+The owner confirmed the domain is not final and an isolated Supabase test project is unavailable. The existing environment files and original untracked Supabase CLI files remain untouched. No production schema/scheduler changes, real external sends, approved-company content publication or deployment were performed. Authenticated acceptance and unattended hosted execution remain BLOCKED.
+
+Current row counts: 35 DONE / 381 PARTIAL / 43 BLOCKED, preserving all 459 IDs. The final evidence gallery distinguishes real public screens, 3D interactions and protected-admin redirects. See `docs/execution/ACCEPTANCE_UPDATE.md` for the complete scope and remaining engineering/business dependencies.
