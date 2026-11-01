@@ -1,0 +1,9 @@
+
+> viruksham-estates@0.1.0 start
+> next start --port 3000
+
+▲ Next.js 16.4.0
+- Local:         http://localhost:3000
+- Network:       http://10.67.8.154:3000
+✓ Ready in 403ms
+✓ Running next.config.ts took 54ms

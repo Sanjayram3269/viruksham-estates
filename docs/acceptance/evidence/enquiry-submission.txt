@@ -1,0 +1,99 @@
+- banner:
+  - link "Viruksham Estates home":
+    - /url: /
+    - img "Viruksham Estates tree emblem"
+    - generic: Viruksham Estates
+    - generic: Spaces with meaning
+  - button "Open navigation menu":
+- main:
+  - generic: Get in touch
+  - heading "The first step is a conversation." [level=1]
+  - paragraph: Tell us what you are looking for. Whether it is a future home, a site visit or a conversation about our work, we will help you find the right next step.
+  - img "Contemporary residential architecture and landscaped outdoor space"
+  - paragraph: We’re here to help
+  - heading "Make it a good beginning." [level=2]
+  - paragraph: Send a note with the details that matter to you. Our team can follow up using your preferred contact method.
+  - heading "Office" [level=3]
+  - paragraph: 10, Gandhi St, State Bank Of India Colony, Chitlapakkam, Tambaram, Tamil Nadu 600064
+  - link "Get directions":
+    - /url: https://www.google.com/maps/search/?api=1&query=10%2C%20Gandhi%20St%2C%20State%20Bank%20Of%20India%20Colony%2C%20Chitlapakkam%2C%20Tambaram%2C%20Tamil%20Nadu%20600064
+    - text: Get directions
+  - heading "Hours" [level=3]
+  - paragraph: Monday – Saturday
+  - paragraph: 9:00 AM – 6:00 PM IST
+  - heading "Prefer a message?" [level=3]
+  - paragraph: Select WhatsApp or phone as your preferred contact method in the enquiry form.
+  - link "Explore projects first":
+    - /url: /projects
+    - text: Explore projects first
+  - paragraph: Your enquiry
+  - heading "Tell us a little more." [level=2]
+  - paragraph: Fields marked required help us respond to your request.
+  - status:
+    - generic: Thank you. Your enquiry has been received.
+  - generic: Full name *
+  - textbox "Full name *":
+    - /placeholder: Your full name
+  - generic: Email address *
+  - textbox "Email address *":
+    - /placeholder: you@example.com
+  - generic: Phone number *
+  - textbox "Phone number *":
+    - /placeholder: +91 00000 00000
+  - generic: Enquiry type *
+  - combobox "Enquiry type *":
+    - option "General enquiry" [selected]
+    - option "Project specific"
+    - option "Request a site visit"
+    - option "Partnership / investor"
+  - generic: Preferred contact method *
+  - combobox "Preferred contact method *":
+    - option "Email" [selected]
+    - option "Phone call"
+    - option "WhatsApp"
+  - generic: How can we help? *
+  - textbox "How can we help? *":
+    - /placeholder: Tell us what you are looking for…
+  - checkbox "I consent to being contacted by Viruksham Estates regarding this enquiry."
+  - generic: I consent to being contacted by Viruksham Estates regarding this enquiry.
+  - button "Send enquiry":
+    - text: Send enquiry
+  - paragraph: Your details are used to respond to this enquiry. Please do not include sensitive financial or identity information.
+- contentinfo:
+  - link "Viruksham Estates home":
+    - /url: /
+    - img "Viruksham Estates tree emblem"
+    - generic: Viruksham Estates
+    - generic: Spaces with meaning
+  - paragraph: Thoughtfully considered spaces, grounded in place, made for the lives that unfold within them.
+  - link "Begin a conversation":
+    - /url: /contact
+    - text: Begin a conversation
+  - paragraph: Explore
+  - navigation:
+    - link "Projects":
+      - /url: /projects
+    - link "Our story":
+      - /url: /about
+    - link "Journal":
+      - /url: /journal
+    - link "Contact":
+      - /url: /contact
+  - paragraph: Visit or contact us
+  - paragraph:
+    - text: 10, Gandhi St, State Bank Of India Colony, Chitlapakkam, Tambaram, Tamil Nadu 600064
+    - link "Get directions":
+      - /url: https://www.google.com/maps/search/?api=1&query=10%2C%20Gandhi%20St%2C%20State%20Bank%20Of%20India%20Colony%2C%20Chitlapakkam%2C%20Tambaram%2C%20Tamil%20Nadu%20600064
+  - paragraph:
+    - text: Reach us through our enquiry form
+  - link "Send an enquiry":
+    - /url: /contact
+    - text: Send an enquiry
+  - paragraph: © 2026 Viruksham Estates. All rights reserved.
+  - link "Admin portal":
+    - /url: /admin/login
+    - text: Admin portal
+  - link "Founder’s journey":
+    - /url: /founder-journey
+  - generic: Designed with intention
+- alert

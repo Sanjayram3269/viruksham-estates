@@ -1,0 +1,182 @@
+[
+  {
+    "name": "home",
+    "path": "/",
+    "url": "http://localhost:3000/",
+    "metrics": {
+      "h1": [
+        "A place tobelong.A future tobuild."
+      ],
+      "scrollWidth": 390,
+      "width": 390
+    }
+  },
+  {
+    "name": "about",
+    "path": "/about",
+    "url": "http://localhost:3000/about",
+    "metrics": {
+      "h1": [
+        "Building spaces rooted in trust, permanence and clarity."
+      ],
+      "scrollWidth": 390,
+      "width": 390
+    }
+  },
+  {
+    "name": "projects",
+    "path": "/projects",
+    "url": "http://localhost:3000/projects",
+    "metrics": {
+      "h1": [
+        "Spaces shaped by intention."
+      ],
+      "scrollWidth": 390,
+      "width": 390
+    }
+  },
+  {
+    "name": "project-catalog-detail",
+    "path": "/projects/gemss-paark-villivalam-walajahbad",
+    "url": "http://localhost:3000/projects/gemss-paark-villivalam-walajahbad",
+    "metrics": {
+      "h1": [
+        "Gemss Paark"
+      ],
+      "scrollWidth": 390,
+      "width": 390
+    }
+  },
+  {
+    "name": "project-live-detail",
+    "path": "/projects/anugraham-nagar-1",
+    "url": "http://localhost:3000/projects/anugraham-nagar-1",
+    "metrics": {
+      "h1": [
+        "Space Not Found"
+      ],
+      "scrollWidth": 390,
+      "width": 390
+    }
+  },
+  {
+    "name": "journal",
+    "path": "/journal",
+    "url": "http://localhost:3000/journal",
+    "metrics": {
+      "h1": [
+        "Thoughts on place, space and possibility."
+      ],
+      "scrollWidth": 390,
+      "width": 390
+    }
+  },
+  {
+    "name": "journal-detail-unavailable",
+    "path": "/journal/_placeholder",
+    "url": "http://localhost:3000/journal/_placeholder",
+    "metrics": {
+      "h1": [
+        "Space Not Found"
+      ],
+      "scrollWidth": 390,
+      "width": 390
+    }
+  },
+  {
+    "name": "contact",
+    "path": "/contact",
+    "url": "http://localhost:3000/contact",
+    "metrics": {
+      "h1": [
+        "The first step is a conversation."
+      ],
+      "scrollWidth": 390,
+      "width": 390
+    }
+  },
+  {
+    "name": "founder-journey",
+    "path": "/founder-journey",
+    "url": "http://localhost:3000/founder-journey",
+    "metrics": {
+      "h1": [
+        "A journey shaped by many chapters."
+      ],
+      "scrollWidth": 390,
+      "width": 390
+    }
+  },
+  {
+    "name": "admin-login",
+    "path": "/admin/login",
+    "url": "http://localhost:3000/admin/login",
+    "metrics": {
+      "h1": [
+        "Viruksham Estates"
+      ],
+      "scrollWidth": 390,
+      "width": 390
+    }
+  },
+  {
+    "name": "admin-dashboard",
+    "path": "/admin/dashboard",
+    "url": "http://localhost:3000/admin/login?next=%2Fadmin%2Fdashboard",
+    "metrics": {
+      "h1": [
+        "Viruksham Estates"
+      ],
+      "scrollWidth": 390,
+      "width": 390
+    }
+  },
+  {
+    "name": "admin-projects",
+    "path": "/admin/projects",
+    "url": "http://localhost:3000/admin/login?next=%2Fadmin%2Fprojects",
+    "metrics": {
+      "h1": [
+        "Viruksham Estates"
+      ],
+      "scrollWidth": 390,
+      "width": 390
+    }
+  },
+  {
+    "name": "admin-project-new",
+    "path": "/admin/projects/new",
+    "url": "http://localhost:3000/admin/login?next=%2Fadmin%2Fprojects%2Fnew",
+    "metrics": {
+      "h1": [
+        "Viruksham Estates"
+      ],
+      "scrollWidth": 390,
+      "width": 390
+    }
+  },
+  {
+    "name": "admin-project-edit",
+    "path": "/admin/projects/00000000-0000-0000-0000-000000000000/edit",
+    "url": "http://localhost:3000/admin/login?next=%2Fadmin%2Fprojects%2F00000000-0000-0000-0000-000000000000%2Fedit",
+    "metrics": {
+      "h1": [
+        "Viruksham Estates"
+      ],
+      "scrollWidth": 390,
+      "width": 390
+    }
+  },
+  {
+    "name": "admin-enquiries",
+    "path": "/admin/enquiries",
+    "url": "http://localhost:3000/admin/login?next=%2Fadmin%2Fenquiries",
+    "metrics": {
+      "h1": [
+        "Viruksham Estates"
+      ],
+      "scrollWidth": 390,
+      "width": 390
+    }
+  }
+]

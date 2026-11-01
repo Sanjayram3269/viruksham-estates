@@ -1,0 +1,4141 @@
+{
+  "date": "2026-11-02",
+  "counts": {
+    "DONE": 20,
+    "PARTIAL": 314,
+    "BLOCKED": 125
+  },
+  "rows": [
+    {
+      "id": "R001",
+      "line": 129,
+      "section": "PHASE A — FULL CODEBASE AUDIT AND EXECUTION ROADMAP",
+      "task": "Inspect the complete repository.",
+      "status": "PARTIAL",
+      "reason": "Repository, routes, auth, APIs, migrations and tests inspected; authenticated UI and runtime database behavior remain unverified.",
+      "priority": "P0"
+    },
+    {
+      "id": "R002",
+      "line": 130,
+      "section": "PHASE A — FULL CODEBASE AUDIT AND EXECUTION ROADMAP",
+      "task": "Understand existing layouts, sections, components and design tokens.",
+      "status": "PARTIAL",
+      "reason": "Repository, routes, auth, APIs, migrations and tests inspected; authenticated UI and runtime database behavior remain unverified.",
+      "priority": "P0"
+    },
+    {
+      "id": "R003",
+      "line": 131,
+      "section": "PHASE A — FULL CODEBASE AUDIT AND EXECUTION ROADMAP",
+      "task": "Inspect all public pages and admin pages.",
+      "status": "PARTIAL",
+      "reason": "Repository, routes, auth, APIs, migrations and tests inspected; authenticated UI and runtime database behavior remain unverified.",
+      "priority": "P0"
+    },
+    {
+      "id": "R004",
+      "line": 132,
+      "section": "PHASE A — FULL CODEBASE AUDIT AND EXECUTION ROADMAP",
+      "task": "Inspect Supabase schemas and migrations.",
+      "status": "PARTIAL",
+      "reason": "Repository, routes, auth, APIs, migrations and tests inspected; authenticated UI and runtime database behavior remain unverified.",
+      "priority": "P0"
+    },
+    {
+      "id": "R005",
+      "line": 133,
+      "section": "PHASE A — FULL CODEBASE AUDIT AND EXECUTION ROADMAP",
+      "task": "Understand existing authentication and authorization.",
+      "status": "PARTIAL",
+      "reason": "Repository, routes, auth, APIs, migrations and tests inspected; authenticated UI and runtime database behavior remain unverified.",
+      "priority": "P0"
+    },
+    {
+      "id": "R006",
+      "line": 134,
+      "section": "PHASE A — FULL CODEBASE AUDIT AND EXECUTION ROADMAP",
+      "task": "Inspect project CRUD operations.",
+      "status": "PARTIAL",
+      "reason": "Repository, routes, auth, APIs, migrations and tests inspected; authenticated UI and runtime database behavior remain unverified.",
+      "priority": "P0"
+    },
+    {
+      "id": "R007",
+      "line": 135,
+      "section": "PHASE A — FULL CODEBASE AUDIT AND EXECUTION ROADMAP",
+      "task": "Inspect enquiry submission and status management.",
+      "status": "PARTIAL",
+      "reason": "Repository, routes, auth, APIs, migrations and tests inspected; authenticated UI and runtime database behavior remain unverified.",
+      "priority": "P0"
+    },
+    {
+      "id": "R008",
+      "line": 136,
+      "section": "PHASE A — FULL CODEBASE AUDIT AND EXECUTION ROADMAP",
+      "task": "Identify existing notification and activity-log functionality.",
+      "status": "PARTIAL",
+      "reason": "Repository, routes, auth, APIs, migrations and tests inspected; authenticated UI and runtime database behavior remain unverified.",
+      "priority": "P0"
+    },
+    {
+      "id": "R009",
+      "line": 137,
+      "section": "PHASE A — FULL CODEBASE AUDIT AND EXECUTION ROADMAP",
+      "task": "Identify duplicated components and unnecessary dependencies.",
+      "status": "PARTIAL",
+      "reason": "Repository, routes, auth, APIs, migrations and tests inspected; authenticated UI and runtime database behavior remain unverified.",
+      "priority": "P0"
+    },
+    {
+      "id": "R010",
+      "line": 138,
+      "section": "PHASE A — FULL CODEBASE AUDIT AND EXECUTION ROADMAP",
+      "task": "Identify broken, incomplete, placeholder or partially implemented features.",
+      "status": "PARTIAL",
+      "reason": "Repository, routes, auth, APIs, migrations and tests inspected; authenticated UI and runtime database behavior remain unverified.",
+      "priority": "P0"
+    },
+    {
+      "id": "R011",
+      "line": 144,
+      "section": "PHASE A — FULL CODEBASE AUDIT AND EXECUTION ROADMAP",
+      "task": "DONE AND VERIFIED",
+      "status": "PARTIAL",
+      "reason": "Repository, routes, auth, APIs, migrations and tests inspected; authenticated UI and runtime database behavior remain unverified.",
+      "priority": "P0"
+    },
+    {
+      "id": "R012",
+      "line": 145,
+      "section": "PHASE A — FULL CODEBASE AUDIT AND EXECUTION ROADMAP",
+      "task": "IMPLEMENTED BUT NOT VERIFIED",
+      "status": "PARTIAL",
+      "reason": "Repository, routes, auth, APIs, migrations and tests inspected; authenticated UI and runtime database behavior remain unverified.",
+      "priority": "P0"
+    },
+    {
+      "id": "R013",
+      "line": 146,
+      "section": "PHASE A — FULL CODEBASE AUDIT AND EXECUTION ROADMAP",
+      "task": "PARTIALLY IMPLEMENTED",
+      "status": "PARTIAL",
+      "reason": "Repository, routes, auth, APIs, migrations and tests inspected; authenticated UI and runtime database behavior remain unverified.",
+      "priority": "P0"
+    },
+    {
+      "id": "R014",
+      "line": 147,
+      "section": "PHASE A — FULL CODEBASE AUDIT AND EXECUTION ROADMAP",
+      "task": "NOT IMPLEMENTED",
+      "status": "PARTIAL",
+      "reason": "Repository, routes, auth, APIs, migrations and tests inspected; authenticated UI and runtime database behavior remain unverified.",
+      "priority": "P0"
+    },
+    {
+      "id": "R015",
+      "line": 148,
+      "section": "PHASE A — FULL CODEBASE AUDIT AND EXECUTION ROADMAP",
+      "task": "BLOCKED BY REQUIRED BUSINESS INPUT",
+      "status": "PARTIAL",
+      "reason": "Repository, routes, auth, APIs, migrations and tests inspected; authenticated UI and runtime database behavior remain unverified.",
+      "priority": "P0"
+    },
+    {
+      "id": "R016",
+      "line": 153,
+      "section": "PHASE A — FULL CODEBASE AUDIT AND EXECUTION ROADMAP",
+      "task": "docs/PRODUCT_ROADMAP.md",
+      "status": "PARTIAL",
+      "reason": "Repository, routes, auth, APIs, migrations and tests inspected; authenticated UI and runtime database behavior remain unverified.",
+      "priority": "P0"
+    },
+    {
+      "id": "R017",
+      "line": 154,
+      "section": "PHASE A — FULL CODEBASE AUDIT AND EXECUTION ROADMAP",
+      "task": "docs/IMPLEMENTATION_CHECKLIST.md",
+      "status": "PARTIAL",
+      "reason": "Repository, routes, auth, APIs, migrations and tests inspected; authenticated UI and runtime database behavior remain unverified.",
+      "priority": "P0"
+    },
+    {
+      "id": "R018",
+      "line": 155,
+      "section": "PHASE A — FULL CODEBASE AUDIT AND EXECUTION ROADMAP",
+      "task": "docs/TECHNICAL_ARCHITECTURE.md",
+      "status": "PARTIAL",
+      "reason": "Repository, routes, auth, APIs, migrations and tests inspected; authenticated UI and runtime database behavior remain unverified.",
+      "priority": "P0"
+    },
+    {
+      "id": "R019",
+      "line": 156,
+      "section": "PHASE A — FULL CODEBASE AUDIT AND EXECUTION ROADMAP",
+      "task": "docs/QA_AND_ACCEPTANCE.md",
+      "status": "PARTIAL",
+      "reason": "Repository, routes, auth, APIs, migrations and tests inspected; authenticated UI and runtime database behavior remain unverified.",
+      "priority": "P0"
+    },
+    {
+      "id": "R020",
+      "line": 171,
+      "section": "Typography",
+      "task": "Distinctive editorial typography.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R021",
+      "line": 172,
+      "section": "Typography",
+      "task": "Sophisticated serif headlines.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R022",
+      "line": 173,
+      "section": "Typography",
+      "task": "Highly readable modern sans-serif body text.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R023",
+      "line": 174,
+      "section": "Typography",
+      "task": "Strong hierarchy between headlines, descriptions, labels and metadata.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R024",
+      "line": 175,
+      "section": "Typography",
+      "task": "Carefully controlled line lengths and whitespace.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R025",
+      "line": 179,
+      "section": "Colour system",
+      "task": "Deep forest and charcoal tones.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R026",
+      "line": 180,
+      "section": "Colour system",
+      "task": "Warm ivory and natural stone.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R027",
+      "line": 181,
+      "section": "Colour system",
+      "task": "Muted bronze and champagne accents.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R028",
+      "line": 182,
+      "section": "Colour system",
+      "task": "Selective lime or botanical highlights.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R029",
+      "line": 183,
+      "section": "Colour system",
+      "task": "Dark immersive backgrounds for showcase sections.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R030",
+      "line": 189,
+      "section": "Surface and material design",
+      "task": "Frosted glass panels.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R031",
+      "line": 190,
+      "section": "Surface and material design",
+      "task": "Glassmorphism.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R032",
+      "line": 191,
+      "section": "Surface and material design",
+      "task": "Layered translucent surfaces.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R033",
+      "line": 192,
+      "section": "Surface and material design",
+      "task": "Soft architectural shadows.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R034",
+      "line": 193,
+      "section": "Surface and material design",
+      "task": "Subtle grain and texture.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R035",
+      "line": 194,
+      "section": "Surface and material design",
+      "task": "Refined borders.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R036",
+      "line": 195,
+      "section": "Surface and material design",
+      "task": "Light diffusion.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R037",
+      "line": 196,
+      "section": "Surface and material design",
+      "task": "Water-like glow effects.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R038",
+      "line": 197,
+      "section": "Surface and material design",
+      "task": "Depth and perspective.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R039",
+      "line": 203,
+      "section": "Interaction language",
+      "task": "Page transitions.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R040",
+      "line": 204,
+      "section": "Interaction language",
+      "task": "Scroll reveals.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R041",
+      "line": 205,
+      "section": "Interaction language",
+      "task": "Hover states.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R042",
+      "line": 206,
+      "section": "Interaction language",
+      "task": "Button interactions.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R043",
+      "line": 207,
+      "section": "Interaction language",
+      "task": "Navigation transitions.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R044",
+      "line": 208,
+      "section": "Interaction language",
+      "task": "Image reveals.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R045",
+      "line": 209,
+      "section": "Interaction language",
+      "task": "Cursor interactions.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R046",
+      "line": 210,
+      "section": "Interaction language",
+      "task": "Loading states.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R047",
+      "line": 211,
+      "section": "Interaction language",
+      "task": "Reduced-motion alternatives.",
+      "status": "PARTIAL",
+      "reason": "Tokens, serif headings, CSS surfaces and HeroFadeIn exist; screenshots show repeated green surfaces and low-contrast link CTAs. Full interaction system incomplete.",
+      "priority": "P0"
+    },
+    {
+      "id": "R048",
+      "line": 231,
+      "section": "C1. Homepage",
+      "task": "Full-screen or near-full-screen architectural hero.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R049",
+      "line": 232,
+      "section": "C1. Homepage",
+      "task": "Strong emotional headline focused on belonging, lifestyle, ownership and future value.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R050",
+      "line": 233,
+      "section": "C1. Homepage",
+      "task": "Immersive background movement.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R051",
+      "line": 234,
+      "section": "C1. Homepage",
+      "task": "Sophisticated image or 3D reveal.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R052",
+      "line": 235,
+      "section": "C1. Homepage",
+      "task": "Layered foreground and background elements.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R053",
+      "line": 236,
+      "section": "C1. Homepage",
+      "task": "Elegant navigation.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R054",
+      "line": 237,
+      "section": "C1. Homepage",
+      "task": "Scroll-triggered transitions.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R055",
+      "line": 238,
+      "section": "C1. Homepage",
+      "task": "Strong primary enquiry CTA.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R056",
+      "line": 239,
+      "section": "C1. Homepage",
+      "task": "Secondary project exploration CTA.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R057",
+      "line": 244,
+      "section": "C1. Homepage",
+      "task": "A 3D building or house composition.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R058",
+      "line": 245,
+      "section": "C1. Homepage",
+      "task": "Camera movement on scroll.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R059",
+      "line": 246,
+      "section": "C1. Homepage",
+      "task": "Perspective depth.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R060",
+      "line": 247,
+      "section": "C1. Homepage",
+      "task": "Animated architectural lines.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R061",
+      "line": 248,
+      "section": "C1. Homepage",
+      "task": "Soft lighting.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R062",
+      "line": 249,
+      "section": "C1. Homepage",
+      "task": "Parallax layers.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R063",
+      "line": 253,
+      "section": "C1. Homepage",
+      "task": "Cinematic hero.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R064",
+      "line": 254,
+      "section": "C1. Homepage",
+      "task": "Brand philosophy.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R065",
+      "line": 255,
+      "section": "C1. Homepage",
+      "task": "Featured developments.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R066",
+      "line": 256,
+      "section": "C1. Homepage",
+      "task": "Immersive property showcase.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R067",
+      "line": 257,
+      "section": "C1. Homepage",
+      "task": "Why Viruksham.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R068",
+      "line": 258,
+      "section": "C1. Homepage",
+      "task": "Project discovery.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R069",
+      "line": 259,
+      "section": "C1. Homepage",
+      "task": "Founder/company story.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R070",
+      "line": 260,
+      "section": "C1. Homepage",
+      "task": "Lifestyle and investment positioning.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R071",
+      "line": 261,
+      "section": "C1. Homepage",
+      "task": "Editorial journal preview.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R072",
+      "line": 262,
+      "section": "C1. Homepage",
+      "task": "Strong enquiry CTA.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R073",
+      "line": 263,
+      "section": "C1. Homepage",
+      "task": "Premium footer.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R074",
+      "line": 272,
+      "section": "C2. Three-dimensional property experience",
+      "task": "A house or architectural model visible in 3D.",
+      "status": "BLOCKED",
+      "reason": "No Three.js/R3F dependency, canvas, architectural model or camera controls found. Implementation required; approved real models are a later business dependency.",
+      "priority": "P0"
+    },
+    {
+      "id": "R075",
+      "line": 273,
+      "section": "C2. Three-dimensional property experience",
+      "task": "Smooth camera rotation.",
+      "status": "BLOCKED",
+      "reason": "No Three.js/R3F dependency, canvas, architectural model or camera controls found. Implementation required; approved real models are a later business dependency.",
+      "priority": "P0"
+    },
+    {
+      "id": "R076",
+      "line": 274,
+      "section": "C2. Three-dimensional property experience",
+      "task": "Controlled zoom.",
+      "status": "BLOCKED",
+      "reason": "No Three.js/R3F dependency, canvas, architectural model or camera controls found. Implementation required; approved real models are a later business dependency.",
+      "priority": "P0"
+    },
+    {
+      "id": "R077",
+      "line": 275,
+      "section": "C2. Three-dimensional property experience",
+      "task": "Drag-to-rotate interaction.",
+      "status": "BLOCKED",
+      "reason": "No Three.js/R3F dependency, canvas, architectural model or camera controls found. Implementation required; approved real models are a later business dependency.",
+      "priority": "P0"
+    },
+    {
+      "id": "R078",
+      "line": 276,
+      "section": "C2. Three-dimensional property experience",
+      "task": "Perspective movement.",
+      "status": "BLOCKED",
+      "reason": "No Three.js/R3F dependency, canvas, architectural model or camera controls found. Implementation required; approved real models are a later business dependency.",
+      "priority": "P0"
+    },
+    {
+      "id": "R079",
+      "line": 277,
+      "section": "C2. Three-dimensional property experience",
+      "task": "Animated lighting.",
+      "status": "BLOCKED",
+      "reason": "No Three.js/R3F dependency, canvas, architectural model or camera controls found. Implementation required; approved real models are a later business dependency.",
+      "priority": "P0"
+    },
+    {
+      "id": "R080",
+      "line": 278,
+      "section": "C2. Three-dimensional property experience",
+      "task": "Scroll-controlled camera movement where appropriate.",
+      "status": "BLOCKED",
+      "reason": "No Three.js/R3F dependency, canvas, architectural model or camera controls found. Implementation required; approved real models are a later business dependency.",
+      "priority": "P0"
+    },
+    {
+      "id": "R081",
+      "line": 279,
+      "section": "C2. Three-dimensional property experience",
+      "task": "Optional hotspot interactions.",
+      "status": "BLOCKED",
+      "reason": "No Three.js/R3F dependency, canvas, architectural model or camera controls found. Implementation required; approved real models are a later business dependency.",
+      "priority": "P0"
+    },
+    {
+      "id": "R082",
+      "line": 280,
+      "section": "C2. Three-dimensional property experience",
+      "task": "Material and environment effects.",
+      "status": "BLOCKED",
+      "reason": "No Three.js/R3F dependency, canvas, architectural model or camera controls found. Implementation required; approved real models are a later business dependency.",
+      "priority": "P0"
+    },
+    {
+      "id": "R083",
+      "line": 281,
+      "section": "C2. Three-dimensional property experience",
+      "task": "Responsive mobile experience.",
+      "status": "BLOCKED",
+      "reason": "No Three.js/R3F dependency, canvas, architectural model or camera controls found. Implementation required; approved real models are a later business dependency.",
+      "priority": "P0"
+    },
+    {
+      "id": "R084",
+      "line": 290,
+      "section": "C2. Three-dimensional property experience",
+      "task": "Create a clearly illustrative prototype.",
+      "status": "BLOCKED",
+      "reason": "No Three.js/R3F dependency, canvas, architectural model or camera controls found. Implementation required; approved real models are a later business dependency.",
+      "priority": "P0"
+    },
+    {
+      "id": "R085",
+      "line": 291,
+      "section": "C2. Three-dimensional property experience",
+      "task": "Use procedural geometry or an approved demonstration model.",
+      "status": "BLOCKED",
+      "reason": "No Three.js/R3F dependency, canvas, architectural model or camera controls found. Implementation required; approved real models are a later business dependency.",
+      "priority": "P0"
+    },
+    {
+      "id": "R086",
+      "line": 292,
+      "section": "C2. Three-dimensional property experience",
+      "task": "Do not represent an imaginary building as a real Viruksham development.",
+      "status": "BLOCKED",
+      "reason": "No Three.js/R3F dependency, canvas, architectural model or camera controls found. Implementation required; approved real models are a later business dependency.",
+      "priority": "P0"
+    },
+    {
+      "id": "R087",
+      "line": 293,
+      "section": "C2. Three-dimensional property experience",
+      "task": "Make the model system replaceable with actual property models later.",
+      "status": "BLOCKED",
+      "reason": "No Three.js/R3F dependency, canvas, architectural model or camera controls found. Implementation required; approved real models are a later business dependency.",
+      "priority": "P0"
+    },
+    {
+      "id": "R088",
+      "line": 296,
+      "section": "C2. Three-dimensional property experience",
+      "task": "Loading fallback.",
+      "status": "BLOCKED",
+      "reason": "No Three.js/R3F dependency, canvas, architectural model or camera controls found. Implementation required; approved real models are a later business dependency.",
+      "priority": "P0"
+    },
+    {
+      "id": "R089",
+      "line": 297,
+      "section": "C2. Three-dimensional property experience",
+      "task": "Error fallback.",
+      "status": "BLOCKED",
+      "reason": "No Three.js/R3F dependency, canvas, architectural model or camera controls found. Implementation required; approved real models are a later business dependency.",
+      "priority": "P0"
+    },
+    {
+      "id": "R090",
+      "line": 298,
+      "section": "C2. Three-dimensional property experience",
+      "task": "Mobile fallback.",
+      "status": "BLOCKED",
+      "reason": "No Three.js/R3F dependency, canvas, architectural model or camera controls found. Implementation required; approved real models are a later business dependency.",
+      "priority": "P0"
+    },
+    {
+      "id": "R091",
+      "line": 299,
+      "section": "C2. Three-dimensional property experience",
+      "task": "Reduced-motion fallback.",
+      "status": "BLOCKED",
+      "reason": "No Three.js/R3F dependency, canvas, architectural model or camera controls found. Implementation required; approved real models are a later business dependency.",
+      "priority": "P0"
+    },
+    {
+      "id": "R092",
+      "line": 300,
+      "section": "C2. Three-dimensional property experience",
+      "task": "Performance-aware rendering.",
+      "status": "BLOCKED",
+      "reason": "No Three.js/R3F dependency, canvas, architectural model or camera controls found. Implementation required; approved real models are a later business dependency.",
+      "priority": "P0"
+    },
+    {
+      "id": "R093",
+      "line": 301,
+      "section": "C2. Three-dimensional property experience",
+      "task": "Touch interaction support.",
+      "status": "BLOCKED",
+      "reason": "No Three.js/R3F dependency, canvas, architectural model or camera controls found. Implementation required; approved real models are a later business dependency.",
+      "priority": "P0"
+    },
+    {
+      "id": "R094",
+      "line": 310,
+      "section": "C3. Projects listing page",
+      "task": "Strong editorial introduction.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R095",
+      "line": 311,
+      "section": "C3. Projects listing page",
+      "task": "Beautiful project presentation.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R096",
+      "line": 312,
+      "section": "C3. Projects listing page",
+      "task": "Category filters.",
+      "status": "DONE",
+      "reason": "Browser search/filter and detail navigation exercised; 17 catalogue entries, Gemss search=1, Construction=5, clear=17. Data provenance remains a separate limitation.",
+      "priority": "P0"
+    },
+    {
+      "id": "R097",
+      "line": 313,
+      "section": "C3. Projects listing page",
+      "task": "Status filters.",
+      "status": "DONE",
+      "reason": "Browser search/filter and detail navigation exercised; 17 catalogue entries, Gemss search=1, Construction=5, clear=17. Data provenance remains a separate limitation.",
+      "priority": "P0"
+    },
+    {
+      "id": "R098",
+      "line": 314,
+      "section": "C3. Projects listing page",
+      "task": "Search.",
+      "status": "DONE",
+      "reason": "Browser search/filter and detail navigation exercised; 17 catalogue entries, Gemss search=1, Construction=5, clear=17. Data provenance remains a separate limitation.",
+      "priority": "P0"
+    },
+    {
+      "id": "R099",
+      "line": 315,
+      "section": "C3. Projects listing page",
+      "task": "Location information.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R100",
+      "line": 316,
+      "section": "C3. Projects listing page",
+      "task": "Clear project status.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R101",
+      "line": 317,
+      "section": "C3. Projects listing page",
+      "task": "Responsive layouts.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R102",
+      "line": 318,
+      "section": "C3. Projects listing page",
+      "task": "Elegant transitions.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R103",
+      "line": 319,
+      "section": "C3. Projects listing page",
+      "task": "Strong project detail navigation.",
+      "status": "DONE",
+      "reason": "Browser search/filter and detail navigation exercised; 17 catalogue entries, Gemss search=1, Construction=5, clear=17. Data provenance remains a separate limitation.",
+      "priority": "P0"
+    },
+    {
+      "id": "R104",
+      "line": 320,
+      "section": "C3. Projects listing page",
+      "task": "Prominent enquiry actions.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R105",
+      "line": 333,
+      "section": "C4. Individual project detail pages",
+      "task": "Project introduction.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R106",
+      "line": 334,
+      "section": "C4. Individual project detail pages",
+      "task": "Location and context.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R107",
+      "line": 335,
+      "section": "C4. Individual project detail pages",
+      "task": "Project overview.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R108",
+      "line": 336,
+      "section": "C4. Individual project detail pages",
+      "task": "Property category and status.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R109",
+      "line": 337,
+      "section": "C4. Individual project detail pages",
+      "task": "Key highlights.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R110",
+      "line": 338,
+      "section": "C4. Individual project detail pages",
+      "task": "Amenities.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R111",
+      "line": 339,
+      "section": "C4. Individual project detail pages",
+      "task": "Gallery.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R112",
+      "line": 340,
+      "section": "C4. Individual project detail pages",
+      "task": "Floor plans or masterplans when available.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R113",
+      "line": 341,
+      "section": "C4. Individual project detail pages",
+      "task": "Virtual walkthrough/model section when available.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R114",
+      "line": 342,
+      "section": "C4. Individual project detail pages",
+      "task": "Location/map section.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R115",
+      "line": 343,
+      "section": "C4. Individual project detail pages",
+      "task": "Pricing and availability when confirmed.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R116",
+      "line": 344,
+      "section": "C4. Individual project detail pages",
+      "task": "Enquiry form.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R117",
+      "line": 345,
+      "section": "C4. Individual project detail pages",
+      "task": "Related developments.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R118",
+      "line": 346,
+      "section": "C4. Individual project detail pages",
+      "task": "Strong contact CTA.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R119",
+      "line": 359,
+      "section": "C5. About page",
+      "task": "Company philosophy.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R120",
+      "line": 360,
+      "section": "C5. About page",
+      "task": "Vision and mission.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R121",
+      "line": 361,
+      "section": "C5. About page",
+      "task": "Values.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R122",
+      "line": 362,
+      "section": "C5. About page",
+      "task": "Founder introduction.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R123",
+      "line": 363,
+      "section": "C5. About page",
+      "task": "Business journey.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R124",
+      "line": 364,
+      "section": "C5. About page",
+      "task": "Approach to property and customer relationships.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R125",
+      "line": 365,
+      "section": "C5. About page",
+      "task": "Trust-building sections.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R126",
+      "line": 366,
+      "section": "C5. About page",
+      "task": "Links to developments and contact.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R127",
+      "line": 375,
+      "section": "C6. Founder Journey page",
+      "task": "Immersive timeline.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R128",
+      "line": 376,
+      "section": "C6. Founder Journey page",
+      "task": "Smooth milestone reveals.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R129",
+      "line": 377,
+      "section": "C6. Founder Journey page",
+      "task": "Editorial typography.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R130",
+      "line": 378,
+      "section": "C6. Founder Journey page",
+      "task": "Distinct visual chapters.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R131",
+      "line": 379,
+      "section": "C6. Founder Journey page",
+      "task": "Responsive alternating layouts.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R132",
+      "line": 380,
+      "section": "C6. Founder Journey page",
+      "task": "Strong storytelling.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R133",
+      "line": 381,
+      "section": "C6. Founder Journey page",
+      "task": "Appropriate source and verification notes.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R134",
+      "line": 390,
+      "section": "C7. Journal",
+      "task": "Featured article.",
+      "status": "BLOCKED",
+      "reason": "Journal listing exists but journalPosts is empty; article detail returns 404. Reading progress, sharing and related stories absent.",
+      "priority": "P0"
+    },
+    {
+      "id": "R135",
+      "line": 391,
+      "section": "C7. Journal",
+      "task": "Article categories.",
+      "status": "BLOCKED",
+      "reason": "Journal listing exists but journalPosts is empty; article detail returns 404. Reading progress, sharing and related stories absent.",
+      "priority": "P0"
+    },
+    {
+      "id": "R136",
+      "line": 392,
+      "section": "C7. Journal",
+      "task": "Editorial cards.",
+      "status": "BLOCKED",
+      "reason": "Journal listing exists but journalPosts is empty; article detail returns 404. Reading progress, sharing and related stories absent.",
+      "priority": "P0"
+    },
+    {
+      "id": "R137",
+      "line": 393,
+      "section": "C7. Journal",
+      "task": "Article detail pages.",
+      "status": "BLOCKED",
+      "reason": "Journal listing exists but journalPosts is empty; article detail returns 404. Reading progress, sharing and related stories absent.",
+      "priority": "P0"
+    },
+    {
+      "id": "R138",
+      "line": 394,
+      "section": "C7. Journal",
+      "task": "Reading progress.",
+      "status": "BLOCKED",
+      "reason": "Journal listing exists but journalPosts is empty; article detail returns 404. Reading progress, sharing and related stories absent.",
+      "priority": "P0"
+    },
+    {
+      "id": "R139",
+      "line": 395,
+      "section": "C7. Journal",
+      "task": "Related stories.",
+      "status": "BLOCKED",
+      "reason": "Journal listing exists but journalPosts is empty; article detail returns 404. Reading progress, sharing and related stories absent.",
+      "priority": "P0"
+    },
+    {
+      "id": "R140",
+      "line": 396,
+      "section": "C7. Journal",
+      "task": "Share actions.",
+      "status": "BLOCKED",
+      "reason": "Journal listing exists but journalPosts is empty; article detail returns 404. Reading progress, sharing and related stories absent.",
+      "priority": "P0"
+    },
+    {
+      "id": "R141",
+      "line": 397,
+      "section": "C7. Journal",
+      "task": "Strong typography and comfortable reading layouts.",
+      "status": "BLOCKED",
+      "reason": "Journal listing exists but journalPosts is empty; article detail returns 404. Reading progress, sharing and related stories absent.",
+      "priority": "P0"
+    },
+    {
+      "id": "R142",
+      "line": 406,
+      "section": "C8. Contact and enquiry experience",
+      "task": "Premium contact introduction.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R143",
+      "line": 407,
+      "section": "C8. Contact and enquiry experience",
+      "task": "Enquiry form.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R144",
+      "line": 408,
+      "section": "C8. Contact and enquiry experience",
+      "task": "Project interest selection.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R145",
+      "line": 409,
+      "section": "C8. Contact and enquiry experience",
+      "task": "Name, phone, email and message.",
+      "status": "DONE",
+      "reason": "Empty form errors observed; synthetic valid submission produced backend success confirmation and cleared fields.",
+      "priority": "P0"
+    },
+    {
+      "id": "R146",
+      "line": 410,
+      "section": "C8. Contact and enquiry experience",
+      "task": "Form validation.",
+      "status": "DONE",
+      "reason": "Empty form errors observed; synthetic valid submission produced backend success confirmation and cleared fields.",
+      "priority": "P0"
+    },
+    {
+      "id": "R147",
+      "line": 411,
+      "section": "C8. Contact and enquiry experience",
+      "task": "Clear success and failure states.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R148",
+      "line": 412,
+      "section": "C8. Contact and enquiry experience",
+      "task": "Spam protection.",
+      "status": "BLOCKED",
+      "reason": "No rate limiting, honeypot or CAPTCHA found in enquiry endpoint or form.",
+      "priority": "P0"
+    },
+    {
+      "id": "R149",
+      "line": 413,
+      "section": "C8. Contact and enquiry experience",
+      "task": "Confirmation feedback.",
+      "status": "DONE",
+      "reason": "Empty form errors observed; synthetic valid submission produced backend success confirmation and cleared fields.",
+      "priority": "P0"
+    },
+    {
+      "id": "R150",
+      "line": 414,
+      "section": "C8. Contact and enquiry experience",
+      "task": "Contact details and office information once verified.",
+      "status": "PARTIAL",
+      "reason": "Page captured at desktop/mobile sizes; complete feature and approved-content acceptance remains partial.",
+      "priority": "P0"
+    },
+    {
+      "id": "R151",
+      "line": 427,
+      "section": "Scroll interactions",
+      "task": "Smooth section reveals.",
+      "status": "PARTIAL",
+      "reason": "HeroFadeIn, hover scaling, floating panel and reduced-motion CSS exist. No scroll choreography, page transition controller or interactive 3D system found.",
+      "priority": "P0"
+    },
+    {
+      "id": "R152",
+      "line": 428,
+      "section": "Scroll interactions",
+      "task": "Horizontal storytelling sections.",
+      "status": "BLOCKED",
+      "reason": "Required interaction not found in app/components; implementation required.",
+      "priority": "P0"
+    },
+    {
+      "id": "R153",
+      "line": 429,
+      "section": "Scroll interactions",
+      "task": "Pinned content sections.",
+      "status": "BLOCKED",
+      "reason": "Required interaction not found in app/components; implementation required.",
+      "priority": "P0"
+    },
+    {
+      "id": "R154",
+      "line": 430,
+      "section": "Scroll interactions",
+      "task": "Scroll-linked image transitions.",
+      "status": "BLOCKED",
+      "reason": "Required interaction not found in app/components; implementation required.",
+      "priority": "P0"
+    },
+    {
+      "id": "R155",
+      "line": 431,
+      "section": "Scroll interactions",
+      "task": "Parallax depth.",
+      "status": "BLOCKED",
+      "reason": "Required interaction not found in app/components; implementation required.",
+      "priority": "P0"
+    },
+    {
+      "id": "R156",
+      "line": 432,
+      "section": "Scroll interactions",
+      "task": "Animated timelines.",
+      "status": "BLOCKED",
+      "reason": "Required interaction not found in app/components; implementation required.",
+      "priority": "P0"
+    },
+    {
+      "id": "R157",
+      "line": 433,
+      "section": "Scroll interactions",
+      "task": "Section-to-section visual continuity.",
+      "status": "PARTIAL",
+      "reason": "HeroFadeIn, hover scaling, floating panel and reduced-motion CSS exist. No scroll choreography, page transition controller or interactive 3D system found.",
+      "priority": "P0"
+    },
+    {
+      "id": "R158",
+      "line": 436,
+      "section": "Screen transitions",
+      "task": "Elegant page transitions.",
+      "status": "PARTIAL",
+      "reason": "HeroFadeIn, hover scaling, floating panel and reduced-motion CSS exist. No scroll choreography, page transition controller or interactive 3D system found.",
+      "priority": "P0"
+    },
+    {
+      "id": "R159",
+      "line": 437,
+      "section": "Screen transitions",
+      "task": "Curtain or panel reveals.",
+      "status": "BLOCKED",
+      "reason": "Required interaction not found in app/components; implementation required.",
+      "priority": "P0"
+    },
+    {
+      "id": "R160",
+      "line": 438,
+      "section": "Screen transitions",
+      "task": "Layered image transitions.",
+      "status": "BLOCKED",
+      "reason": "Required interaction not found in app/components; implementation required.",
+      "priority": "P0"
+    },
+    {
+      "id": "R161",
+      "line": 439,
+      "section": "Screen transitions",
+      "task": "Rolling or unfolding visual transitions.",
+      "status": "BLOCKED",
+      "reason": "Required interaction not found in app/components; implementation required.",
+      "priority": "P0"
+    },
+    {
+      "id": "R162",
+      "line": 440,
+      "section": "Screen transitions",
+      "task": "Route-aware loading transitions.",
+      "status": "BLOCKED",
+      "reason": "Required interaction not found in app/components; implementation required.",
+      "priority": "P0"
+    },
+    {
+      "id": "R163",
+      "line": 443,
+      "section": "Cursor experience",
+      "task": "Custom cursor for supported desktop screens.",
+      "status": "BLOCKED",
+      "reason": "Required interaction not found in app/components; implementation required.",
+      "priority": "P0"
+    },
+    {
+      "id": "R164",
+      "line": 444,
+      "section": "Cursor experience",
+      "task": "Context-sensitive hover states.",
+      "status": "BLOCKED",
+      "reason": "Required interaction not found in app/components; implementation required.",
+      "priority": "P0"
+    },
+    {
+      "id": "R165",
+      "line": 445,
+      "section": "Cursor experience",
+      "task": "Magnetic buttons where appropriate.",
+      "status": "BLOCKED",
+      "reason": "Required interaction not found in app/components; implementation required.",
+      "priority": "P0"
+    },
+    {
+      "id": "R166",
+      "line": 446,
+      "section": "Cursor experience",
+      "task": "Subtle cursor-following glow.",
+      "status": "BLOCKED",
+      "reason": "Required interaction not found in app/components; implementation required.",
+      "priority": "P0"
+    },
+    {
+      "id": "R167",
+      "line": 447,
+      "section": "Cursor experience",
+      "task": "Interactive image or card depth.",
+      "status": "PARTIAL",
+      "reason": "HeroFadeIn, hover scaling, floating panel and reduced-motion CSS exist. No scroll choreography, page transition controller or interactive 3D system found.",
+      "priority": "P0"
+    },
+    {
+      "id": "R168",
+      "line": 452,
+      "section": "3D interaction",
+      "task": "Perspective cards.",
+      "status": "PARTIAL",
+      "reason": "HeroFadeIn, hover scaling, floating panel and reduced-motion CSS exist. No scroll choreography, page transition controller or interactive 3D system found.",
+      "priority": "P0"
+    },
+    {
+      "id": "R169",
+      "line": 453,
+      "section": "3D interaction",
+      "task": "Tilt effects.",
+      "status": "BLOCKED",
+      "reason": "Required interaction not found in app/components; implementation required.",
+      "priority": "P0"
+    },
+    {
+      "id": "R170",
+      "line": 454,
+      "section": "3D interaction",
+      "task": "Depth-based movement.",
+      "status": "BLOCKED",
+      "reason": "Required interaction not found in app/components; implementation required.",
+      "priority": "P0"
+    },
+    {
+      "id": "R171",
+      "line": 455,
+      "section": "3D interaction",
+      "task": "Interactive architectural model.",
+      "status": "BLOCKED",
+      "reason": "Required interaction not found in app/components; implementation required.",
+      "priority": "P0"
+    },
+    {
+      "id": "R172",
+      "line": 456,
+      "section": "3D interaction",
+      "task": "Selective 3D elements.",
+      "status": "PARTIAL",
+      "reason": "HeroFadeIn, hover scaling, floating panel and reduced-motion CSS exist. No scroll choreography, page transition controller or interactive 3D system found.",
+      "priority": "P0"
+    },
+    {
+      "id": "R173",
+      "line": 459,
+      "section": "Glass and light effects",
+      "task": "Frosted glass navigation.",
+      "status": "PARTIAL",
+      "reason": "HeroFadeIn, hover scaling, floating panel and reduced-motion CSS exist. No scroll choreography, page transition controller or interactive 3D system found.",
+      "priority": "P0"
+    },
+    {
+      "id": "R174",
+      "line": 460,
+      "section": "Glass and light effects",
+      "task": "Subtle water-like glow.",
+      "status": "PARTIAL",
+      "reason": "HeroFadeIn, hover scaling, floating panel and reduced-motion CSS exist. No scroll choreography, page transition controller or interactive 3D system found.",
+      "priority": "P0"
+    },
+    {
+      "id": "R175",
+      "line": 461,
+      "section": "Glass and light effects",
+      "task": "Diffused light surfaces.",
+      "status": "PARTIAL",
+      "reason": "HeroFadeIn, hover scaling, floating panel and reduced-motion CSS exist. No scroll choreography, page transition controller or interactive 3D system found.",
+      "priority": "P0"
+    },
+    {
+      "id": "R176",
+      "line": 462,
+      "section": "Glass and light effects",
+      "task": "Refined luminous borders.",
+      "status": "PARTIAL",
+      "reason": "HeroFadeIn, hover scaling, floating panel and reduced-motion CSS exist. No scroll choreography, page transition controller or interactive 3D system found.",
+      "priority": "P0"
+    },
+    {
+      "id": "R177",
+      "line": 463,
+      "section": "Glass and light effects",
+      "task": "Layered translucent panels.",
+      "status": "PARTIAL",
+      "reason": "HeroFadeIn, hover scaling, floating panel and reduced-motion CSS exist. No scroll choreography, page transition controller or interactive 3D system found.",
+      "priority": "P0"
+    },
+    {
+      "id": "R178",
+      "line": 466,
+      "section": "Motion engineering requirements",
+      "task": "Avoid scroll hijacking.",
+      "status": "PARTIAL",
+      "reason": "HeroFadeIn, hover scaling, floating panel and reduced-motion CSS exist. No scroll choreography, page transition controller or interactive 3D system found.",
+      "priority": "P0"
+    },
+    {
+      "id": "R179",
+      "line": 467,
+      "section": "Motion engineering requirements",
+      "task": "Avoid blocking navigation.",
+      "status": "PARTIAL",
+      "reason": "HeroFadeIn, hover scaling, floating panel and reduced-motion CSS exist. No scroll choreography, page transition controller or interactive 3D system found.",
+      "priority": "P0"
+    },
+    {
+      "id": "R180",
+      "line": 468,
+      "section": "Motion engineering requirements",
+      "task": "Avoid excessive GPU use.",
+      "status": "PARTIAL",
+      "reason": "HeroFadeIn, hover scaling, floating panel and reduced-motion CSS exist. No scroll choreography, page transition controller or interactive 3D system found.",
+      "priority": "P0"
+    },
+    {
+      "id": "R181",
+      "line": 469,
+      "section": "Motion engineering requirements",
+      "task": "Respect prefers-reduced-motion.",
+      "status": "PARTIAL",
+      "reason": "HeroFadeIn, hover scaling, floating panel and reduced-motion CSS exist. No scroll choreography, page transition controller or interactive 3D system found.",
+      "priority": "P0"
+    },
+    {
+      "id": "R182",
+      "line": 470,
+      "section": "Motion engineering requirements",
+      "task": "Provide mobile alternatives.",
+      "status": "PARTIAL",
+      "reason": "HeroFadeIn, hover scaling, floating panel and reduced-motion CSS exist. No scroll choreography, page transition controller or interactive 3D system found.",
+      "priority": "P0"
+    },
+    {
+      "id": "R183",
+      "line": 471,
+      "section": "Motion engineering requirements",
+      "task": "Prevent animation-induced layout shifts.",
+      "status": "PARTIAL",
+      "reason": "HeroFadeIn, hover scaling, floating panel and reduced-motion CSS exist. No scroll choreography, page transition controller or interactive 3D system found.",
+      "priority": "P0"
+    },
+    {
+      "id": "R184",
+      "line": 472,
+      "section": "Motion engineering requirements",
+      "task": "Ensure touch interactions remain intuitive.",
+      "status": "PARTIAL",
+      "reason": "HeroFadeIn, hover scaling, floating panel and reduced-motion CSS exist. No scroll choreography, page transition controller or interactive 3D system found.",
+      "priority": "P0"
+    },
+    {
+      "id": "R185",
+      "line": 473,
+      "section": "Motion engineering requirements",
+      "task": "Ensure all buttons remain accessible.",
+      "status": "PARTIAL",
+      "reason": "HeroFadeIn, hover scaling, floating panel and reduced-motion CSS exist. No scroll choreography, page transition controller or interactive 3D system found.",
+      "priority": "P0"
+    },
+    {
+      "id": "R186",
+      "line": 488,
+      "section": "E1. Admin authentication",
+      "task": "Secure login.",
+      "status": "BLOCKED",
+      "reason": "No admin test session/credentials available. Anonymous route redirects and API 401 responses verified separately; login persistence/logout/expiry not exercised.",
+      "priority": "P1"
+    },
+    {
+      "id": "R187",
+      "line": 489,
+      "section": "E1. Admin authentication",
+      "task": "Session persistence.",
+      "status": "BLOCKED",
+      "reason": "No admin test session/credentials available. Anonymous route redirects and API 401 responses verified separately; login persistence/logout/expiry not exercised.",
+      "priority": "P1"
+    },
+    {
+      "id": "R188",
+      "line": 490,
+      "section": "E1. Admin authentication",
+      "task": "Logout.",
+      "status": "BLOCKED",
+      "reason": "No admin test session/credentials available. Anonymous route redirects and API 401 responses verified separately; login persistence/logout/expiry not exercised.",
+      "priority": "P1"
+    },
+    {
+      "id": "R189",
+      "line": 491,
+      "section": "E1. Admin authentication",
+      "task": "Protected routes.",
+      "status": "DONE",
+      "reason": "Anonymous protected-page redirects and admin API denial verified; no public registration route exists.",
+      "priority": "P1"
+    },
+    {
+      "id": "R190",
+      "line": 492,
+      "section": "E1. Admin authentication",
+      "task": "Role and permission checks where applicable.",
+      "status": "BLOCKED",
+      "reason": "No admin test session/credentials available. Anonymous route redirects and API 401 responses verified separately; login persistence/logout/expiry not exercised.",
+      "priority": "P1"
+    },
+    {
+      "id": "R191",
+      "line": 493,
+      "section": "E1. Admin authentication",
+      "task": "Unauthorized access handling.",
+      "status": "DONE",
+      "reason": "Anonymous protected-page redirects and admin API denial verified; no public registration route exists.",
+      "priority": "P1"
+    },
+    {
+      "id": "R192",
+      "line": 494,
+      "section": "E1. Admin authentication",
+      "task": "Session expiry behaviour.",
+      "status": "BLOCKED",
+      "reason": "No admin test session/credentials available. Anonymous route redirects and API 401 responses verified separately; login persistence/logout/expiry not exercised.",
+      "priority": "P1"
+    },
+    {
+      "id": "R193",
+      "line": 495,
+      "section": "E1. Admin authentication",
+      "task": "Password reset workflow if required.",
+      "status": "BLOCKED",
+      "reason": "No admin test session/credentials available. Anonymous route redirects and API 401 responses verified separately; login persistence/logout/expiry not exercised.",
+      "priority": "P1"
+    },
+    {
+      "id": "R194",
+      "line": 496,
+      "section": "E1. Admin authentication",
+      "task": "No public admin registration.",
+      "status": "DONE",
+      "reason": "Anonymous protected-page redirects and admin API denial verified; no public registration route exists.",
+      "priority": "P1"
+    },
+    {
+      "id": "R195",
+      "line": 504,
+      "section": "E2. Dashboard overview",
+      "task": "Total projects.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R196",
+      "line": 505,
+      "section": "E2. Dashboard overview",
+      "task": "Published projects.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R197",
+      "line": 506,
+      "section": "E2. Dashboard overview",
+      "task": "Draft projects.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R198",
+      "line": 507,
+      "section": "E2. Dashboard overview",
+      "task": "Ongoing developments.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R199",
+      "line": 508,
+      "section": "E2. Dashboard overview",
+      "task": "Completed projects.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R200",
+      "line": 509,
+      "section": "E2. Dashboard overview",
+      "task": "Total enquiries.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R201",
+      "line": 510,
+      "section": "E2. Dashboard overview",
+      "task": "New enquiries.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R202",
+      "line": 511,
+      "section": "E2. Dashboard overview",
+      "task": "Pending follow-ups.",
+      "status": "BLOCKED",
+      "reason": "Required admin operation absent from current UI/API; authentication is an additional test dependency.",
+      "priority": "P1"
+    },
+    {
+      "id": "R203",
+      "line": 512,
+      "section": "E2. Dashboard overview",
+      "task": "Contact conversion metrics where data supports them.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R204",
+      "line": 513,
+      "section": "E2. Dashboard overview",
+      "task": "Recent activity.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R205",
+      "line": 514,
+      "section": "E2. Dashboard overview",
+      "task": "Upcoming tasks.",
+      "status": "BLOCKED",
+      "reason": "Required admin operation absent from current UI/API; authentication is an additional test dependency.",
+      "priority": "P1"
+    },
+    {
+      "id": "R206",
+      "line": 515,
+      "section": "E2. Dashboard overview",
+      "task": "Notification centre.",
+      "status": "BLOCKED",
+      "reason": "Required admin operation absent from current UI/API; authentication is an additional test dependency.",
+      "priority": "P1"
+    },
+    {
+      "id": "R207",
+      "line": 525,
+      "section": "E3. Project management",
+      "task": "Create project.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R208",
+      "line": 526,
+      "section": "E3. Project management",
+      "task": "Edit project.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R209",
+      "line": 527,
+      "section": "E3. Project management",
+      "task": "Draft and publish.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R210",
+      "line": 528,
+      "section": "E3. Project management",
+      "task": "Unpublish.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R211",
+      "line": 529,
+      "section": "E3. Project management",
+      "task": "Archive.",
+      "status": "BLOCKED",
+      "reason": "Required admin operation absent from current UI/API; authentication is an additional test dependency.",
+      "priority": "P1"
+    },
+    {
+      "id": "R212",
+      "line": 530,
+      "section": "E3. Project management",
+      "task": "Delete with confirmation.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R213",
+      "line": 531,
+      "section": "E3. Project management",
+      "task": "Duplicate project.",
+      "status": "BLOCKED",
+      "reason": "Required admin operation absent from current UI/API; authentication is an additional test dependency.",
+      "priority": "P1"
+    },
+    {
+      "id": "R214",
+      "line": 532,
+      "section": "E3. Project management",
+      "task": "Search.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R215",
+      "line": 533,
+      "section": "E3. Project management",
+      "task": "Filters.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R216",
+      "line": 534,
+      "section": "E3. Project management",
+      "task": "Category management.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R217",
+      "line": 535,
+      "section": "E3. Project management",
+      "task": "Status management.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R218",
+      "line": 536,
+      "section": "E3. Project management",
+      "task": "Display order.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R219",
+      "line": 537,
+      "section": "E3. Project management",
+      "task": "Preview before publishing.",
+      "status": "BLOCKED",
+      "reason": "Required admin operation absent from current UI/API; authentication is an additional test dependency.",
+      "priority": "P1"
+    },
+    {
+      "id": "R220",
+      "line": 538,
+      "section": "E3. Project management",
+      "task": "Media slot management.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R221",
+      "line": 539,
+      "section": "E3. Project management",
+      "task": "Project-specific enquiry overview.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R222",
+      "line": 548,
+      "section": "E4. Enquiry and CRM management",
+      "task": "Enquiry inbox.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R223",
+      "line": 549,
+      "section": "E4. Enquiry and CRM management",
+      "task": "Search.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R224",
+      "line": 550,
+      "section": "E4. Enquiry and CRM management",
+      "task": "Filters.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R225",
+      "line": 551,
+      "section": "E4. Enquiry and CRM management",
+      "task": "Enquiry details.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R226",
+      "line": 552,
+      "section": "E4. Enquiry and CRM management",
+      "task": "Interested project.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R227",
+      "line": 553,
+      "section": "E4. Enquiry and CRM management",
+      "task": "Contact information.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R228",
+      "line": 554,
+      "section": "E4. Enquiry and CRM management",
+      "task": "Source of enquiry.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R229",
+      "line": 555,
+      "section": "E4. Enquiry and CRM management",
+      "task": "Created date.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R230",
+      "line": 556,
+      "section": "E4. Enquiry and CRM management",
+      "task": "Status.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R231",
+      "line": 557,
+      "section": "E4. Enquiry and CRM management",
+      "task": "Priority.",
+      "status": "BLOCKED",
+      "reason": "Required admin operation absent from current UI/API; authentication is an additional test dependency.",
+      "priority": "P1"
+    },
+    {
+      "id": "R232",
+      "line": 558,
+      "section": "E4. Enquiry and CRM management",
+      "task": "Assigned administrator, if supported.",
+      "status": "BLOCKED",
+      "reason": "Required admin operation absent from current UI/API; authentication is an additional test dependency.",
+      "priority": "P1"
+    },
+    {
+      "id": "R233",
+      "line": 559,
+      "section": "E4. Enquiry and CRM management",
+      "task": "Internal notes.",
+      "status": "BLOCKED",
+      "reason": "Required admin operation absent from current UI/API; authentication is an additional test dependency.",
+      "priority": "P1"
+    },
+    {
+      "id": "R234",
+      "line": 560,
+      "section": "E4. Enquiry and CRM management",
+      "task": "Follow-up date.",
+      "status": "BLOCKED",
+      "reason": "Required admin operation absent from current UI/API; authentication is an additional test dependency.",
+      "priority": "P1"
+    },
+    {
+      "id": "R235",
+      "line": 561,
+      "section": "E4. Enquiry and CRM management",
+      "task": "Follow-up history.",
+      "status": "BLOCKED",
+      "reason": "Required admin operation absent from current UI/API; authentication is an additional test dependency.",
+      "priority": "P1"
+    },
+    {
+      "id": "R236",
+      "line": 562,
+      "section": "E4. Enquiry and CRM management",
+      "task": "Activity timeline.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R237",
+      "line": 565,
+      "section": "E4. Enquiry and CRM management",
+      "task": "NEW",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R238",
+      "line": 566,
+      "section": "E4. Enquiry and CRM management",
+      "task": "CONTACTED",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R239",
+      "line": 567,
+      "section": "E4. Enquiry and CRM management",
+      "task": "FOLLOW_UP",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R240",
+      "line": 568,
+      "section": "E4. Enquiry and CRM management",
+      "task": "QUALIFIED",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R241",
+      "line": 569,
+      "section": "E4. Enquiry and CRM management",
+      "task": "CONVERTED",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R242",
+      "line": 570,
+      "section": "E4. Enquiry and CRM management",
+      "task": "CLOSED",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R243",
+      "line": 571,
+      "section": "E4. Enquiry and CRM management",
+      "task": "NOT_INTERESTED",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R244",
+      "line": 587,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "New enquiry received:",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R245",
+      "line": 588,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "Notify the administrator.",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R246",
+      "line": 589,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "Show an unread dashboard notification.",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R247",
+      "line": 590,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "Record the event.",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R248",
+      "line": 592,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "Enquiry not contacted:",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R249",
+      "line": 593,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "Notify the assigned administrator after a configurable period.",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R250",
+      "line": 595,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "Follow-up approaching:",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R251",
+      "line": 596,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "Send a reminder on the scheduled date.",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R252",
+      "line": 597,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "Show the reminder in the dashboard.",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R253",
+      "line": 599,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "Follow-up overdue:",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R254",
+      "line": 600,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "Show an overdue notification.",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R255",
+      "line": 601,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "Escalate according to configurable rules.",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R256",
+      "line": 603,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "Project publication:",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R257",
+      "line": 604,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "Record publication activity.",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R258",
+      "line": 605,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "Notify authorized administrators.",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R259",
+      "line": 607,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "Project availability or status change:",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R260",
+      "line": 608,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "Record the change.",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R261",
+      "line": 609,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "Notify relevant administrators.",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R262",
+      "line": 611,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "Daily summary:",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R263",
+      "line": 612,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "Provide a configurable daily overview of new enquiries, pending follow-ups and overdue tasks.",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R264",
+      "line": 614,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "Weekly summary:",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R265",
+      "line": 615,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "Provide a weekly business activity summary.",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R266",
+      "line": 617,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "System health:",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R267",
+      "line": 618,
+      "section": "E5. Notifications and scheduled automation",
+      "task": "Alert administrators about important background job failures or integration problems.",
+      "status": "BLOCKED",
+      "reason": "No notification tables, dispatch handler, scheduler, outbox, preferences or delivery logs found. Actual execution/delivery cannot be evidenced.",
+      "priority": "P1"
+    },
+    {
+      "id": "R268",
+      "line": 623,
+      "section": "Notification centre",
+      "task": "Unread count.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R269",
+      "line": 624,
+      "section": "Notification centre",
+      "task": "Read/unread status.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R270",
+      "line": 625,
+      "section": "Notification centre",
+      "task": "Notification categories.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R271",
+      "line": 626,
+      "section": "Notification centre",
+      "task": "Priority levels.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R272",
+      "line": 627,
+      "section": "Notification centre",
+      "task": "Notification timestamps.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R273",
+      "line": 628,
+      "section": "Notification centre",
+      "task": "Action links.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R274",
+      "line": 629,
+      "section": "Notification centre",
+      "task": "Mark as read.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R275",
+      "line": 630,
+      "section": "Notification centre",
+      "task": "Mark all as read.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R276",
+      "line": 631,
+      "section": "Notification centre",
+      "task": "Notification history.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R277",
+      "line": 632,
+      "section": "Notification centre",
+      "task": "Preferences.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R278",
+      "line": 647,
+      "section": "Automation architecture",
+      "task": "Retry handling.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R279",
+      "line": 648,
+      "section": "Automation architecture",
+      "task": "Failure logs.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R280",
+      "line": 649,
+      "section": "Automation architecture",
+      "task": "Delivery status.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R281",
+      "line": 650,
+      "section": "Automation architecture",
+      "task": "Configurable schedules.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R282",
+      "line": 651,
+      "section": "Automation architecture",
+      "task": "Timezone-aware scheduling.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R283",
+      "line": 652,
+      "section": "Automation architecture",
+      "task": "Administrator preferences.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R284",
+      "line": 653,
+      "section": "Automation architecture",
+      "task": "Secure authorization.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R285",
+      "line": 656,
+      "section": "Automation architecture",
+      "task": "Inspect existing integrations.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R286",
+      "line": 657,
+      "section": "Automation architecture",
+      "task": "Recommend an appropriate provider if none exists.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R287",
+      "line": 658,
+      "section": "Automation architecture",
+      "task": "Do not fabricate successful delivery.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R288",
+      "line": 659,
+      "section": "Automation architecture",
+      "task": "Do not send real external notifications until the provider is configured and authorized.",
+      "status": "PARTIAL",
+      "reason": "Source implementation is incomplete or authenticated behavior cannot be verified without an administrator test session.",
+      "priority": "P1"
+    },
+    {
+      "id": "R289",
+      "line": 664,
+      "section": "E6. Admin settings",
+      "task": "Business profile.",
+      "status": "BLOCKED",
+      "reason": "No admin settings or analytics route/module exists.",
+      "priority": "P1"
+    },
+    {
+      "id": "R290",
+      "line": 665,
+      "section": "E6. Admin settings",
+      "task": "Administrator profile.",
+      "status": "BLOCKED",
+      "reason": "No admin settings or analytics route/module exists.",
+      "priority": "P1"
+    },
+    {
+      "id": "R291",
+      "line": 666,
+      "section": "E6. Admin settings",
+      "task": "Notification preferences.",
+      "status": "BLOCKED",
+      "reason": "No admin settings or analytics route/module exists.",
+      "priority": "P1"
+    },
+    {
+      "id": "R292",
+      "line": 667,
+      "section": "E6. Admin settings",
+      "task": "Follow-up defaults.",
+      "status": "BLOCKED",
+      "reason": "No admin settings or analytics route/module exists.",
+      "priority": "P1"
+    },
+    {
+      "id": "R293",
+      "line": 668,
+      "section": "E6. Admin settings",
+      "task": "Timezone.",
+      "status": "BLOCKED",
+      "reason": "No admin settings or analytics route/module exists.",
+      "priority": "P1"
+    },
+    {
+      "id": "R294",
+      "line": 669,
+      "section": "E6. Admin settings",
+      "task": "Email configuration status.",
+      "status": "BLOCKED",
+      "reason": "No admin settings or analytics route/module exists.",
+      "priority": "P1"
+    },
+    {
+      "id": "R295",
+      "line": 670,
+      "section": "E6. Admin settings",
+      "task": "Security settings.",
+      "status": "BLOCKED",
+      "reason": "No admin settings or analytics route/module exists.",
+      "priority": "P1"
+    },
+    {
+      "id": "R296",
+      "line": 671,
+      "section": "E6. Admin settings",
+      "task": "Activity history.",
+      "status": "BLOCKED",
+      "reason": "No admin settings or analytics route/module exists.",
+      "priority": "P1"
+    },
+    {
+      "id": "R297",
+      "line": 672,
+      "section": "E6. Admin settings",
+      "task": "System configuration.",
+      "status": "BLOCKED",
+      "reason": "No admin settings or analytics route/module exists.",
+      "priority": "P1"
+    },
+    {
+      "id": "R298",
+      "line": 680,
+      "section": "E7. Analytics",
+      "task": "Enquiries over time.",
+      "status": "BLOCKED",
+      "reason": "No admin settings or analytics route/module exists.",
+      "priority": "P1"
+    },
+    {
+      "id": "R299",
+      "line": 681,
+      "section": "E7. Analytics",
+      "task": "Enquiries by project.",
+      "status": "BLOCKED",
+      "reason": "No admin settings or analytics route/module exists.",
+      "priority": "P1"
+    },
+    {
+      "id": "R300",
+      "line": 682,
+      "section": "E7. Analytics",
+      "task": "Enquiry status distribution.",
+      "status": "BLOCKED",
+      "reason": "No admin settings or analytics route/module exists.",
+      "priority": "P1"
+    },
+    {
+      "id": "R301",
+      "line": 683,
+      "section": "E7. Analytics",
+      "task": "Follow-up completion.",
+      "status": "BLOCKED",
+      "reason": "No admin settings or analytics route/module exists.",
+      "priority": "P1"
+    },
+    {
+      "id": "R302",
+      "line": 684,
+      "section": "E7. Analytics",
+      "task": "Project publication activity.",
+      "status": "BLOCKED",
+      "reason": "No admin settings or analytics route/module exists.",
+      "priority": "P1"
+    },
+    {
+      "id": "R303",
+      "line": 685,
+      "section": "E7. Analytics",
+      "task": "Conversion metrics where sufficient data exists.",
+      "status": "BLOCKED",
+      "reason": "No admin settings or analytics route/module exists.",
+      "priority": "P1"
+    },
+    {
+      "id": "R304",
+      "line": 698,
+      "section": "PHASE F — BACKEND AND DATA INTEGRITY",
+      "task": "Tables.",
+      "status": "PARTIAL",
+      "reason": "Seven migrations and RLS source reviewed; 15 runtime database tests fail because TEST_SUPABASE credentials are unavailable. Source assertions are not live-policy verification.",
+      "priority": "P1"
+    },
+    {
+      "id": "R305",
+      "line": 699,
+      "section": "PHASE F — BACKEND AND DATA INTEGRITY",
+      "task": "Relationships.",
+      "status": "PARTIAL",
+      "reason": "Seven migrations and RLS source reviewed; 15 runtime database tests fail because TEST_SUPABASE credentials are unavailable. Source assertions are not live-policy verification.",
+      "priority": "P1"
+    },
+    {
+      "id": "R306",
+      "line": 700,
+      "section": "PHASE F — BACKEND AND DATA INTEGRITY",
+      "task": "Indexes.",
+      "status": "PARTIAL",
+      "reason": "Seven migrations and RLS source reviewed; 15 runtime database tests fail because TEST_SUPABASE credentials are unavailable. Source assertions are not live-policy verification.",
+      "priority": "P1"
+    },
+    {
+      "id": "R307",
+      "line": 701,
+      "section": "PHASE F — BACKEND AND DATA INTEGRITY",
+      "task": "Constraints.",
+      "status": "PARTIAL",
+      "reason": "Seven migrations and RLS source reviewed; 15 runtime database tests fail because TEST_SUPABASE credentials are unavailable. Source assertions are not live-policy verification.",
+      "priority": "P1"
+    },
+    {
+      "id": "R308",
+      "line": 702,
+      "section": "PHASE F — BACKEND AND DATA INTEGRITY",
+      "task": "Row Level Security.",
+      "status": "PARTIAL",
+      "reason": "Seven migrations and RLS source reviewed; 15 runtime database tests fail because TEST_SUPABASE credentials are unavailable. Source assertions are not live-policy verification.",
+      "priority": "P1"
+    },
+    {
+      "id": "R309",
+      "line": 703,
+      "section": "PHASE F — BACKEND AND DATA INTEGRITY",
+      "task": "Database functions.",
+      "status": "PARTIAL",
+      "reason": "Seven migrations and RLS source reviewed; 15 runtime database tests fail because TEST_SUPABASE credentials are unavailable. Source assertions are not live-policy verification.",
+      "priority": "P1"
+    },
+    {
+      "id": "R310",
+      "line": 704,
+      "section": "PHASE F — BACKEND AND DATA INTEGRITY",
+      "task": "Triggers.",
+      "status": "PARTIAL",
+      "reason": "Seven migrations and RLS source reviewed; 15 runtime database tests fail because TEST_SUPABASE credentials are unavailable. Source assertions are not live-policy verification.",
+      "priority": "P1"
+    },
+    {
+      "id": "R311",
+      "line": 705,
+      "section": "PHASE F — BACKEND AND DATA INTEGRITY",
+      "task": "Admin authorization.",
+      "status": "PARTIAL",
+      "reason": "Seven migrations and RLS source reviewed; 15 runtime database tests fail because TEST_SUPABASE credentials are unavailable. Source assertions are not live-policy verification.",
+      "priority": "P1"
+    },
+    {
+      "id": "R312",
+      "line": 706,
+      "section": "PHASE F — BACKEND AND DATA INTEGRITY",
+      "task": "API validation.",
+      "status": "PARTIAL",
+      "reason": "Seven migrations and RLS source reviewed; 15 runtime database tests fail because TEST_SUPABASE credentials are unavailable. Source assertions are not live-policy verification.",
+      "priority": "P1"
+    },
+    {
+      "id": "R313",
+      "line": 707,
+      "section": "PHASE F — BACKEND AND DATA INTEGRITY",
+      "task": "Activity logging.",
+      "status": "PARTIAL",
+      "reason": "Seven migrations and RLS source reviewed; 15 runtime database tests fail because TEST_SUPABASE credentials are unavailable. Source assertions are not live-policy verification.",
+      "priority": "P1"
+    },
+    {
+      "id": "R314",
+      "line": 708,
+      "section": "PHASE F — BACKEND AND DATA INTEGRITY",
+      "task": "Scheduled jobs.",
+      "status": "PARTIAL",
+      "reason": "Seven migrations and RLS source reviewed; 15 runtime database tests fail because TEST_SUPABASE credentials are unavailable. Source assertions are not live-policy verification.",
+      "priority": "P1"
+    },
+    {
+      "id": "R315",
+      "line": 713,
+      "section": "PHASE F — BACKEND AND DATA INTEGRITY",
+      "task": "Design the data model.",
+      "status": "PARTIAL",
+      "reason": "Seven migrations and RLS source reviewed; 15 runtime database tests fail because TEST_SUPABASE credentials are unavailable. Source assertions are not live-policy verification.",
+      "priority": "P1"
+    },
+    {
+      "id": "R316",
+      "line": 714,
+      "section": "PHASE F — BACKEND AND DATA INTEGRITY",
+      "task": "Implement the migration.",
+      "status": "PARTIAL",
+      "reason": "Seven migrations and RLS source reviewed; 15 runtime database tests fail because TEST_SUPABASE credentials are unavailable. Source assertions are not live-policy verification.",
+      "priority": "P1"
+    },
+    {
+      "id": "R317",
+      "line": 715,
+      "section": "PHASE F — BACKEND AND DATA INTEGRITY",
+      "task": "Define RLS policies.",
+      "status": "PARTIAL",
+      "reason": "Seven migrations and RLS source reviewed; 15 runtime database tests fail because TEST_SUPABASE credentials are unavailable. Source assertions are not live-policy verification.",
+      "priority": "P1"
+    },
+    {
+      "id": "R318",
+      "line": 716,
+      "section": "PHASE F — BACKEND AND DATA INTEGRITY",
+      "task": "Implement server-side operations.",
+      "status": "PARTIAL",
+      "reason": "Seven migrations and RLS source reviewed; 15 runtime database tests fail because TEST_SUPABASE credentials are unavailable. Source assertions are not live-policy verification.",
+      "priority": "P1"
+    },
+    {
+      "id": "R319",
+      "line": 717,
+      "section": "PHASE F — BACKEND AND DATA INTEGRITY",
+      "task": "Implement the UI.",
+      "status": "PARTIAL",
+      "reason": "Seven migrations and RLS source reviewed; 15 runtime database tests fail because TEST_SUPABASE credentials are unavailable. Source assertions are not live-policy verification.",
+      "priority": "P1"
+    },
+    {
+      "id": "R320",
+      "line": 718,
+      "section": "PHASE F — BACKEND AND DATA INTEGRITY",
+      "task": "Add validation.",
+      "status": "PARTIAL",
+      "reason": "Seven migrations and RLS source reviewed; 15 runtime database tests fail because TEST_SUPABASE credentials are unavailable. Source assertions are not live-policy verification.",
+      "priority": "P1"
+    },
+    {
+      "id": "R321",
+      "line": 719,
+      "section": "PHASE F — BACKEND AND DATA INTEGRITY",
+      "task": "Add tests.",
+      "status": "PARTIAL",
+      "reason": "Seven migrations and RLS source reviewed; 15 runtime database tests fail because TEST_SUPABASE credentials are unavailable. Source assertions are not live-policy verification.",
+      "priority": "P1"
+    },
+    {
+      "id": "R322",
+      "line": 720,
+      "section": "PHASE F — BACKEND AND DATA INTEGRITY",
+      "task": "Verify the actual workflow.",
+      "status": "PARTIAL",
+      "reason": "Seven migrations and RLS source reviewed; 15 runtime database tests fail because TEST_SUPABASE credentials are unavailable. Source assertions are not live-policy verification.",
+      "priority": "P1"
+    },
+    {
+      "id": "R323",
+      "line": 733,
+      "section": "PHASE G — PERFORMANCE, ACCESSIBILITY AND RESPONSIVENESS",
+      "task": "Responsive desktop, tablet and mobile.",
+      "status": "PARTIAL",
+      "reason": "1440px desktop / 390px mobile and seven 768px tablet routes checked for overflow. Physical devices, full keyboard/contrast audit and Lighthouse were not run.",
+      "priority": "P1"
+    },
+    {
+      "id": "R324",
+      "line": 734,
+      "section": "PHASE G — PERFORMANCE, ACCESSIBILITY AND RESPONSIVENESS",
+      "task": "Optimized image loading.",
+      "status": "PARTIAL",
+      "reason": "1440px desktop / 390px mobile and seven 768px tablet routes checked for overflow. Physical devices, full keyboard/contrast audit and Lighthouse were not run.",
+      "priority": "P1"
+    },
+    {
+      "id": "R325",
+      "line": 735,
+      "section": "PHASE G — PERFORMANCE, ACCESSIBILITY AND RESPONSIVENESS",
+      "task": "Next.js Image where appropriate.",
+      "status": "PARTIAL",
+      "reason": "1440px desktop / 390px mobile and seven 768px tablet routes checked for overflow. Physical devices, full keyboard/contrast audit and Lighthouse were not run.",
+      "priority": "P1"
+    },
+    {
+      "id": "R326",
+      "line": 736,
+      "section": "PHASE G — PERFORMANCE, ACCESSIBILITY AND RESPONSIVENESS",
+      "task": "Lazy-load non-critical media.",
+      "status": "PARTIAL",
+      "reason": "1440px desktop / 390px mobile and seven 768px tablet routes checked for overflow. Physical devices, full keyboard/contrast audit and Lighthouse were not run.",
+      "priority": "P1"
+    },
+    {
+      "id": "R327",
+      "line": 737,
+      "section": "PHASE G — PERFORMANCE, ACCESSIBILITY AND RESPONSIVENESS",
+      "task": "Optimize 3D models and textures.",
+      "status": "PARTIAL",
+      "reason": "1440px desktop / 390px mobile and seven 768px tablet routes checked for overflow. Physical devices, full keyboard/contrast audit and Lighthouse were not run.",
+      "priority": "P1"
+    },
+    {
+      "id": "R328",
+      "line": 738,
+      "section": "PHASE G — PERFORMANCE, ACCESSIBILITY AND RESPONSIVENESS",
+      "task": "Dynamic loading of heavy WebGL components.",
+      "status": "PARTIAL",
+      "reason": "1440px desktop / 390px mobile and seven 768px tablet routes checked for overflow. Physical devices, full keyboard/contrast audit and Lighthouse were not run.",
+      "priority": "P1"
+    },
+    {
+      "id": "R329",
+      "line": 739,
+      "section": "PHASE G — PERFORMANCE, ACCESSIBILITY AND RESPONSIVENESS",
+      "task": "Avoid unnecessary JavaScript.",
+      "status": "PARTIAL",
+      "reason": "1440px desktop / 390px mobile and seven 768px tablet routes checked for overflow. Physical devices, full keyboard/contrast audit and Lighthouse were not run.",
+      "priority": "P1"
+    },
+    {
+      "id": "R330",
+      "line": 740,
+      "section": "PHASE G — PERFORMANCE, ACCESSIBILITY AND RESPONSIVENESS",
+      "task": "Avoid layout shifts.",
+      "status": "PARTIAL",
+      "reason": "1440px desktop / 390px mobile and seven 768px tablet routes checked for overflow. Physical devices, full keyboard/contrast audit and Lighthouse were not run.",
+      "priority": "P1"
+    },
+    {
+      "id": "R331",
+      "line": 741,
+      "section": "PHASE G — PERFORMANCE, ACCESSIBILITY AND RESPONSIVENESS",
+      "task": "Keyboard navigation.",
+      "status": "PARTIAL",
+      "reason": "1440px desktop / 390px mobile and seven 768px tablet routes checked for overflow. Physical devices, full keyboard/contrast audit and Lighthouse were not run.",
+      "priority": "P1"
+    },
+    {
+      "id": "R332",
+      "line": 742,
+      "section": "PHASE G — PERFORMANCE, ACCESSIBILITY AND RESPONSIVENESS",
+      "task": "Semantic HTML.",
+      "status": "PARTIAL",
+      "reason": "1440px desktop / 390px mobile and seven 768px tablet routes checked for overflow. Physical devices, full keyboard/contrast audit and Lighthouse were not run.",
+      "priority": "P1"
+    },
+    {
+      "id": "R333",
+      "line": 743,
+      "section": "PHASE G — PERFORMANCE, ACCESSIBILITY AND RESPONSIVENESS",
+      "task": "Visible focus states.",
+      "status": "PARTIAL",
+      "reason": "1440px desktop / 390px mobile and seven 768px tablet routes checked for overflow. Physical devices, full keyboard/contrast audit and Lighthouse were not run.",
+      "priority": "P1"
+    },
+    {
+      "id": "R334",
+      "line": 744,
+      "section": "PHASE G — PERFORMANCE, ACCESSIBILITY AND RESPONSIVENESS",
+      "task": "Appropriate contrast.",
+      "status": "PARTIAL",
+      "reason": "1440px desktop / 390px mobile and seven 768px tablet routes checked for overflow. Physical devices, full keyboard/contrast audit and Lighthouse were not run.",
+      "priority": "P1"
+    },
+    {
+      "id": "R335",
+      "line": 745,
+      "section": "PHASE G — PERFORMANCE, ACCESSIBILITY AND RESPONSIVENESS",
+      "task": "Reduced-motion support.",
+      "status": "PARTIAL",
+      "reason": "1440px desktop / 390px mobile and seven 768px tablet routes checked for overflow. Physical devices, full keyboard/contrast audit and Lighthouse were not run.",
+      "priority": "P1"
+    },
+    {
+      "id": "R336",
+      "line": 746,
+      "section": "PHASE G — PERFORMANCE, ACCESSIBILITY AND RESPONSIVENESS",
+      "task": "Form accessibility.",
+      "status": "PARTIAL",
+      "reason": "1440px desktop / 390px mobile and seven 768px tablet routes checked for overflow. Physical devices, full keyboard/contrast audit and Lighthouse were not run.",
+      "priority": "P1"
+    },
+    {
+      "id": "R337",
+      "line": 747,
+      "section": "PHASE G — PERFORMANCE, ACCESSIBILITY AND RESPONSIVENESS",
+      "task": "Error and loading states.",
+      "status": "PARTIAL",
+      "reason": "1440px desktop / 390px mobile and seven 768px tablet routes checked for overflow. Physical devices, full keyboard/contrast audit and Lighthouse were not run.",
+      "priority": "P1"
+    },
+    {
+      "id": "R338",
+      "line": 750,
+      "section": "PHASE G — PERFORMANCE, ACCESSIBILITY AND RESPONSIVENESS",
+      "task": "Lighthouse performance.",
+      "status": "BLOCKED",
+      "reason": "No Lighthouse audit executed; no numeric score claimed.",
+      "priority": "P1"
+    },
+    {
+      "id": "R339",
+      "line": 751,
+      "section": "PHASE G — PERFORMANCE, ACCESSIBILITY AND RESPONSIVENESS",
+      "task": "Accessibility.",
+      "status": "BLOCKED",
+      "reason": "No Lighthouse audit executed; no numeric score claimed.",
+      "priority": "P1"
+    },
+    {
+      "id": "R340",
+      "line": 752,
+      "section": "PHASE G — PERFORMANCE, ACCESSIBILITY AND RESPONSIVENESS",
+      "task": "Best Practices.",
+      "status": "BLOCKED",
+      "reason": "No Lighthouse audit executed; no numeric score claimed.",
+      "priority": "P1"
+    },
+    {
+      "id": "R341",
+      "line": 753,
+      "section": "PHASE G — PERFORMANCE, ACCESSIBILITY AND RESPONSIVENESS",
+      "task": "SEO.",
+      "status": "BLOCKED",
+      "reason": "No Lighthouse audit executed; no numeric score claimed.",
+      "priority": "P1"
+    },
+    {
+      "id": "R342",
+      "line": 764,
+      "section": "PHASE H — SEO AND CUSTOMER CONVERSION",
+      "task": "Page-specific metadata.",
+      "status": "PARTIAL",
+      "reason": "Basic metadata, headings, alt text and internal links present; project-specific SEO and full conversion acceptance incomplete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R343",
+      "line": 765,
+      "section": "PHASE H — SEO AND CUSTOMER CONVERSION",
+      "task": "Open Graph metadata.",
+      "status": "BLOCKED",
+      "reason": "Not implemented in the inspected source; robots.txt and sitemap.xml return 404.",
+      "priority": "P1"
+    },
+    {
+      "id": "R344",
+      "line": 766,
+      "section": "PHASE H — SEO AND CUSTOMER CONVERSION",
+      "task": "Sitemap.",
+      "status": "BLOCKED",
+      "reason": "Not implemented in the inspected source; robots.txt and sitemap.xml return 404.",
+      "priority": "P1"
+    },
+    {
+      "id": "R345",
+      "line": 767,
+      "section": "PHASE H — SEO AND CUSTOMER CONVERSION",
+      "task": "Robots configuration.",
+      "status": "BLOCKED",
+      "reason": "Not implemented in the inspected source; robots.txt and sitemap.xml return 404.",
+      "priority": "P1"
+    },
+    {
+      "id": "R346",
+      "line": 768,
+      "section": "PHASE H — SEO AND CUSTOMER CONVERSION",
+      "task": "Canonical URLs where appropriate.",
+      "status": "BLOCKED",
+      "reason": "Not implemented in the inspected source; robots.txt and sitemap.xml return 404.",
+      "priority": "P1"
+    },
+    {
+      "id": "R347",
+      "line": 769,
+      "section": "PHASE H — SEO AND CUSTOMER CONVERSION",
+      "task": "Structured data where supported by verified information.",
+      "status": "BLOCKED",
+      "reason": "Not implemented in the inspected source; robots.txt and sitemap.xml return 404.",
+      "priority": "P1"
+    },
+    {
+      "id": "R348",
+      "line": 770,
+      "section": "PHASE H — SEO AND CUSTOMER CONVERSION",
+      "task": "Descriptive page headings.",
+      "status": "PARTIAL",
+      "reason": "Basic metadata, headings, alt text and internal links present; project-specific SEO and full conversion acceptance incomplete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R349",
+      "line": 771,
+      "section": "PHASE H — SEO AND CUSTOMER CONVERSION",
+      "task": "Internal linking.",
+      "status": "PARTIAL",
+      "reason": "Basic metadata, headings, alt text and internal links present; project-specific SEO and full conversion acceptance incomplete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R350",
+      "line": 772,
+      "section": "PHASE H — SEO AND CUSTOMER CONVERSION",
+      "task": "Project-specific SEO content.",
+      "status": "PARTIAL",
+      "reason": "Basic metadata, headings, alt text and internal links present; project-specific SEO and full conversion acceptance incomplete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R351",
+      "line": 773,
+      "section": "PHASE H — SEO AND CUSTOMER CONVERSION",
+      "task": "Appropriate image alt text.",
+      "status": "PARTIAL",
+      "reason": "Basic metadata, headings, alt text and internal links present; project-specific SEO and full conversion acceptance incomplete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R352",
+      "line": 776,
+      "section": "PHASE H — SEO AND CUSTOMER CONVERSION",
+      "task": "Clear project enquiries.",
+      "status": "PARTIAL",
+      "reason": "Basic metadata, headings, alt text and internal links present; project-specific SEO and full conversion acceptance incomplete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R353",
+      "line": 777,
+      "section": "PHASE H — SEO AND CUSTOMER CONVERSION",
+      "task": "Persistent but unobtrusive contact CTA.",
+      "status": "PARTIAL",
+      "reason": "Basic metadata, headings, alt text and internal links present; project-specific SEO and full conversion acceptance incomplete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R354",
+      "line": 778,
+      "section": "PHASE H — SEO AND CUSTOMER CONVERSION",
+      "task": "Project-specific enquiry forms.",
+      "status": "PARTIAL",
+      "reason": "Basic metadata, headings, alt text and internal links present; project-specific SEO and full conversion acceptance incomplete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R355",
+      "line": 779,
+      "section": "PHASE H — SEO AND CUSTOMER CONVERSION",
+      "task": "Mobile-friendly contact actions.",
+      "status": "PARTIAL",
+      "reason": "Basic metadata, headings, alt text and internal links present; project-specific SEO and full conversion acceptance incomplete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R356",
+      "line": 780,
+      "section": "PHASE H — SEO AND CUSTOMER CONVERSION",
+      "task": "Clear trust and credibility signals.",
+      "status": "PARTIAL",
+      "reason": "Basic metadata, headings, alt text and internal links present; project-specific SEO and full conversion acceptance incomplete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R357",
+      "line": 781,
+      "section": "PHASE H — SEO AND CUSTOMER CONVERSION",
+      "task": "Easy navigation from project discovery to enquiry.",
+      "status": "PARTIAL",
+      "reason": "Basic metadata, headings, alt text and internal links present; project-specific SEO and full conversion acceptance incomplete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R358",
+      "line": 782,
+      "section": "PHASE H — SEO AND CUSTOMER CONVERSION",
+      "task": "Proper enquiry confirmation.",
+      "status": "PARTIAL",
+      "reason": "Basic metadata, headings, alt text and internal links present; project-specific SEO and full conversion acceptance incomplete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R359",
+      "line": 790,
+      "section": "PHASE H — SEO AND CUSTOMER CONVERSION",
+      "task": "Finding the right property.",
+      "status": "PARTIAL",
+      "reason": "Basic metadata, headings, alt text and internal links present; project-specific SEO and full conversion acceptance incomplete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R360",
+      "line": 791,
+      "section": "PHASE H — SEO AND CUSTOMER CONVERSION",
+      "task": "Making a confident purchase decision.",
+      "status": "PARTIAL",
+      "reason": "Basic metadata, headings, alt text and internal links present; project-specific SEO and full conversion acceptance incomplete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R361",
+      "line": 792,
+      "section": "PHASE H — SEO AND CUSTOMER CONVERSION",
+      "task": "Understanding the location.",
+      "status": "PARTIAL",
+      "reason": "Basic metadata, headings, alt text and internal links present; project-specific SEO and full conversion acceptance incomplete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R362",
+      "line": 793,
+      "section": "PHASE H — SEO AND CUSTOMER CONVERSION",
+      "task": "Exploring the development.",
+      "status": "PARTIAL",
+      "reason": "Basic metadata, headings, alt text and internal links present; project-specific SEO and full conversion acceptance incomplete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R363",
+      "line": 794,
+      "section": "PHASE H — SEO AND CUSTOMER CONVERSION",
+      "task": "Getting reliable project information.",
+      "status": "PARTIAL",
+      "reason": "Basic metadata, headings, alt text and internal links present; project-specific SEO and full conversion acceptance incomplete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R364",
+      "line": 795,
+      "section": "PHASE H — SEO AND CUSTOMER CONVERSION",
+      "task": "Speaking directly with the team.",
+      "status": "PARTIAL",
+      "reason": "Basic metadata, headings, alt text and internal links present; project-specific SEO and full conversion acceptance incomplete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R365",
+      "line": 806,
+      "section": "Public website",
+      "task": "Every route.",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R366",
+      "line": 807,
+      "section": "Public website",
+      "task": "Every navigation link.",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R367",
+      "line": 808,
+      "section": "Public website",
+      "task": "Project filtering and search.",
+      "status": "DONE",
+      "reason": "Exercised in browser / HTTP tests, with recorded outputs.",
+      "priority": "P0"
+    },
+    {
+      "id": "R368",
+      "line": 809,
+      "section": "Public website",
+      "task": "Project details.",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R369",
+      "line": 810,
+      "section": "Public website",
+      "task": "Enquiry form.",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R370",
+      "line": 811,
+      "section": "Public website",
+      "task": "Form validation.",
+      "status": "DONE",
+      "reason": "Exercised in browser / HTTP tests, with recorded outputs.",
+      "priority": "P0"
+    },
+    {
+      "id": "R371",
+      "line": 812,
+      "section": "Public website",
+      "task": "Responsive layouts.",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R372",
+      "line": 813,
+      "section": "Public website",
+      "task": "Motion behaviour.",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R373",
+      "line": 814,
+      "section": "Public website",
+      "task": "3D fallback behaviour.",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R374",
+      "line": 815,
+      "section": "Public website",
+      "task": "Loading and error states.",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R375",
+      "line": 818,
+      "section": "Admin",
+      "task": "Login.",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R376",
+      "line": 819,
+      "section": "Admin",
+      "task": "Logout.",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R377",
+      "line": 820,
+      "section": "Admin",
+      "task": "Protected route behaviour.",
+      "status": "DONE",
+      "reason": "Exercised in browser / HTTP tests, with recorded outputs.",
+      "priority": "P0"
+    },
+    {
+      "id": "R378",
+      "line": 821,
+      "section": "Admin",
+      "task": "Project CRUD.",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R379",
+      "line": 822,
+      "section": "Admin",
+      "task": "Publication.",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R380",
+      "line": 823,
+      "section": "Admin",
+      "task": "Enquiry submission.",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R381",
+      "line": 824,
+      "section": "Admin",
+      "task": "Enquiry status changes.",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R382",
+      "line": 825,
+      "section": "Admin",
+      "task": "Internal notes.",
+      "status": "BLOCKED",
+      "reason": "Feature not implemented or no deployed runtime/test credentials supplied; no successful execution claimed.",
+      "priority": "P0"
+    },
+    {
+      "id": "R383",
+      "line": 826,
+      "section": "Admin",
+      "task": "Follow-up scheduling.",
+      "status": "BLOCKED",
+      "reason": "Feature not implemented or no deployed runtime/test credentials supplied; no successful execution claimed.",
+      "priority": "P0"
+    },
+    {
+      "id": "R384",
+      "line": 827,
+      "section": "Admin",
+      "task": "Notifications.",
+      "status": "BLOCKED",
+      "reason": "Feature not implemented or no deployed runtime/test credentials supplied; no successful execution claimed.",
+      "priority": "P0"
+    },
+    {
+      "id": "R385",
+      "line": 828,
+      "section": "Admin",
+      "task": "Read/unread state.",
+      "status": "BLOCKED",
+      "reason": "Feature not implemented or no deployed runtime/test credentials supplied; no successful execution claimed.",
+      "priority": "P0"
+    },
+    {
+      "id": "R386",
+      "line": 829,
+      "section": "Admin",
+      "task": "Scheduled automation.",
+      "status": "BLOCKED",
+      "reason": "Feature not implemented or no deployed runtime/test credentials supplied; no successful execution claimed.",
+      "priority": "P0"
+    },
+    {
+      "id": "R387",
+      "line": 830,
+      "section": "Admin",
+      "task": "Retry and failure handling.",
+      "status": "BLOCKED",
+      "reason": "Feature not implemented or no deployed runtime/test credentials supplied; no successful execution claimed.",
+      "priority": "P0"
+    },
+    {
+      "id": "R388",
+      "line": 831,
+      "section": "Admin",
+      "task": "Role permissions.",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R389",
+      "line": 834,
+      "section": "Infrastructure",
+      "task": "Supabase connectivity.",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R390",
+      "line": 835,
+      "section": "Infrastructure",
+      "task": "RLS.",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R391",
+      "line": 836,
+      "section": "Infrastructure",
+      "task": "Database migrations.",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R392",
+      "line": 837,
+      "section": "Infrastructure",
+      "task": "Production environment variables.",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R393",
+      "line": 838,
+      "section": "Infrastructure",
+      "task": "Deployment.",
+      "status": "BLOCKED",
+      "reason": "Feature not implemented or no deployed runtime/test credentials supplied; no successful execution claimed.",
+      "priority": "P0"
+    },
+    {
+      "id": "R394",
+      "line": 839,
+      "section": "Infrastructure",
+      "task": "Logs.",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R395",
+      "line": 840,
+      "section": "Infrastructure",
+      "task": "Scheduled job execution.",
+      "status": "BLOCKED",
+      "reason": "Feature not implemented or no deployed runtime/test credentials supplied; no successful execution claimed.",
+      "priority": "P0"
+    },
+    {
+      "id": "R396",
+      "line": 843,
+      "section": "Infrastructure",
+      "task": "npm run lint",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R397",
+      "line": 844,
+      "section": "Infrastructure",
+      "task": "npm run build",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R398",
+      "line": 845,
+      "section": "Infrastructure",
+      "task": "npm run test:foundation",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R399",
+      "line": 846,
+      "section": "Infrastructure",
+      "task": "Additional unit and integration tests introduced for new features.",
+      "status": "PARTIAL",
+      "reason": "See test evidence: lint exit 0; build exit 1 security gate; foundation 112 pass/15 fail; admin API suite vacuous without credentials; HTTP checks 13/17 meet expectations.",
+      "priority": "P0"
+    },
+    {
+      "id": "R400",
+      "line": 854,
+      "section": "STRICT IMPLEMENTATION RULES",
+      "task": "Work in the existing repository.",
+      "status": "PARTIAL",
+      "reason": "Report-only work preserves application source, environment and database schema. Whole-product historical compliance cannot be fully certified.",
+      "priority": "P1"
+    },
+    {
+      "id": "R401",
+      "line": 855,
+      "section": "STRICT IMPLEMENTATION RULES",
+      "task": "Inspect before modifying.",
+      "status": "PARTIAL",
+      "reason": "Report-only work preserves application source, environment and database schema. Whole-product historical compliance cannot be fully certified.",
+      "priority": "P1"
+    },
+    {
+      "id": "R402",
+      "line": 856,
+      "section": "STRICT IMPLEMENTATION RULES",
+      "task": "Preserve existing functionality.",
+      "status": "PARTIAL",
+      "reason": "Report-only work preserves application source, environment and database schema. Whole-product historical compliance cannot be fully certified.",
+      "priority": "P1"
+    },
+    {
+      "id": "R403",
+      "line": 857,
+      "section": "STRICT IMPLEMENTATION RULES",
+      "task": "Do not overwrite environment files.",
+      "status": "DONE",
+      "reason": "No environment overwrite, new dependency, final photo integration, destructive DB operation, external message or Git commit performed in this acceptance run.",
+      "priority": "P1"
+    },
+    {
+      "id": "R404",
+      "line": 858,
+      "section": "STRICT IMPLEMENTATION RULES",
+      "task": "Never commit secrets.",
+      "status": "DONE",
+      "reason": "No environment overwrite, new dependency, final photo integration, destructive DB operation, external message or Git commit performed in this acceptance run.",
+      "priority": "P1"
+    },
+    {
+      "id": "R405",
+      "line": 859,
+      "section": "STRICT IMPLEMENTATION RULES",
+      "task": "Do not fabricate project information.",
+      "status": "PARTIAL",
+      "reason": "Report-only work preserves application source, environment and database schema. Whole-product historical compliance cannot be fully certified.",
+      "priority": "P1"
+    },
+    {
+      "id": "R406",
+      "line": 860,
+      "section": "STRICT IMPLEMENTATION RULES",
+      "task": "Do not integrate final company photography yet.",
+      "status": "DONE",
+      "reason": "No environment overwrite, new dependency, final photo integration, destructive DB operation, external message or Git commit performed in this acceptance run.",
+      "priority": "P1"
+    },
+    {
+      "id": "R407",
+      "line": 861,
+      "section": "STRICT IMPLEMENTATION RULES",
+      "task": "Do not introduce unnecessary dependencies.",
+      "status": "DONE",
+      "reason": "No environment overwrite, new dependency, final photo integration, destructive DB operation, external message or Git commit performed in this acceptance run.",
+      "priority": "P1"
+    },
+    {
+      "id": "R408",
+      "line": 862,
+      "section": "STRICT IMPLEMENTATION RULES",
+      "task": "Do not create decorative buttons without working actions.",
+      "status": "PARTIAL",
+      "reason": "Report-only work preserves application source, environment and database schema. Whole-product historical compliance cannot be fully certified.",
+      "priority": "P1"
+    },
+    {
+      "id": "R409",
+      "line": 863,
+      "section": "STRICT IMPLEMENTATION RULES",
+      "task": "Do not create fake notifications or fake dashboard metrics.",
+      "status": "PARTIAL",
+      "reason": "Report-only work preserves application source, environment and database schema. Whole-product historical compliance cannot be fully certified.",
+      "priority": "P1"
+    },
+    {
+      "id": "R410",
+      "line": 864,
+      "section": "STRICT IMPLEMENTATION RULES",
+      "task": "Do not replace real backend behaviour with mock data in production paths.",
+      "status": "PARTIAL",
+      "reason": "Report-only work preserves application source, environment and database schema. Whole-product historical compliance cannot be fully certified.",
+      "priority": "P1"
+    },
+    {
+      "id": "R411",
+      "line": 865,
+      "section": "STRICT IMPLEMENTATION RULES",
+      "task": "Maintain reusable components and clean architecture.",
+      "status": "PARTIAL",
+      "reason": "Report-only work preserves application source, environment and database schema. Whole-product historical compliance cannot be fully certified.",
+      "priority": "P1"
+    },
+    {
+      "id": "R412",
+      "line": 866,
+      "section": "STRICT IMPLEMENTATION RULES",
+      "task": "Make every page responsive.",
+      "status": "PARTIAL",
+      "reason": "Report-only work preserves application source, environment and database schema. Whole-product historical compliance cannot be fully certified.",
+      "priority": "P1"
+    },
+    {
+      "id": "R413",
+      "line": 867,
+      "section": "STRICT IMPLEMENTATION RULES",
+      "task": "Test each major phase.",
+      "status": "PARTIAL",
+      "reason": "Report-only work preserves application source, environment and database schema. Whole-product historical compliance cannot be fully certified.",
+      "priority": "P1"
+    },
+    {
+      "id": "R414",
+      "line": 868,
+      "section": "STRICT IMPLEMENTATION RULES",
+      "task": "Keep the Git history clean and descriptive.",
+      "status": "PARTIAL",
+      "reason": "Report-only work preserves application source, environment and database schema. Whole-product historical compliance cannot be fully certified.",
+      "priority": "P1"
+    },
+    {
+      "id": "R415",
+      "line": 869,
+      "section": "STRICT IMPLEMENTATION RULES",
+      "task": "Do not mark work complete until its acceptance criteria are verified.",
+      "status": "PARTIAL",
+      "reason": "Report-only work preserves application source, environment and database schema. Whole-product historical compliance cannot be fully certified.",
+      "priority": "P1"
+    },
+    {
+      "id": "R416",
+      "line": 870,
+      "section": "STRICT IMPLEMENTATION RULES",
+      "task": "Do not perform destructive database operations without explicit approval.",
+      "status": "DONE",
+      "reason": "No environment overwrite, new dependency, final photo integration, destructive DB operation, external message or Git commit performed in this acceptance run.",
+      "priority": "P1"
+    },
+    {
+      "id": "R417",
+      "line": 871,
+      "section": "STRICT IMPLEMENTATION RULES",
+      "task": "Do not send external emails or messages without provider configuration and authorization.",
+      "status": "DONE",
+      "reason": "No environment overwrite, new dependency, final photo integration, destructive DB operation, external message or Git commit performed in this acceptance run.",
+      "priority": "P1"
+    },
+    {
+      "id": "R418",
+      "line": 893,
+      "section": "EXECUTION STRATEGY",
+      "task": "Explain what already exists.",
+      "status": "PARTIAL",
+      "reason": "Acceptance audit and prioritized follow-up plan delivered; transformation implementation and phase commits remain outstanding.",
+      "priority": "P1"
+    },
+    {
+      "id": "R419",
+      "line": 894,
+      "section": "EXECUTION STRATEGY",
+      "task": "Identify what needs improvement.",
+      "status": "PARTIAL",
+      "reason": "Acceptance audit and prioritized follow-up plan delivered; transformation implementation and phase commits remain outstanding.",
+      "priority": "P1"
+    },
+    {
+      "id": "R420",
+      "line": 895,
+      "section": "EXECUTION STRATEGY",
+      "task": "Break work into small implementation tasks.",
+      "status": "PARTIAL",
+      "reason": "Acceptance audit and prioritized follow-up plan delivered; transformation implementation and phase commits remain outstanding.",
+      "priority": "P1"
+    },
+    {
+      "id": "R421",
+      "line": 896,
+      "section": "EXECUTION STRATEGY",
+      "task": "Implement the tasks.",
+      "status": "PARTIAL",
+      "reason": "Acceptance audit and prioritized follow-up plan delivered; transformation implementation and phase commits remain outstanding.",
+      "priority": "P1"
+    },
+    {
+      "id": "R422",
+      "line": 897,
+      "section": "EXECUTION STRATEGY",
+      "task": "Test the work.",
+      "status": "PARTIAL",
+      "reason": "Acceptance audit and prioritized follow-up plan delivered; transformation implementation and phase commits remain outstanding.",
+      "priority": "P1"
+    },
+    {
+      "id": "R423",
+      "line": 898,
+      "section": "EXECUTION STRATEGY",
+      "task": "Update the checklist.",
+      "status": "PARTIAL",
+      "reason": "Acceptance audit and prioritized follow-up plan delivered; transformation implementation and phase commits remain outstanding.",
+      "priority": "P1"
+    },
+    {
+      "id": "R424",
+      "line": 899,
+      "section": "EXECUTION STRATEGY",
+      "task": "Record remaining issues.",
+      "status": "PARTIAL",
+      "reason": "Acceptance audit and prioritized follow-up plan delivered; transformation implementation and phase commits remain outstanding.",
+      "priority": "P1"
+    },
+    {
+      "id": "R425",
+      "line": 900,
+      "section": "EXECUTION STRATEGY",
+      "task": "Commit the completed changes.",
+      "status": "PARTIAL",
+      "reason": "Acceptance audit and prioritized follow-up plan delivered; transformation implementation and phase commits remain outstanding.",
+      "priority": "P1"
+    },
+    {
+      "id": "R426",
+      "line": 913,
+      "section": "Public website",
+      "task": "Every public page has a distinctive premium design.",
+      "status": "PARTIAL",
+      "reason": "Definition of done not fully met. See release blockers and workflow evidence in final report.",
+      "priority": "P0"
+    },
+    {
+      "id": "R427",
+      "line": 914,
+      "section": "Public website",
+      "task": "Every page is responsive.",
+      "status": "PARTIAL",
+      "reason": "Definition of done not fully met. See release blockers and workflow evidence in final report.",
+      "priority": "P0"
+    },
+    {
+      "id": "R428",
+      "line": 915,
+      "section": "Public website",
+      "task": "Motion effects work reliably.",
+      "status": "PARTIAL",
+      "reason": "Definition of done not fully met. See release blockers and workflow evidence in final report.",
+      "priority": "P0"
+    },
+    {
+      "id": "R429",
+      "line": 916,
+      "section": "Public website",
+      "task": "3D experience has loading and fallback states.",
+      "status": "PARTIAL",
+      "reason": "Definition of done not fully met. See release blockers and workflow evidence in final report.",
+      "priority": "P0"
+    },
+    {
+      "id": "R430",
+      "line": 917,
+      "section": "Public website",
+      "task": "Project discovery and details work with actual data.",
+      "status": "PARTIAL",
+      "reason": "Definition of done not fully met. See release blockers and workflow evidence in final report.",
+      "priority": "P0"
+    },
+    {
+      "id": "R431",
+      "line": 918,
+      "section": "Public website",
+      "task": "Customer enquiry works end to end.",
+      "status": "PARTIAL",
+      "reason": "Definition of done not fully met. See release blockers and workflow evidence in final report.",
+      "priority": "P0"
+    },
+    {
+      "id": "R432",
+      "line": 919,
+      "section": "Public website",
+      "task": "No generic filler content remains in important customer-facing sections.",
+      "status": "PARTIAL",
+      "reason": "Definition of done not fully met. See release blockers and workflow evidence in final report.",
+      "priority": "P0"
+    },
+    {
+      "id": "R433",
+      "line": 920,
+      "section": "Public website",
+      "task": "The final company photography can be inserted without restructuring pages.",
+      "status": "PARTIAL",
+      "reason": "Definition of done not fully met. See release blockers and workflow evidence in final report.",
+      "priority": "P0"
+    },
+    {
+      "id": "R434",
+      "line": 923,
+      "section": "Admin product",
+      "task": "Secure authentication works.",
+      "status": "PARTIAL",
+      "reason": "Definition of done not fully met. See release blockers and workflow evidence in final report.",
+      "priority": "P0"
+    },
+    {
+      "id": "R435",
+      "line": 924,
+      "section": "Admin product",
+      "task": "Dashboard displays real data.",
+      "status": "PARTIAL",
+      "reason": "Definition of done not fully met. See release blockers and workflow evidence in final report.",
+      "priority": "P0"
+    },
+    {
+      "id": "R436",
+      "line": 925,
+      "section": "Admin product",
+      "task": "Project management works.",
+      "status": "PARTIAL",
+      "reason": "Definition of done not fully met. See release blockers and workflow evidence in final report.",
+      "priority": "P0"
+    },
+    {
+      "id": "R437",
+      "line": 926,
+      "section": "Admin product",
+      "task": "Enquiry CRM works.",
+      "status": "PARTIAL",
+      "reason": "Definition of done not fully met. See release blockers and workflow evidence in final report.",
+      "priority": "P0"
+    },
+    {
+      "id": "R438",
+      "line": 927,
+      "section": "Admin product",
+      "task": "Follow-up tasks persist.",
+      "status": "BLOCKED",
+      "reason": "Release gate unmet: missing implementation, missing test access, build security gate or live integration test failures.",
+      "priority": "P0"
+    },
+    {
+      "id": "R439",
+      "line": 928,
+      "section": "Admin product",
+      "task": "Notifications are generated from real events.",
+      "status": "BLOCKED",
+      "reason": "Release gate unmet: missing implementation, missing test access, build security gate or live integration test failures.",
+      "priority": "P0"
+    },
+    {
+      "id": "R440",
+      "line": 929,
+      "section": "Admin product",
+      "task": "Scheduled automations execute reliably.",
+      "status": "BLOCKED",
+      "reason": "Release gate unmet: missing implementation, missing test access, build security gate or live integration test failures.",
+      "priority": "P0"
+    },
+    {
+      "id": "R441",
+      "line": 930,
+      "section": "Admin product",
+      "task": "Audit history is retained.",
+      "status": "PARTIAL",
+      "reason": "Definition of done not fully met. See release blockers and workflow evidence in final report.",
+      "priority": "P0"
+    },
+    {
+      "id": "R442",
+      "line": 931,
+      "section": "Admin product",
+      "task": "Error handling and retry mechanisms work.",
+      "status": "PARTIAL",
+      "reason": "Definition of done not fully met. See release blockers and workflow evidence in final report.",
+      "priority": "P0"
+    },
+    {
+      "id": "R443",
+      "line": 934,
+      "section": "Production",
+      "task": "Lint passes.",
+      "status": "DONE",
+      "reason": "npm run lint exit 0; five existing no-img-element warnings.",
+      "priority": "P0"
+    },
+    {
+      "id": "R444",
+      "line": 935,
+      "section": "Production",
+      "task": "Build passes.",
+      "status": "BLOCKED",
+      "reason": "Release gate unmet: missing implementation, missing test access, build security gate or live integration test failures.",
+      "priority": "P0"
+    },
+    {
+      "id": "R445",
+      "line": 936,
+      "section": "Production",
+      "task": "Tests pass.",
+      "status": "BLOCKED",
+      "reason": "Release gate unmet: missing implementation, missing test access, build security gate or live integration test failures.",
+      "priority": "P0"
+    },
+    {
+      "id": "R446",
+      "line": 937,
+      "section": "Production",
+      "task": "Database policies are reviewed.",
+      "status": "PARTIAL",
+      "reason": "Definition of done not fully met. See release blockers and workflow evidence in final report.",
+      "priority": "P0"
+    },
+    {
+      "id": "R447",
+      "line": 938,
+      "section": "Production",
+      "task": "Production configuration is complete.",
+      "status": "BLOCKED",
+      "reason": "Release gate unmet: missing implementation, missing test access, build security gate or live integration test failures.",
+      "priority": "P0"
+    },
+    {
+      "id": "R448",
+      "line": 939,
+      "section": "Production",
+      "task": "Deployment is verified.",
+      "status": "BLOCKED",
+      "reason": "Release gate unmet: missing implementation, missing test access, build security gate or live integration test failures.",
+      "priority": "P0"
+    },
+    {
+      "id": "R449",
+      "line": 940,
+      "section": "Production",
+      "task": "No critical accessibility or performance blockers remain.",
+      "status": "PARTIAL",
+      "reason": "Definition of done not fully met. See release blockers and workflow evidence in final report.",
+      "priority": "P0"
+    },
+    {
+      "id": "R450",
+      "line": 950,
+      "section": "FIRST RESPONSE REQUIRED FROM YOU",
+      "task": "Complete repository audit.",
+      "status": "PARTIAL",
+      "reason": "Current repository acceptance audit delivered; original transformation execution is not represented as complete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R451",
+      "line": 951,
+      "section": "FIRST RESPONSE REQUIRED FROM YOU",
+      "task": "Current implementation status.",
+      "status": "PARTIAL",
+      "reason": "Current repository acceptance audit delivered; original transformation execution is not represented as complete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R452",
+      "line": 952,
+      "section": "FIRST RESPONSE REQUIRED FROM YOU",
+      "task": "Features already working.",
+      "status": "PARTIAL",
+      "reason": "Current repository acceptance audit delivered; original transformation execution is not represented as complete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R453",
+      "line": 953,
+      "section": "FIRST RESPONSE REQUIRED FROM YOU",
+      "task": "Features that exist but need verification.",
+      "status": "PARTIAL",
+      "reason": "Current repository acceptance audit delivered; original transformation execution is not represented as complete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R454",
+      "line": 954,
+      "section": "FIRST RESPONSE REQUIRED FROM YOU",
+      "task": "Features that are missing.",
+      "status": "PARTIAL",
+      "reason": "Current repository acceptance audit delivered; original transformation execution is not represented as complete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R455",
+      "line": 955,
+      "section": "FIRST RESPONSE REQUIRED FROM YOU",
+      "task": "Proposed architecture for the 3D and motion experience.",
+      "status": "PARTIAL",
+      "reason": "Current repository acceptance audit delivered; original transformation execution is not represented as complete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R456",
+      "line": 956,
+      "section": "FIRST RESPONSE REQUIRED FROM YOU",
+      "task": "Proposed architecture for scheduled notifications and automation.",
+      "status": "PARTIAL",
+      "reason": "Current repository acceptance audit delivered; original transformation execution is not represented as complete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R457",
+      "line": 957,
+      "section": "FIRST RESPONSE REQUIRED FROM YOU",
+      "task": "Complete prioritized implementation checklist.",
+      "status": "PARTIAL",
+      "reason": "Current repository acceptance audit delivered; original transformation execution is not represented as complete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R458",
+      "line": 958,
+      "section": "FIRST RESPONSE REQUIRED FROM YOU",
+      "task": "Dependencies and risks.",
+      "status": "PARTIAL",
+      "reason": "Current repository acceptance audit delivered; original transformation execution is not represented as complete.",
+      "priority": "P1"
+    },
+    {
+      "id": "R459",
+      "line": 959,
+      "section": "FIRST RESPONSE REQUIRED FROM YOU",
+      "task": "Estimated effort per phase.",
+      "status": "PARTIAL",
+      "reason": "Current repository acceptance audit delivered; original transformation execution is not represented as complete.",
+      "priority": "P1"
+    }
+  ]
+}

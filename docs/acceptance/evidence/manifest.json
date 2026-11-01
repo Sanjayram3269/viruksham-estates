@@ -1,0 +1,282 @@
+[
+  {
+    "file": "about-desktop.jpg",
+    "bytes": 326507
+  },
+  {
+    "file": "about-mobile.jpg",
+    "bytes": 216042
+  },
+  {
+    "file": "admin-dashboard-desktop.jpg",
+    "bytes": 33839
+  },
+  {
+    "file": "admin-dashboard-mobile.jpg",
+    "bytes": 31393
+  },
+  {
+    "file": "admin-enquiries-desktop.jpg",
+    "bytes": 46413
+  },
+  {
+    "file": "admin-enquiries-mobile.jpg",
+    "bytes": 31393
+  },
+  {
+    "file": "admin-login-desktop.jpg",
+    "bytes": 33839
+  },
+  {
+    "file": "admin-login-mobile.jpg",
+    "bytes": 31393
+  },
+  {
+    "file": "admin-project-edit-desktop.jpg",
+    "bytes": 33839
+  },
+  {
+    "file": "admin-project-edit-mobile.jpg",
+    "bytes": 31393
+  },
+  {
+    "file": "admin-project-new-desktop.jpg",
+    "bytes": 46413
+  },
+  {
+    "file": "admin-project-new-mobile.jpg",
+    "bytes": 31393
+  },
+  {
+    "file": "admin-projects-desktop.jpg",
+    "bytes": 46413
+  },
+  {
+    "file": "admin-projects-mobile.jpg",
+    "bytes": 31393
+  },
+  {
+    "file": "contact-desktop.jpg",
+    "bytes": 187776
+  },
+  {
+    "file": "contact-mobile.jpg",
+    "bytes": 148706
+  },
+  {
+    "file": "enquiry-submission-mobile.jpg",
+    "bytes": 150273
+  },
+  {
+    "file": "enquiry-success-excerpt.jpg",
+    "bytes": 19491
+  },
+  {
+    "file": "enquiry-validation-mobile.jpg",
+    "bytes": 159239
+  },
+  {
+    "file": "founder-journey-desktop.jpg",
+    "bytes": 531820
+  },
+  {
+    "file": "founder-journey-mobile.jpg",
+    "bytes": 356170
+  },
+  {
+    "file": "home-desktop.jpg",
+    "bytes": 593883
+  },
+  {
+    "file": "home-mobile.jpg",
+    "bytes": 414930
+  },
+  {
+    "file": "journal-desktop.jpg",
+    "bytes": 231369
+  },
+  {
+    "file": "journal-detail-unavailable-desktop.jpg",
+    "bytes": 71579
+  },
+  {
+    "file": "journal-detail-unavailable-mobile.jpg",
+    "bytes": 53246
+  },
+  {
+    "file": "journal-mobile.jpg",
+    "bytes": 170480
+  },
+  {
+    "file": "mobile-menu.jpg",
+    "bytes": 30819
+  },
+  {
+    "file": "project-anugraham-nagar-walajahbad-desktop.jpg",
+    "bytes": 315423
+  },
+  {
+    "file": "project-anugraham-nagar-walajahbad-mobile.jpg",
+    "bytes": 214136
+  },
+  {
+    "file": "project-catalog-detail-desktop.jpg",
+    "bytes": 311266
+  },
+  {
+    "file": "project-catalog-detail-mobile.jpg",
+    "bytes": 207465
+  },
+  {
+    "file": "project-commercial-complex-construction-desktop.jpg",
+    "bytes": 326835
+  },
+  {
+    "file": "project-commercial-complex-construction-mobile.jpg",
+    "bytes": 222146
+  },
+  {
+    "file": "project-gemss-paark-villivalam-walajahbad-desktop.jpg",
+    "bytes": 311266
+  },
+  {
+    "file": "project-gemss-paark-villivalam-walajahbad-mobile.jpg",
+    "bytes": 207465
+  },
+  {
+    "file": "project-individual-houses-construction-desktop.jpg",
+    "bytes": 327711
+  },
+  {
+    "file": "project-individual-houses-construction-mobile.jpg",
+    "bytes": 224354
+  },
+  {
+    "file": "project-ishwaryam-city-walajahbad-desktop.jpg",
+    "bytes": 312460
+  },
+  {
+    "file": "project-ishwaryam-city-walajahbad-mobile.jpg",
+    "bytes": 212759
+  },
+  {
+    "file": "project-ishwaryam-nagar-walajahbad-desktop.jpg",
+    "bytes": 314798
+  },
+  {
+    "file": "project-ishwaryam-nagar-walajahbad-mobile.jpg",
+    "bytes": 213771
+  },
+  {
+    "file": "project-live-detail-desktop.jpg",
+    "bytes": 71579
+  },
+  {
+    "file": "project-live-detail-mobile.jpg",
+    "bytes": 53246
+  },
+  {
+    "file": "project-magizh-illam-chitlapakkam-desktop.jpg",
+    "bytes": 311367
+  },
+  {
+    "file": "project-magizh-illam-chitlapakkam-mobile.jpg",
+    "bytes": 211320
+  },
+  {
+    "file": "project-sai-nagar-walajahbad-desktop.jpg",
+    "bytes": 308669
+  },
+  {
+    "file": "project-sai-nagar-walajahbad-mobile.jpg",
+    "bytes": 205604
+  },
+  {
+    "file": "project-sarvamangala-nagar-extension-walajahbad-desktop.jpg",
+    "bytes": 320148
+  },
+  {
+    "file": "project-sarvamangala-nagar-extension-walajahbad-mobile.jpg",
+    "bytes": 214872
+  },
+  {
+    "file": "project-sarvamangala-nagar-walajahbad-desktop.jpg",
+    "bytes": 317619
+  },
+  {
+    "file": "project-sarvamangala-nagar-walajahbad-mobile.jpg",
+    "bytes": 215011
+  },
+  {
+    "file": "project-selvavinayagar-nagar-walajahbad-desktop.jpg",
+    "bytes": 318930
+  },
+  {
+    "file": "project-selvavinayagar-nagar-walajahbad-mobile.jpg",
+    "bytes": 215686
+  },
+  {
+    "file": "project-shivshakthi-sai-nivas-chitlapakkam-desktop.jpg",
+    "bytes": 319212
+  },
+  {
+    "file": "project-shivshakthi-sai-nivas-chitlapakkam-mobile.jpg",
+    "bytes": 212348
+  },
+  {
+    "file": "project-subhiksham-nagar-extension-walajahbad-desktop.jpg",
+    "bytes": 319033
+  },
+  {
+    "file": "project-subhiksham-nagar-extension-walajahbad-mobile.jpg",
+    "bytes": 217025
+  },
+  {
+    "file": "project-subhiksham-nagar-walajahbad-desktop.jpg",
+    "bytes": 316427
+  },
+  {
+    "file": "project-subhiksham-nagar-walajahbad-mobile.jpg",
+    "bytes": 214895
+  },
+  {
+    "file": "project-vijayalakshmi-illam-iyyappanthangal-desktop.jpg",
+    "bytes": 317645
+  },
+  {
+    "file": "project-vijayalakshmi-illam-iyyappanthangal-mobile.jpg",
+    "bytes": 211399
+  },
+  {
+    "file": "project-virukshams-crown-city-sirumangadu-desktop.jpg",
+    "bytes": 320367
+  },
+  {
+    "file": "project-virukshams-crown-city-sirumangadu-mobile.jpg",
+    "bytes": 217496
+  },
+  {
+    "file": "project-virukshams-elite-enclave-poosivakkam-desktop.jpg",
+    "bytes": 319885
+  },
+  {
+    "file": "project-virukshams-elite-enclave-poosivakkam-mobile.jpg",
+    "bytes": 215464
+  },
+  {
+    "file": "projects-desktop.jpg",
+    "bytes": 927259
+  },
+  {
+    "file": "projects-mobile.jpg",
+    "bytes": 734206
+  },
+  {
+    "file": "search-result-mobile.jpg",
+    "bytes": 125794
+  },
+  {
+    "file": "tablet-login.jpg",
+    "bytes": 39783
+  }
+]

@@ -1,0 +1,196 @@
+{
+  "base": "http://localhost:3000",
+  "results": [
+    {
+      "name": "Malformed enquiry JSON",
+      "path": "/api/enquiries",
+      "status": 400,
+      "expected": 400,
+      "passed": true,
+      "location": null,
+      "body": {
+        "error": "Please check the form and try again."
+      }
+    },
+    {
+      "name": "Empty enquiry validation",
+      "path": "/api/enquiries",
+      "status": 422,
+      "expected": 422,
+      "passed": true,
+      "location": null,
+      "body": {
+        "error": "Please check the enquiry details and try again.",
+        "fieldErrors": {
+          "name": [
+            "Invalid input: expected string, received undefined"
+          ],
+          "email": [
+            "Invalid input: expected string, received undefined"
+          ],
+          "phone": [
+            "Invalid input: expected string, received undefined"
+          ],
+          "enquiryType": [
+            "Invalid option: expected one of \"GENERAL\"|\"PROJECT\"|\"SITE_VISIT\"|\"PARTNERSHIP\""
+          ],
+          "preferredContact": [
+            "Invalid option: expected one of \"PHONE\"|\"EMAIL\"|\"WHATSAPP\""
+          ],
+          "message": [
+            "Invalid input: expected string, received undefined"
+          ],
+          "consent": [
+            "Invalid input: expected boolean, received undefined"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Consent rejected",
+      "path": "/api/enquiries",
+      "status": 422,
+      "expected": 422,
+      "passed": true,
+      "location": null,
+      "body": {
+        "error": "Please check the enquiry details and try again.",
+        "fieldErrors": {
+          "consent": [
+            "You must consent to be contacted regarding your enquiry"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Anonymous project API GET",
+      "path": "/api/admin/projects",
+      "status": 401,
+      "expected": 401,
+      "passed": true,
+      "location": null,
+      "body": {
+        "error": "Unauthorized. Administrator privileges required."
+      }
+    },
+    {
+      "name": "Anonymous project API POST",
+      "path": "/api/admin/projects",
+      "status": 401,
+      "expected": 401,
+      "passed": true,
+      "location": null,
+      "body": {
+        "error": "Unauthorized. Administrator privileges required."
+      }
+    },
+    {
+      "name": "Anonymous project API PUT",
+      "path": "/api/admin/projects",
+      "status": 401,
+      "expected": 401,
+      "passed": true,
+      "location": null,
+      "body": {
+        "error": "Unauthorized. Administrator privileges required."
+      }
+    },
+    {
+      "name": "Anonymous project API DELETE",
+      "path": "/api/admin/projects",
+      "status": 401,
+      "expected": 401,
+      "passed": true,
+      "location": null,
+      "body": {
+        "error": "Unauthorized. Administrator privileges required."
+      }
+    },
+    {
+      "name": "Anonymous enquiry API GET",
+      "path": "/api/admin/enquiries",
+      "status": 401,
+      "expected": 401,
+      "passed": true,
+      "location": null,
+      "body": {
+        "error": "Administrator privileges required."
+      }
+    },
+    {
+      "name": "Anonymous enquiry API PATCH",
+      "path": "/api/admin/enquiries",
+      "status": 401,
+      "expected": 401,
+      "passed": true,
+      "location": null,
+      "body": {
+        "error": "Administrator privileges required."
+      }
+    },
+    {
+      "name": "Protected route /admin/dashboard",
+      "path": "/admin/dashboard",
+      "status": 307,
+      "expected": 307,
+      "passed": true,
+      "location": "/admin/login?next=%2Fadmin%2Fdashboard"
+    },
+    {
+      "name": "Protected route /admin/projects",
+      "path": "/admin/projects",
+      "status": 307,
+      "expected": 307,
+      "passed": true,
+      "location": "/admin/login?next=%2Fadmin%2Fprojects"
+    },
+    {
+      "name": "Protected route /admin/projects/new",
+      "path": "/admin/projects/new",
+      "status": 307,
+      "expected": 307,
+      "passed": true,
+      "location": "/admin/login?next=%2Fadmin%2Fprojects%2Fnew"
+    },
+    {
+      "name": "Protected route /admin/enquiries",
+      "path": "/admin/enquiries",
+      "status": 307,
+      "expected": 307,
+      "passed": true,
+      "location": "/admin/login?next=%2Fadmin%2Fenquiries"
+    },
+    {
+      "name": "Availability /robots.txt",
+      "path": "/robots.txt",
+      "status": 404,
+      "expected": 200,
+      "passed": false,
+      "location": null
+    },
+    {
+      "name": "Availability /sitemap.xml",
+      "path": "/sitemap.xml",
+      "status": 404,
+      "expected": 200,
+      "passed": false,
+      "location": null
+    },
+    {
+      "name": "Availability /journal/_placeholder",
+      "path": "/journal/_placeholder",
+      "status": 404,
+      "expected": 200,
+      "passed": false,
+      "location": null
+    },
+    {
+      "name": "Availability /projects/anugraham-nagar-1",
+      "path": "/projects/anugraham-nagar-1",
+      "status": 404,
+      "expected": 200,
+      "passed": false,
+      "location": null
+    }
+  ]
+}

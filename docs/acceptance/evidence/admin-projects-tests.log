@@ -1,0 +1,120 @@
+TAP version 13
+# [API] BLOCKED: TEST_SUPABASE_ANON_KEY and TEST_SUPABASE_SERVICE_KEY must be set to run the admin projects API test suite.
+# Run `npx supabase start` then export the keys shown in its output.
+# Subtest: POST /api/admin/projects rejects malformed JSON bodies
+ok 1 - POST /api/admin/projects rejects malformed JSON bodies
+  ---
+  duration_ms: 1.0936
+  type: 'test'
+  ...
+# Subtest: POST /api/admin/projects requires administrator role
+ok 2 - POST /api/admin/projects requires administrator role
+  ---
+  duration_ms: 0.2122
+  type: 'test'
+  ...
+# Subtest: POST /api/admin/projects requires a non-empty title
+ok 3 - POST /api/admin/projects requires a non-empty title
+  ---
+  duration_ms: 0.124
+  type: 'test'
+  ...
+# Subtest: POST /api/admin/projects rejects when title is present but slug is missing
+ok 4 - POST /api/admin/projects rejects when title is present but slug is missing
+  ---
+  duration_ms: 0.1111
+  type: 'test'
+  ...
+# Subtest: POST /api/admin/projects defaults new projects to is_published false
+ok 5 - POST /api/admin/projects defaults new projects to is_published false
+  ---
+  duration_ms: 0.233
+  type: 'test'
+  ...
+# Subtest: POST /api/admin/projects accepts explicit boolean is_published values
+ok 6 - POST /api/admin/projects accepts explicit boolean is_published values
+  ---
+  duration_ms: 0.1417
+  type: 'test'
+  ...
+# Subtest: POST /api/admin/projects rejects duplicate slugs
+ok 7 - POST /api/admin/projects rejects duplicate slugs
+  ---
+  duration_ms: 0.2194
+  type: 'test'
+  ...
+# Subtest: POST /api/admin/projects normalizes slug casing
+ok 8 - POST /api/admin/projects normalizes slug casing
+  ---
+  duration_ms: 0.1278
+  type: 'test'
+  ...
+# Subtest: PUT /api/admin/projects requires administrator role
+ok 9 - PUT /api/admin/projects requires administrator role
+  ---
+  duration_ms: 0.3665
+  type: 'test'
+  ...
+# Subtest: PUT /api/admin/projects rejects missing project id
+ok 10 - PUT /api/admin/projects rejects missing project id
+  ---
+  duration_ms: 0.3946
+  type: 'test'
+  ...
+# Subtest: PUT /api/admin/projects rejects nonexistent project id
+ok 11 - PUT /api/admin/projects rejects nonexistent project id
+  ---
+  duration_ms: 0.201
+  type: 'test'
+  ...
+# Subtest: PUT /api/admin/projects rejects duplicate slugs on another project
+ok 12 - PUT /api/admin/projects rejects duplicate slugs on another project
+  ---
+  duration_ms: 0.1519
+  type: 'test'
+  ...
+# Subtest: PUT /api/admin/projects preserves slug when omitted
+ok 13 - PUT /api/admin/projects preserves slug when omitted
+  ---
+  duration_ms: 0.098
+  type: 'test'
+  ...
+# Subtest: DELETE /api/admin/projects requires administrator role
+ok 14 - DELETE /api/admin/projects requires administrator role
+  ---
+  duration_ms: 0.1174
+  type: 'test'
+  ...
+# Subtest: DELETE /api/admin/projects validates projectId
+ok 15 - DELETE /api/admin/projects validates projectId
+  ---
+  duration_ms: 0.0669
+  type: 'test'
+  ...
+# Subtest: DELETE /api/admin/projects returns 409 when sales exist
+ok 16 - DELETE /api/admin/projects returns 409 when sales exist
+  ---
+  duration_ms: 0.1039
+  type: 'test'
+  ...
+# Subtest: DELETE /api/admin/projects deletes project with no sales
+ok 17 - DELETE /api/admin/projects deletes project with no sales
+  ---
+  duration_ms: 0.0827
+  type: 'test'
+  ...
+# Subtest: GET /api/admin/projects requires administrator role
+ok 18 - GET /api/admin/projects requires administrator role
+  ---
+  duration_ms: 0.1021
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 177.6613
