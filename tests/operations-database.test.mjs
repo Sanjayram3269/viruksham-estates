@@ -35,6 +35,12 @@ test('real PostgreSQL migrations, atomic CRM audit, durable reminders, idempoten
  const followup=(await db.query('SELECT public.run_operational_automation() result')).rows[0].result;
  assert.ok(followup.delivered>=1);
  assert.equal((await db.query("SELECT count(*)::int n FROM public.notifications WHERE category='FOLLOWUP_OVERDUE'")).rows[0].n,1);
+ // A queued reminder must not outlive the task revision that generated it.
+ await db.exec(`SELECT public.queue_admin_event('task:'||id||':'||due_at||':due','FOLLOWUP_DUE','Old reminder','Must be suppressed','/admin/followups',assigned_to) FROM public.enquiry_tasks;
+ UPDATE public.enquiry_tasks SET due_at=now()+interval '2 days';`);
+ await db.query('SELECT public.process_notification_jobs()');
+ assert.equal((await db.query("SELECT count(*)::int n FROM public.notifications WHERE title='Old reminder'")).rows[0].n,0);
+ assert.equal((await db.query("SELECT count(*)::int n FROM public.notification_jobs WHERE title='Old reminder' AND status='SKIPPED'")).rows[0].n,1);
  // Force a real delivery failure, observe retry persistence, then remove the fault and recover.
  await db.exec(`CREATE FUNCTION public.fail_test_delivery() RETURNS trigger LANGUAGE plpgsql AS $$ BEGIN IF NEW.category='RETRY_TEST' THEN RAISE EXCEPTION 'Injected delivery failure'; END IF; RETURN NEW; END $$;
  CREATE TRIGGER test_failure BEFORE INSERT ON public.notifications FOR EACH ROW EXECUTE FUNCTION public.fail_test_delivery();`);
@@ -89,7 +95,7 @@ test('real PostgreSQL migrations, atomic CRM audit, durable reminders, idempoten
  await assert.rejects(db.query('SELECT * FROM public.notifications'));
  await assert.rejects(db.query('SELECT public.run_operational_automation()'));
  await db.exec('RESET ROLE');
- const evidence={engine:'PGlite PostgreSQL (isolated in-memory test DB, not deployed Supabase)',newEnquiryExecution:run1,followupExecution:followup,retryFailure:retry,recoveredExecution:recovered,auditRollbackVerified:true,terminalFailureVerified:true,summaryIdempotencyVerified:true,nonAdminDenied:true,duplicateAndArchiveVerified:true,notifications:(await db.query('SELECT category,title FROM public.notifications')).rows,runs:(await db.query('SELECT delivered,failed FROM public.automation_runs')).rows};
+ const evidence={engine:'PGlite PostgreSQL (isolated in-memory test DB, not deployed Supabase)',newEnquiryExecution:run1,followupExecution:followup,retryFailure:retry,recoveredExecution:recovered,auditRollbackVerified:true,terminalFailureVerified:true,summaryIdempotencyVerified:true,staleReminderSuppressionVerified:true,nonAdminDenied:true,duplicateAndArchiveVerified:true,notifications:(await db.query('SELECT category,title FROM public.notifications')).rows,runs:(await db.query('SELECT delivered,failed FROM public.automation_runs')).rows};
  writeFileSync('docs/execution/evidence/notification-execution.json',JSON.stringify(evidence,null,2));
  } finally { await db.close(); }
 });

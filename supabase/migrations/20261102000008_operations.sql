@@ -176,7 +176,15 @@ BEGIN
  INSERT INTO public.automation_runs DEFAULT VALUES RETURNING id INTO run_id;
  FOR j IN SELECT * FROM public.notification_jobs WHERE status='PENDING' AND due_at<=now() ORDER BY due_at LIMIT least(greatest(batch_size,1),500) FOR UPDATE SKIP LOCKED LOOP
   BEGIN
-   IF NOT coalesce((SELECT in_app FROM public.notification_preferences WHERE user_id=j.recipient_id),true) THEN
+   IF NOT coalesce((SELECT in_app FROM public.notification_preferences WHERE user_id=j.recipient_id),true)
+    OR (j.category IN ('FOLLOWUP_DUE','FOLLOWUP_OVERDUE') AND NOT EXISTS(
+      SELECT 1 FROM public.enquiry_tasks t WHERE t.status='PENDING'
+      AND j.event_key LIKE 'task:'||t.id||':'||t.due_at||':%'
+      AND (t.assigned_to IS NULL OR t.assigned_to=j.recipient_id)))
+    OR (j.category='UNCONTACTED' AND NOT EXISTS(
+      SELECT 1 FROM public.enquiries e WHERE e.status::text='NEW'
+      AND j.event_key LIKE 'uncontacted:'||e.id||':%'
+      AND (e.assigned_to IS NULL OR e.assigned_to=j.recipient_id))) THEN
     UPDATE public.notification_jobs SET status='SKIPPED',attempts=attempts+1 WHERE id=j.id;
     INSERT INTO public.notification_attempts(job_id,attempt,status) VALUES(j.id,j.attempts+1,'SKIPPED');
     CONTINUE;
