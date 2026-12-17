@@ -66,7 +66,7 @@ export function Hero() {
                   width={1400}
                   height={1500}
                   sizes="(max-width: 768px) 100vw, 52vw"
-                  src="/images/viruksham/commercial-complex-chitlapakkam.webp"
+                  src="/viruksham-asset/Construction%20Site%20Photos/Commercial%20Complex%20%40%20Chitlapakkam.jpeg"
                   alt="Architectural visualisation of a commercial complex in Chitlapakkam"
                   className="h-full min-h-[420px] w-full object-cover"
                   priority
