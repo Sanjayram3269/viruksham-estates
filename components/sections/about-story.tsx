@@ -33,7 +33,7 @@ export function AboutStory() {
                 width={1200}
                 height={1500}
                 sizes="(max-width: 1024px) 80vw, 34vw"
-                src="/images/viruksham/site-launch-01.webp"
+                src="/images/viruksham/site-launch-photo-1.jpeg"
                 alt="Company-provided photograph from a Viruksham Estates site launch"
                 className="h-full w-full object-cover"
                 priority
