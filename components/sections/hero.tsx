@@ -66,13 +66,13 @@ export function Hero() {
                   width={1400}
                   height={1500}
                   sizes="(max-width: 768px) 100vw, 52vw"
-                  src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=90"
-                  alt="Contemporary residence opening onto a landscaped terrace"
+                  src="/images/viruksham/commercial-complex-chitlapakkam.webp"
+                  alt="Architectural visualisation of a commercial complex in Chitlapakkam"
                   className="h-full min-h-[420px] w-full object-cover"
                   priority
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#171916]/35 via-transparent to-transparent" />
-                <span className="absolute bottom-4 right-4 bg-[#222522]/85 px-3 py-1.5 text-[10px] tracking-wide text-white">Illustrative imagery</span>
+                <span className="absolute bottom-4 right-4 bg-[#222522]/85 px-3 py-1.5 text-[10px] tracking-wide text-white">Architectural visualisation</span>
               </div>
               <div className="float-slow absolute -bottom-6 left-3 max-w-[270px] border border-[#d9d2c6] bg-[#f4f1ea] p-4 shadow-[0_18px_40px_rgba(36,37,34,.12)] sm:-left-8 sm:p-5">
                 <p className="editorial-kicker text-[#a77c51]">The Viruksham outlook</p>
