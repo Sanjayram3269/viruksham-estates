@@ -1,35 +1,28 @@
+const root = "/viruksham-asset/";
+const construction = root + "Construction%20Site%20Photos/";
+const launch = root + "Site%20Launch%20Photos/";
+const layouts = root + "Layout%20Sketch%20%26%20Broucher/";
+const launchVideos = root + "Site%20Launch%20Videos/";
+
 export const virukshamMedia = {
-  hero: {
-    src: "/images/viruksham/commercial-complex-chitlapakkam.webp",
-    alt: "Architectural visualisation of a commercial complex in Chitlapakkam",
-    kind: "architectural-visualisation",
-  },
-  siteLaunch: [
-    "/images/viruksham/site-launch-photo-1.jpeg",
-    "/images/viruksham/site-launch-photo-2.jpeg",
-    "/images/viruksham/site-launch-photo-3.jpeg",
-    "/images/viruksham/site-launch-photo-4.jpeg",
-    "/images/viruksham/site-launch-photo-5.jpeg",
+  hero: { src: construction + "Commercial%20Complex%20%40%20Chitlapakkam.jpeg", alt: "Company-supplied commercial complex site photograph", kind: "project-photograph" },
+  construction: [
+    { src: construction + "Commercial%20Complex%20%40%20Chitlapakkam.jpeg", title: "Commercial Complex", location: "Chitlapakkam" },
+    { src: construction + "Gopal%20House%20%40%20East%20Tambaram.png", title: "Gopal House", location: "East Tambaram" },
+    { src: construction + "Madambakkam.png", title: "Madambakkam", location: "Madambakkam" },
+    { src: construction + "Ramesh%20House%20%40%20Chitlapakkam.png", title: "Ramesh House", location: "Chitlapakkam" },
+    { src: construction + "Sathish%20House%20%40%20Chitlapakkam.png", title: "Sathish House", location: "Chitlapakkam" },
+    { src: construction + "Varun%20House%20%40%20Chitlapakkam.png", title: "Varun House", location: "Chitlapakkam" },
+    { src: construction + "Velmurugan%20House%20%40%20Iyyappanthangal.png", title: "Velmurugan House", location: "Iyyappanthangal" },
   ],
-  architecturalVisualisations: [
-    "/images/viruksham/varun-house-chitlapakkam.webp",
-    "/images/viruksham/gopal-house-east-tambaram.webp",
-    "/images/viruksham/sathish-house-chitlapakkam.webp",
-    "/images/viruksham/ramesh-house-chitlapakkam.webp",
-    "/images/viruksham/velmurugan-house-iyyappanthangal.webp",
-    "/images/viruksham/madambakkam-residence.webp",
-    "/images/viruksham/commercial-complex-chitlapakkam.webp",
-  ],
+  siteLaunch: [1, 2, 3, 4, 5].map((n) => launch + `Site%20Launch%20Photo%20${n}.jpeg`),
   layoutsAndBrochures: [
-    "/images/viruksham/oonjal-vinayagar-nagar-brochure.webp",
-    "/images/viruksham/selvavinayagar-nagar-layout-sketch.webp",
-    "/images/viruksham/selva-vinayagar-nagar-brochure.webp",
+    layouts + "Oonjal%20Vinayagar%20nagar%20layout%20Broucher.jpeg",
+    layouts + "Selva%20Vinayagar%20nagar%20layout%20Broucher.jpeg",
+    layouts + "Selvavinayagar%20nagar%20Sketch.jpeg",
   ],
   videos: {
-    office: "/videos/viruksham/viruksham-office.mp4",
-    siteLaunch: [
-      "/videos/viruksham/site-launch-01.mp4",
-      "/videos/viruksham/site-launch-02.mp4",
-    ],
+    office: root + "Office%20Video/Viruksham%20Office%20Video.mp4",
+    siteLaunch: [1, 2].map((n) => launchVideos + `Site%20Launch%20Video%20${n}.mp4`),
   },
 } as const;
