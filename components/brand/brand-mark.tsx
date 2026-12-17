@@ -7,13 +7,13 @@ type BrandMarkProps = {
 };
 
 export function BrandMark({ inverse = false, compact = false, href = "/" }: BrandMarkProps) {
-  const ink = inverse ? "#f4f1ea" : "#292b27";
-  const leaf = "#777c69";
-  const bronze = "#a77c51";
+  const ink = inverse ? "#f8f7ef" : "#174f35";
+  const leaf = "#2b8a45";
+  const lime = "#a8cf24";
 
   return (
     <Link href={href} aria-label="Viruksham Estates home" className="group inline-flex items-center gap-3">
-      <span className="flex h-12 w-12 shrink-0 items-center justify-center sm:h-[54px] sm:w-[54px]">
+      <span className="flex h-14 w-14 shrink-0 items-center justify-center sm:h-16 sm:w-16">
         <svg viewBox="0 0 100 100" role="img" aria-label="Viruksham Estates tree emblem" className="h-full w-full">
           <circle cx="50" cy="50" r="46" fill="none" stroke={leaf} strokeWidth="4" />
           <g fill={leaf}>
@@ -29,7 +29,7 @@ export function BrandMark({ inverse = false, compact = false, href = "/" }: Bran
             <path d="M39 34C30 35 30 43 41 49C45 43 44 38 39 34Z" />
             <path d="M61 34C56 38 55 43 59 49C70 43 70 35 61 34Z" />
           </g>
-          <g fill={bronze}>
+          <g fill={lime}>
             <path d="M43 27C38 32 40 38 47 42C51 36 49 31 43 27Z" />
             <path d="M57 27C51 31 49 36 53 42C60 38 62 32 57 27Z" />
             <path d="M29 39C24 44 27 49 35 52C38 46 35 42 29 39Z" />
@@ -48,7 +48,7 @@ export function BrandMark({ inverse = false, compact = false, href = "/" }: Bran
           <span className="font-serif text-[1.2rem] font-semibold tracking-[-0.045em]" style={{ color: ink }}>
             Viruksham <span className="font-normal">Estates</span>
           </span>
-          <span className="mt-1.5 text-[9px] font-semibold uppercase tracking-[0.28em]" style={{ color: inverse ? "#dfc9a7" : "#8b6b4b" }}>
+          <span className="mt-1.5 text-[9px] font-semibold uppercase tracking-[0.28em]" style={{ color: inverse ? "#b7d96a" : "#246b37" }}>
             Spaces with meaning
           </span>
         </span>
