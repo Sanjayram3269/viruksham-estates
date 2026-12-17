@@ -5,11 +5,11 @@ export const virukshamMedia = {
     kind: "architectural-visualisation",
   },
   siteLaunch: [
-    "/images/viruksham/site-launch-01.webp",
-    "/images/viruksham/site-launch-02.webp",
-    "/images/viruksham/site-launch-03.webp",
-    "/images/viruksham/site-launch-04.webp",
-    "/images/viruksham/site-launch-05.webp",
+    "/images/viruksham/site-launch-photo-1.jpeg",
+    "/images/viruksham/site-launch-photo-2.jpeg",
+    "/images/viruksham/site-launch-photo-3.jpeg",
+    "/images/viruksham/site-launch-photo-4.jpeg",
+    "/images/viruksham/site-launch-photo-5.jpeg",
   ],
   architecturalVisualisations: [
     "/images/viruksham/varun-house-chitlapakkam.webp",
