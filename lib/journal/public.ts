@@ -17,7 +17,8 @@ export const getJournalPosts = unstable_cache(
         details: error.details,
         hint: error.hint,
       });
-      throw new Error("Journal could not be loaded. Please try again.");
+      // Public content must not take down the homepage when Supabase is temporarily unreachable.
+      return [];
     }
     return (data || []).map((p) => ({
       id: p.id,
