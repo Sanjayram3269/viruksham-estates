@@ -10,8 +10,15 @@ export const getJournalPosts = unstable_cache(
       .eq("is_published", true)
       .lte("published_at", new Date().toISOString())
       .order("published_at", { ascending: false });
-    if (error)
+    if (error) {
+      console.error("[journal] Failed to load published posts", {
+        code: error.code,
+        message: error.message,
+        details: error.details,
+        hint: error.hint,
+      });
       throw new Error("Journal could not be loaded. Please try again.");
+    }
     return (data || []).map((p) => ({
       id: p.id,
       slug: p.slug,
