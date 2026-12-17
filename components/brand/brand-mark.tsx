@@ -38,7 +38,7 @@ export function BrandMark({ inverse = false, compact = false, href = "/" }: Bran
             <path d="M60 48C54 51 51 56 54 62C63 59 66 53 60 48Z" />
           </g>
           <path d="M50 36V66" stroke={leaf} strokeWidth="3" strokeLinecap="round" />
-          <path d="M31 61L69 61L60 77L50 85L40 77Z" fill={bronze} stroke={leaf} strokeWidth="2" />
+          <path d="M31 61L69 61L60 77L50 85L40 77Z" fill={leaf} stroke={leaf} strokeWidth="2" />
           <path d="M38 66H62L57 73H43Z" fill="none" stroke={leaf} strokeWidth="2" />
           <path d="M43 77H57" stroke={leaf} strokeWidth="2" />
         </svg>
