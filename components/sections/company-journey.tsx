@@ -23,7 +23,7 @@ export function CompanyJourney() {
           </div>
         ) : (
           <ol className="relative ml-2 border-l border-[var(--soft-border)]">
-            {timeline.map((item, index) => (
+            {timeline.map((item) => (
               <li key={item.id} className="relative grid gap-3 pb-12 pl-8 last:pb-0 sm:grid-cols-[150px_1fr] sm:gap-10 sm:pl-12">
                 <span className="absolute -left-[5px] top-2 h-2.5 w-2.5 rounded-full border border-[var(--bronze)] bg-[var(--ivory)]" aria-hidden="true" />
                 <span className="editorial-kicker pt-1 text-[var(--bronze)]">{item.year}</span>
