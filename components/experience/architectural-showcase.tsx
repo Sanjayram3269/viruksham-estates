@@ -51,7 +51,7 @@ export function ArchitecturalShowcase({ modelUrl }: { modelUrl?: string }) {
       renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
       renderer.setClearColor(0x182320, 1);
       renderer.shadowMap.enabled = true;
-      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      renderer.shadowMap.type = THREE.PCFShadowMap;
       renderer.outputColorSpace = THREE.SRGBColorSpace;
       renderer.domElement.setAttribute(
         "aria-label",
