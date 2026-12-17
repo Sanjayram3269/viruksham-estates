@@ -36,9 +36,9 @@ export async function FeaturedProjects() {
         ) : (
           <div className="grid gap-5 md:grid-cols-3">
             {[
-              { number: "01", title: "Homes with intention", text: "Residential spaces designed around the rhythms of everyday life.", icon: House, tone: "from-[#d8d7c7] to-[#b2c0ae]", label: "RESIDENTIAL COLLECTION", image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" },
-              { number: "02", title: "Room to grow", text: "Land and plotted development concepts with a long view.", icon: Compass, tone: "from-[#d8cdb6] to-[#a9b49a]", label: "LAND & PLOTS", image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80" },
-              { number: "03", title: "Places that connect", text: "Spaces that bring people, work and neighbourhoods together.", icon: Leaf, tone: "from-[#d4d5ca] to-[#9ba99d]", label: "COMMERCIAL & COMMUNITY", image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80" },
+              { number: "01", title: "Homes with intention", text: "Residential spaces designed around the rhythms of everyday life.", icon: House, tone: "from-[#d8d7c7] to-[#b2c0ae]", label: "RESIDENTIAL COLLECTION", image: "/viruksham-asset/Construction%20Site%20Photos/Varun%20House%20%40%20Chitlapakkam.png" },
+              { number: "02", title: "Room to grow", text: "Land and plotted development concepts with a long view.", icon: Compass, tone: "from-[#d8cdb6] to-[#a9b49a]", label: "LAND & PLOTS", image: "/viruksham-asset/Construction%20Site%20Photos/Madambakkam.png" },
+              { number: "03", title: "Places that connect", text: "Spaces that bring people, work and neighbourhoods together.", icon: Leaf, tone: "from-[#d4d5ca] to-[#9ba99d]", label: "COMMERCIAL & COMMUNITY", image: "/viruksham-asset/Construction%20Site%20Photos/Commercial%20Complex%20%40%20Chitlapakkam.jpeg" },
             ].map((item) => {
               const Icon = item.icon;
               return (
@@ -70,7 +70,7 @@ export async function FeaturedProjects() {
           </div>
         )}
         <div className="flex flex-col items-start gap-4 border-t border-[#d9d2c6] pt-6 text-xs text-[#69685f] sm:flex-row sm:items-center sm:justify-between">
-          <p className="flex items-center gap-2"><Sparkles size={14} className="text-[#a77c51]" /> Original project photography will replace these portfolio previews as assets are supplied.</p>
+          <p className="flex items-center gap-2"><Sparkles size={14} className="text-[#a77c51]" /> Company-supplied project photographs and architectural visuals.</p>
           <Link href="/contact" className="font-semibold text-[#343b32] underline decoration-[#a77c51]/60 underline-offset-4 transition hover:text-[#a77c51]">Ask about upcoming projects</Link>
         </div>
       </Container>
