@@ -33,12 +33,12 @@ export function AboutStory() {
                 width={1200}
                 height={1500}
                 sizes="(max-width: 1024px) 80vw, 34vw"
-                src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85"
-                alt="Warm, carefully considered contemporary living space"
+                src="/images/viruksham/site-launch-01.webp"
+                alt="Company-provided photograph from a Viruksham Estates site launch"
                 className="h-full w-full object-cover"
                 priority
               />
-              <span className="absolute bottom-4 right-4 bg-[var(--charcoal)]/85 px-3 py-2 text-[9px] font-semibold uppercase tracking-[.18em] text-white/80">Illustrative imagery</span>
+              <span className="absolute bottom-4 right-4 bg-[var(--charcoal)]/85 px-3 py-2 text-[9px] font-semibold uppercase tracking-[.18em] text-white/80">Site launch photograph</span>
             </div>
             <div className="mt-5 flex items-center justify-between text-[10px] uppercase tracking-[.2em] text-white/45">
               <span>Thoughtful by design</span><ArrowDownRight size={16} className="text-[var(--champagne)]" />
