@@ -23,19 +23,22 @@ export function EmptyState({
   return (
     <div
       className={cn(
-        "flex flex-col items-center justify-center rounded-sm border border-[#e7e2d9] bg-[#faf8f5] px-6 py-16 text-center shadow-xs",
+        "relative flex flex-col items-start overflow-hidden border border-[var(--line)] bg-[var(--cream)] px-7 py-12 sm:px-12 sm:py-16",
         className
       )}
     >
-      {eyebrow && <Eyebrow className="mb-3">{eyebrow}</Eyebrow>}
-      <h3 className="text-xl font-semibold tracking-tight text-[#1c1917] sm:text-2xl">
+      <span className="pointer-events-none absolute -right-10 -top-16 font-[family-name:var(--font-display)] text-[12rem] leading-none text-[var(--charcoal)]/[0.045]" aria-hidden="true">
+        V
+      </span>
+      {eyebrow && <Eyebrow className="mb-4">{eyebrow}</Eyebrow>}
+      <h3 className="display-serif max-w-2xl text-3xl text-[var(--charcoal)] sm:text-4xl">
         {title}
       </h3>
-      <p className="mt-2 max-w-md text-sm text-[#645d57] sm:text-base leading-relaxed">
+      <p className="mt-4 max-w-xl text-sm leading-7 text-[var(--muted-stone)] sm:text-base">
         {description}
       </p>
       {ctaText && ctaHref && (
-        <div className="mt-6">
+        <div className="mt-7">
           <Button href={ctaHref} variant="outline">
             {ctaText}
           </Button>

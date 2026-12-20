@@ -1,28 +1,56 @@
-import React from "react";
+import Link from "next/link";
+import { ArrowUpRight, MapPin } from "lucide-react";
 import { Container } from "@/components/ui/container";
-import { Section } from "@/components/ui/section";
-import { Button } from "@/components/ui/button";
-import { Eyebrow } from "@/components/ui/eyebrow";
+import { officeAddress, mapUrl } from "@/lib/company";
 
 export function FinalCta() {
   return (
-    <Section className="bg-[#14261c] text-[#f4f1ea]">
-      <Container>
-        <div className="mx-auto max-w-3xl space-y-6 text-center py-8">
-          <Eyebrow className="text-[#f4f1ea]/80">START A CONVERSATION</Eyebrow>
-          <h2 className="text-3xl font-semibold tracking-tight text-[#f4f1ea] sm:text-5xl">
-            Ready to discover your next space?
-          </h2>
-          <p className="text-base text-[#f4f1ea]/80 sm:text-lg leading-relaxed max-w-xl mx-auto">
-            Connect with the Viruksham Estates team to discuss upcoming projects, site visits, or tailored solutions.
-          </p>
-          <div className="pt-4 flex justify-center gap-4">
-            <Button href="/contact" variant="primary" className="border border-[#dfc9a7] bg-[#dfc9a7] px-8 py-4 text-base font-extrabold text-[#222522] hover:bg-[#dfc9a7]">
-              Get in Touch
-            </Button>
+    <section className="relative overflow-hidden bg-[#14261d] py-20 text-[var(--cream)] sm:py-28 lg:py-32">
+      <div className="architecture-grid-light pointer-events-none absolute inset-0 opacity-60" aria-hidden="true" />
+      <div className="pointer-events-none absolute -right-32 top-1/2 h-[440px] w-[440px] -translate-y-1/2 rounded-full border border-[var(--champagne)]/15" aria-hidden="true" />
+      <Container className="relative">
+        <div className="grid gap-10 lg:grid-cols-[1.15fr_.85fr] lg:items-end">
+          <div>
+            <p className="editorial-kicker text-[var(--champagne)]">Start a conversation</p>
+            <h2 className="display-serif mt-6 text-[clamp(2.6rem,5.4vw,5rem)] leading-[0.98] text-[var(--cream)]">
+              Ready to discover <em className="text-[var(--champagne)]">your next space?</em>
+            </h2>
+            <p className="mt-6 max-w-xl text-[15px] leading-8 text-white/70 sm:text-base">
+              Connect with the Viruksham Estates team to discuss projects, a site
+              visit, or a question about the work in our archive.
+            </p>
+            <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+              <Link href="/contact" className="btn-editorial btn-light">
+                Get in touch <ArrowUpRight size={16} />
+              </Link>
+              <Link href="/projects" className="btn-editorial btn-outline-light">
+                Explore projects <ArrowUpRight size={16} />
+              </Link>
+            </div>
+          </div>
+          <div className="rounded-2xl border border-white/15 bg-white/[0.05] p-7 backdrop-blur-md sm:p-8">
+            <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--champagne)]">
+              Visit or contact
+            </p>
+            <p className="mt-4 flex items-start gap-3 text-sm leading-7 text-white/80">
+              <MapPin size={17} className="mt-1 shrink-0 text-[var(--champagne)]" />
+              {officeAddress}
+            </p>
+            <a
+              href={mapUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="mt-4 inline-flex items-center gap-2 border-b border-[var(--champagne)] pb-1.5 text-[11px] font-bold uppercase tracking-[0.16em] text-[var(--champagne)] transition hover:text-white"
+            >
+              Get directions <ArrowUpRight size={14} />
+            </a>
+            <p className="mt-5 border-t border-white/12 pt-4 text-xs leading-6 text-white/50">
+              Enquiries are received through the form. We will respond using your
+              preferred contact method.
+            </p>
           </div>
         </div>
       </Container>
-    </Section>
+    </section>
   );
 }

@@ -1,23 +1,28 @@
 import React from "react";
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 import { Container } from "@/components/ui/container";
-import { Eyebrow } from "@/components/ui/eyebrow";
-import { Button } from "@/components/ui/button";
 
 export default function NotFound() {
   return (
-    <div className="flex min-h-[70vh] flex-col items-center justify-center bg-[#faf8f5] py-16 text-center">
-      <Container className="max-w-md space-y-6">
-        <Eyebrow>404 — PAGE NOT FOUND</Eyebrow>
-        <h1 className="text-3xl font-semibold tracking-tight text-[#1c1917] sm:text-4xl">
-          Space Not Found
+    <div className="relative flex min-h-[70vh] items-center overflow-hidden bg-[#14261d] py-16 text-center text-[var(--cream)]">
+      <div className="architecture-grid-light pointer-events-none absolute inset-0 opacity-60" aria-hidden="true" />
+      <Container className="relative max-w-xl">
+        <p className="editorial-kicker justify-center text-[var(--champagne)]">404 · Page not found</p>
+        <h1 className="display-serif mt-6 text-5xl leading-tight sm:text-6xl">
+          This space is not <em className="text-[var(--champagne)]">on the plan.</em>
         </h1>
-        <p className="text-sm text-[#645d57] leading-relaxed">
-          The page or resource you are looking for does not exist or has been relocated.
+        <p className="mx-auto mt-5 max-w-md text-sm leading-7 text-white/65">
+          The page or resource you are looking for does not exist or has been
+          relocated. Explore the portfolio or return home.
         </p>
-        <div className="pt-2">
-          <Button href="/" variant="primary">
-            Return to Home
-          </Button>
+        <div className="mt-8 flex flex-wrap justify-center gap-3">
+          <Link href="/" className="btn-editorial btn-light">
+            Return home <ArrowUpRight size={15} />
+          </Link>
+          <Link href="/projects" className="btn-editorial btn-outline-light">
+            Explore projects <ArrowUpRight size={15} />
+          </Link>
         </div>
       </Container>
     </div>

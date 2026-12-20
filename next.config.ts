@@ -1,7 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  images: { remotePatterns: [{ protocol: "https", hostname: "images.unsplash.com" }] },
+  images: {
+    // No external image hosts are needed: all public imagery is company-supplied and local.
+    remotePatterns: [],
+  },
   experimental: {
     agentFeedback: true,
   },

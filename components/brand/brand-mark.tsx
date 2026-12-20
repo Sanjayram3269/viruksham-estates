@@ -13,7 +13,7 @@ export function BrandMark({ inverse = false, compact = false, href = "/" }: Bran
 
   return (
     <Link href={href} aria-label="Viruksham Estates home" className="group inline-flex items-center gap-3">
-      <span className="flex h-14 w-14 shrink-0 items-center justify-center sm:h-16 sm:w-16">
+      <span className="flex h-14 w-14 shrink-0 items-center justify-center transition duration-500 group-hover:-translate-y-0.5 sm:h-16 sm:w-16">
         <svg viewBox="0 0 100 100" role="img" aria-label="Viruksham Estates tree emblem" className="h-full w-full">
           <circle cx="50" cy="50" r="46" fill="none" stroke={leaf} strokeWidth="4" />
           <g fill={leaf}>
@@ -45,10 +45,16 @@ export function BrandMark({ inverse = false, compact = false, href = "/" }: Bran
       </span>
       {!compact && (
         <span className="flex flex-col leading-none">
-          <span className="font-serif text-[1.2rem] font-semibold tracking-[-0.045em]" style={{ color: ink }}>
-            Viruksham <span className="font-normal">Estates</span>
+          <span
+            className="font-[family-name:var(--font-display)] text-[1.45rem] font-semibold tracking-[-0.03em]"
+            style={{ color: ink }}
+          >
+            Viruksham <span className="font-normal italic">Estates</span>
           </span>
-          <span className="mt-1.5 text-[9px] font-semibold uppercase tracking-[0.28em]" style={{ color: inverse ? "#b7d96a" : "#246b37" }}>
+          <span
+            className="mt-1.5 text-[8.5px] font-bold uppercase tracking-[0.3em]"
+            style={{ color: inverse ? "#dfc9a7" : "#246b37" }}
+          >
             Spaces with meaning
           </span>
         </span>

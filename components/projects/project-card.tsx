@@ -22,48 +22,75 @@ const statusLabels: Record<string, string> = {
 
 export function ProjectCard({ project, className, index = 0, featured = false }: ProjectCardProps) {
   const category = project.category?.toLowerCase().replaceAll("_", " ") ?? "development";
-  const status = project.catalogOnly ? "Contact for status" : statusLabels[project.status] ?? project.status?.replaceAll("_", " ") ?? "Portfolio";
+  const status = project.catalogOnly
+    ? "Contact for status"
+    : statusLabels[project.status] ?? project.status?.replaceAll("_", " ") ?? "Portfolio";
+  const cover = project.media?.cover;
 
   return (
     <article
       className={cn(
-        "project-card-3d group relative flex h-full flex-col overflow-hidden border border-[#dce7d5] bg-[#ffffff]",
+        "media-card group relative flex h-full flex-col overflow-hidden rounded-[1.4rem] border border-[var(--line)] bg-[var(--cream)]",
         featured ? "lg:col-span-2" : "",
         className
       )}
-      style={{ animationDelay: `${index * 80}ms` }}
+      style={{ animationDelay: `${index * 70}ms` }}
     >
-      <Link href={`/projects/${project.slug}`} aria-label={`Explore ${project.title}`} className="relative block overflow-hidden">
-        <div className={cn("project-card-media relative overflow-hidden", featured ? "aspect-[16/9]" : "aspect-[5/4]")}>
-          <ProjectMedia type="cover" label={`${project.title} · PROJECT IMAGE`} className="h-full w-full" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#103a28]/45 via-transparent to-[#103a28]/5 opacity-70 transition-opacity duration-500 group-hover:opacity-90" />
+      <Link
+        href={`/projects/${project.slug}`}
+        aria-label={`Explore ${project.title}`}
+        className="relative block overflow-hidden"
+      >
+        <div className={cn("relative overflow-hidden", featured ? "aspect-[16/9]" : "aspect-[4/3]")}>
+          <ProjectMedia
+            type="cover"
+            label={`${project.title} · approved image to be added`}
+            alt={`${project.title}, ${project.location}`}
+            src={cover}
+            className="h-full w-full"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#10140f]/60 via-transparent to-transparent" />
           <div className="absolute left-4 top-4 flex flex-wrap items-center gap-2 sm:left-5 sm:top-5">
-            <span className="rounded-full border border-white/40 bg-[#f8f9f2]/90 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.15em] text-[#174f35] backdrop-blur-md">{category}</span>
-            <span className="rounded-full border border-white/30 bg-[#174f35]/65 px-3 py-1.5 text-[9px] font-semibold tracking-wide text-white backdrop-blur-md">{status}</span>
+            <span className="rounded-full border border-white/35 bg-[#141813]/45 px-3 py-1.5 text-[9px] font-semibold uppercase tracking-[0.16em] text-white backdrop-blur-md">
+              {category}
+            </span>
+            <span className="rounded-full border border-white/25 bg-[#fbf8f2]/90 px-3 py-1.5 text-[9px] font-semibold uppercase tracking-[0.14em] text-[var(--charcoal)] backdrop-blur-md">
+              {status}
+            </span>
           </div>
-          <span className="project-card-arrow absolute bottom-4 right-4 flex h-11 w-11 items-center justify-center rounded-full border border-white/70 bg-[#f8f9f2] text-[#174f35] shadow-lg sm:bottom-5 sm:right-5">
+          <span className="project-card-arrow absolute bottom-4 right-4 grid h-11 w-11 place-items-center rounded-full border border-white/60 bg-[#fbf8f2]/90 text-[var(--charcoal)] shadow-lg sm:bottom-5 sm:right-5">
             <ArrowUpRight size={18} />
           </span>
-          {featured && <span className="absolute bottom-5 left-5 hidden text-[10px] font-semibold uppercase tracking-[.22em] text-white/90 sm:block">Featured development</span>}
         </div>
       </Link>
-      <div className="flex flex-1 flex-col p-5 sm:p-6 lg:p-7">
-        <div className="mb-3 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[.17em] text-[#625e53]">
-          <MapPin size={12} className="text-[#246b37]" />
+      <div className="flex flex-1 flex-col p-5 sm:p-6">
+        <p className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.17em] text-[var(--muted-stone)]">
+          <MapPin size={12} className="text-[var(--bronze)]" />
           <span>{project.location || "Location details coming soon"}</span>
-        </div>
-        <h3 className="display-serif text-[1.8rem] leading-tight text-[#174f35] transition-colors group-hover:text-[#246b37] sm:text-[2rem]">
+        </p>
+        <h3 className="display-serif mt-2 text-[1.8rem] leading-tight text-[var(--charcoal)] transition-colors group-hover:text-[var(--bronze)] sm:text-[2rem]">
           <Link href={`/projects/${project.slug}`}>{project.title}</Link>
         </h3>
-        {project.subtitle && <p className="mt-2 text-sm font-medium text-[#867c6d]">{project.subtitle}</p>}
-        <p className="mt-3 line-clamp-3 text-[13px] leading-6 text-[#596b5d]">{project.description}</p>
-        <div className="mt-auto flex flex-wrap items-end justify-between gap-4 border-t border-[#dce7d5] pt-5 mt-6">
+        {project.subtitle && (
+          <p className="mt-1.5 text-sm font-medium text-[var(--bronze)]">{project.subtitle}</p>
+        )}
+        <p className="mt-3 line-clamp-3 text-sm leading-7 text-[var(--muted-stone)]">
+          {project.description}
+        </p>
+        <div className="mt-6 flex flex-wrap items-end justify-between gap-4 border-t border-[var(--line)] pt-5">
           <div>
-            <p className="editorial-kicker text-[#928879]">Availability</p>
-            <p className="mt-1 text-sm font-semibold text-[#174f35]">{project.availability || (project.status === "UPCOMING" ? "Enquire for updates" : "Enquire for details")}</p>
+            <p className="text-[9.5px] font-bold uppercase tracking-[0.18em] text-[var(--muted-stone)]">
+              Availability
+            </p>
+            <p className="mt-1 text-sm font-semibold text-[var(--charcoal)]">
+              {project.availability || (project.status === "UPCOMING" ? "Enquire for updates" : "Enquire for details")}
+            </p>
           </div>
-          <Link href={`/projects/${project.slug}#enquire`} className="inline-flex items-center gap-2 rounded-full bg-[#174f35] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#24763d]">
-            Enquire about this project <ArrowUpRight size={14} />
+          <Link
+            href={`/projects/${project.slug}#enquire`}
+            className="inline-flex min-h-10 items-center gap-2 rounded-full bg-[var(--charcoal)] px-4 py-2.5 text-[11px] font-bold uppercase tracking-[0.1em] text-[var(--cream)] transition hover:bg-[var(--bronze)]"
+          >
+            Enquire <ArrowUpRight size={14} />
           </Link>
         </div>
       </div>

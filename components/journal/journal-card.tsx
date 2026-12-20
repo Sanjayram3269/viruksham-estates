@@ -1,46 +1,84 @@
 import React from "react";
+import Image from "next/image";
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 import { JournalPost } from "@/types/journal";
 import { MediaPlaceholder } from "@/components/ui/media-placeholder";
-import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 interface JournalCardProps {
   post: JournalPost;
   className?: string;
+  featured?: boolean;
 }
 
-export function JournalCard({ post, className }: JournalCardProps) {
+export function formatJournalDate(value: string) {
+  const date = new Date(value);
+  if (Number.isNaN(date.getTime())) return value;
+  return new Intl.DateTimeFormat("en-IN", {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+  }).format(date);
+}
+
+export function JournalCard({ post, className, featured = false }: JournalCardProps) {
+  const hasCover = Boolean(post.coverMedia && /^(https?:\/\/|\/[^/])/.test(post.coverMedia));
+
   return (
     <article
       className={cn(
-        "group flex flex-col overflow-hidden rounded-sm border border-[#e7e2d9] bg-[#faf8f5] transition-all hover:border-[#1e3a2b]",
+        "media-card group relative flex h-full flex-col overflow-hidden rounded-[1.4rem] border border-[var(--line)] bg-[var(--cream)]",
         className
       )}
     >
-      <div className="relative aspect-[16/9] w-full overflow-hidden bg-[#f2ece4]">
-        <MediaPlaceholder label={post.title} className="h-full w-full" />
-      </div>
+      <Link
+        href={`/journal/${post.slug}`}
+        aria-label={`Read ${post.title}`}
+        className="relative block overflow-hidden"
+      >
+        <div className={cn("relative overflow-hidden bg-[var(--sand)]", featured ? "aspect-[16/10] sm:aspect-[16/8]" : "aspect-[4/3]")}>
+          {hasCover ? (
+            <Image
+              src={post.coverMedia!}
+              alt={`Cover image for ${post.title}`}
+              fill
+              unoptimized
+              sizes={featured ? "(max-width: 1024px) 100vw, 66vw" : "(max-width: 768px) 100vw, 33vw"}
+              className="media-image object-cover object-center"
+            />
+          ) : (
+            <MediaPlaceholder label={post.title} variant="detail" className="h-full" />
+          )}
+        </div>
+      </Link>
 
-      <div className="flex flex-1 flex-col justify-between p-6">
-        <div className="space-y-3">
-          <div className="flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-[#2e523c]">
-            <span>{post.category}</span>
-            <span className="text-[#645d57] font-normal">{post.publishedAt}</span>
-          </div>
-
-          <h3 className="text-xl font-semibold tracking-tight text-[#1c1917] group-hover:text-[#1e3a2b]">
-            {post.title}
-          </h3>
-
-          <p className="text-sm text-[#645d57] line-clamp-2 leading-relaxed">
-            {post.excerpt}
-          </p>
+      <div className="flex flex-1 flex-col p-6 sm:p-7">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-[9.5px] font-bold uppercase tracking-[0.18em]">
+          <span className="rounded-full border border-[var(--bronze)]/35 px-3 py-1 text-[var(--bronze)]">
+            {post.category}
+          </span>
+          <span className="text-[var(--muted-stone)]">{formatJournalDate(post.publishedAt)}</span>
         </div>
 
-        <div className="mt-6 pt-4 border-t border-[#e7e2d9]">
-          <Button href={`/journal/${post.slug}`} variant="ghost" className="px-0 font-semibold text-[#1e3a2b]">
-            Read Article &rarr;
-          </Button>
+        <h3
+          className={cn(
+            "display-serif mt-4 leading-tight text-[var(--charcoal)] transition group-hover:text-[var(--bronze)]",
+            featured ? "text-3xl sm:text-4xl lg:text-[2.75rem]" : "text-2xl sm:text-[1.8rem]"
+          )}
+        >
+          <Link href={`/journal/${post.slug}`}>{post.title}</Link>
+        </h3>
+
+        <p className={cn("mt-3 text-sm leading-7 text-[var(--muted-stone)]", featured ? "line-clamp-3" : "line-clamp-2")}>
+          {post.excerpt}
+        </p>
+
+        <div className="mt-6 flex items-center justify-between border-t border-[var(--line)] pt-5 text-[10px] font-bold uppercase tracking-[0.16em] text-[var(--charcoal)]">
+          <span>By {post.author.name}</span>
+          <Link href={`/journal/${post.slug}`} className="inline-flex items-center gap-2 text-[var(--bronze)] transition group-hover:text-[var(--charcoal)]">
+            Read article <ArrowUpRight size={14} />
+          </Link>
         </div>
       </div>
     </article>

@@ -1,0 +1,430 @@
+{
+  "generatedFor": "Viruksham Estates editorial luxury redesign v2",
+  "sourceRoot": "public/viruksham-asset/",
+  "assets": [
+    {
+      "id": "commercial-complex-chitlapakkam",
+      "originalFilename": "Commercial Complex @ Chitlapakkam.jpeg",
+      "path": "/viruksham-asset/Construction%20Site%20Photos/Commercial%20Complex%20%40%20Chitlapakkam.jpeg",
+      "type": "architectural-visualisation",
+      "subject": "Commercial complex architectural visualisation",
+      "placement": "Homepage hero, featured works, projects archive, work profile",
+      "aspectRatio": "1344:766 (about 16:9)",
+      "recommendedCrop": "Centre-weighted 16:9 or 4:3; keep the entrance tower and street planting in frame",
+      "alt": "Company-supplied architectural visualisation of a two-storey commercial complex at Chitlapakkam with warm timber cladding and a street frontage",
+      "relatedWork": "commercial-complex-chitlapakkam",
+      "relatedDocument": null,
+      "relatedVideo": null,
+      "verification": "supplied",
+      "note": null
+    },
+    {
+      "id": "gopal-house-east-tambaram",
+      "originalFilename": "Gopal House @ East Tambaram.png",
+      "path": "/viruksham-asset/Construction%20Site%20Photos/Gopal%20House%20%40%20East%20Tambaram.png",
+      "type": "architectural-visualisation",
+      "subject": "Gopal House residential architectural visualisation",
+      "placement": "Featured works, work profile, documentary strip",
+      "aspectRatio": "3:2",
+      "recommendedCrop": "Landscape 3:2 or 4:3; centre on the façade",
+      "alt": "Company-supplied architectural visualisation of Gopal House, a three-storey residence with a yellow and white façade and timber balcony screens",
+      "relatedWork": "gopal-house-east-tambaram",
+      "relatedDocument": null,
+      "relatedVideo": null,
+      "verification": "supplied",
+      "note": null
+    },
+    {
+      "id": "madambakkam",
+      "originalFilename": "Madambakkam.png",
+      "path": "/viruksham-asset/Construction%20Site%20Photos/Madambakkam.png",
+      "type": "architectural-visualisation",
+      "subject": "Residential architectural visualisation at Madambakkam",
+      "placement": "Featured works, work profile",
+      "aspectRatio": "3:2",
+      "recommendedCrop": "Landscape 3:2; centre on the front elevation",
+      "alt": "Company-supplied architectural visualisation of a multi-storey residence at Madambakkam with timber-textured cladding and planted balconies",
+      "relatedWork": "madambakkam",
+      "relatedDocument": null,
+      "relatedVideo": null,
+      "verification": "supplied",
+      "note": null
+    },
+    {
+      "id": "ramesh-house-chitlapakkam",
+      "originalFilename": "Ramesh House @ Chitlapakkam.png",
+      "path": "/viruksham-asset/Construction%20Site%20Photos/Ramesh%20House%20%40%20Chitlapakkam.png",
+      "type": "architectural-visualisation",
+      "subject": "Ramesh House residential architectural visualisation",
+      "placement": "Featured works, work profile",
+      "aspectRatio": "3:2",
+      "recommendedCrop": "Landscape 3:2; keep the corner elevation and gate",
+      "alt": "Company-supplied architectural visualisation of Ramesh House, a three-storey residence with a brick-toned panel and vertical timber fins",
+      "relatedWork": "ramesh-house-chitlapakkam",
+      "relatedDocument": null,
+      "relatedVideo": null,
+      "verification": "supplied",
+      "note": null
+    },
+    {
+      "id": "sathish-house-chitlapakkam",
+      "originalFilename": "Sathish House @ Chitlapakkam.png",
+      "path": "/viruksham-asset/Construction%20Site%20Photos/Sathish%20House%20%40%20Chitlapakkam.png",
+      "type": "architectural-visualisation",
+      "subject": "Sathish House residential architectural visualisation",
+      "placement": "Featured works, work profile",
+      "aspectRatio": "3:2",
+      "recommendedCrop": "Landscape 3:2; centre on the blue corner elevation",
+      "alt": "Company-supplied architectural visualisation of Sathish House, a blue and white corner residence with curved balconies",
+      "relatedWork": "sathish-house-chitlapakkam",
+      "relatedDocument": null,
+      "relatedVideo": null,
+      "verification": "supplied",
+      "note": null
+    },
+    {
+      "id": "varun-house-chitlapakkam",
+      "originalFilename": "Varun House @ Chitlapakkam.png",
+      "path": "/viruksham-asset/Construction%20Site%20Photos/Varun%20House%20%40%20Chitlapakkam.png",
+      "type": "architectural-visualisation",
+      "subject": "Varun House residential architectural visualisation",
+      "placement": "Featured works, work profile",
+      "aspectRatio": "3:2",
+      "recommendedCrop": "Landscape 3:2; keep the stone-clad volume and balconies",
+      "alt": "Company-supplied architectural visualisation of Varun House, a residence with stone cladding, timber accents and a covered balcony",
+      "relatedWork": "varun-house-chitlapakkam",
+      "relatedDocument": null,
+      "relatedVideo": null,
+      "verification": "supplied",
+      "note": null
+    },
+    {
+      "id": "velmurugan-house-iyyappanthangal",
+      "originalFilename": "Velmurugan House @ Iyyappanthangal.png",
+      "path": "/viruksham-asset/Construction%20Site%20Photos/Velmurugan%20House%20%40%20Iyyappanthangal.png",
+      "type": "architectural-visualisation",
+      "subject": "Velmurugan House residential architectural visualisation",
+      "placement": "Featured works, work profile",
+      "aspectRatio": "3:2",
+      "recommendedCrop": "Landscape 3:2; keep the stacked balconies and entrance",
+      "alt": "Company-supplied architectural visualisation of Velmurugan House, a three-storey residence with stacked balconies and a striped gate",
+      "relatedWork": "velmurugan-house-iyyappanthangal",
+      "relatedDocument": null,
+      "relatedVideo": null,
+      "verification": "supplied",
+      "note": null
+    },
+    {
+      "id": "launch-photo-1",
+      "originalFilename": "Site Launch Photo 1.jpeg",
+      "path": "/viruksham-asset/Site%20Launch%20Photos/Site%20Launch%20Photo%201.jpeg",
+      "type": "documentary-photograph",
+      "subject": "Visitors standing on a newly paved plot during a site launch",
+      "placement": "Homepage company-in-motion strip, projects archive, about page, founder journey context",
+      "aspectRatio": "4:3",
+      "recommendedCrop": "Landscape 4:3 or 16:10; keep the group and plot markers",
+      "alt": "Documentary photograph of visitors standing on a newly paved plot beside a compound wall at a Viruksham Estates site launch",
+      "relatedWork": null,
+      "relatedDocument": null,
+      "relatedVideo": null,
+      "verification": "supplied",
+      "note": "Do not infer the event date, project name or attendees' roles from the photograph."
+    },
+    {
+      "id": "launch-photo-2",
+      "originalFilename": "Site Launch Photo 2.jpeg",
+      "path": "/viruksham-asset/Site%20Launch%20Photos/Site%20Launch%20Photo%202.jpeg",
+      "type": "documentary-photograph",
+      "subject": "Seated gathering under a ceremonial canopy at a site launch",
+      "placement": "Homepage company-in-motion strip, about page, founder journey context",
+      "aspectRatio": "4:3",
+      "recommendedCrop": "Landscape 4:3; keep the canopy and seated group",
+      "alt": "Documentary photograph of a seated gathering under a pink and yellow ceremonial canopy at a Viruksham Estates site launch",
+      "relatedWork": null,
+      "relatedDocument": null,
+      "relatedVideo": null,
+      "verification": "supplied",
+      "note": "Attendees are not identified. Confirm consent before wider public use."
+    },
+    {
+      "id": "launch-photo-3",
+      "originalFilename": "Site Launch Photo 3.jpeg",
+      "path": "/viruksham-asset/Site%20Launch%20Photos/Site%20Launch%20Photo%203.jpeg",
+      "type": "documentary-photograph",
+      "subject": "Paved plot, plot markers and parked vehicles at a site launch",
+      "placement": "Projects archive, about page, layout section backdrop",
+      "aspectRatio": "4:3",
+      "recommendedCrop": "Landscape 4:3 or 16:9; keep the plot markers in view",
+      "alt": "Documentary photograph of a paved plot with yellow markers and parked vehicles beside a compound wall at a Viruksham Estates site launch",
+      "relatedWork": null,
+      "relatedDocument": null,
+      "relatedVideo": null,
+      "verification": "supplied",
+      "note": "Do not infer the project name or plot specifications from the photograph."
+    },
+    {
+      "id": "launch-photo-4",
+      "originalFilename": "Site Launch Photo 4.jpeg",
+      "path": "/viruksham-asset/Site%20Launch%20Photos/Site%20Launch%20Photo%204.jpeg",
+      "type": "documentary-photograph",
+      "subject": "Guests gathered under a canopy with a speaker at a site launch",
+      "placement": "Homepage company-in-motion strip, founder journey context, contact hero",
+      "aspectRatio": "4:3",
+      "recommendedCrop": "Landscape 4:3 or 16:10; centre on the gathering",
+      "alt": "Documentary photograph of guests gathered under a ceremonial canopy listening to a speaker at a Viruksham Estates site launch",
+      "relatedWork": null,
+      "relatedDocument": null,
+      "relatedVideo": null,
+      "verification": "supplied",
+      "note": "The speaker is not identified in the supplied material."
+    },
+    {
+      "id": "launch-photo-5",
+      "originalFilename": "Site Launch Photo 5.jpeg",
+      "path": "/viruksham-asset/Site%20Launch%20Photos/Site%20Launch%20Photo%205.jpeg",
+      "type": "documentary-photograph",
+      "subject": "Portrait-format view of guests at a site launch gathering",
+      "placement": "Projects archive documentary gallery",
+      "aspectRatio": "3:4",
+      "recommendedCrop": "Portrait 3:4; crop above the foreground obstruction at the bottom edge",
+      "alt": "Portrait documentary photograph of guests seated under a canopy at a Viruksham Estates site launch",
+      "relatedWork": null,
+      "relatedDocument": null,
+      "relatedVideo": null,
+      "verification": "supplied",
+      "note": "The lower edge has a foreground obstruction; use a 3:4 crop anchored to the top."
+    },
+    {
+      "id": "oonjal-vinayagar-nagar-brochure",
+      "originalFilename": "Oonjal Vinayagar nagar layout Broucher.jpeg",
+      "path": "/viruksham-asset/Layout%20Sketch%20%26%20Broucher/Oonjal%20Vinayagar%20nagar%20layout%20Broucher.jpeg",
+      "type": "layout-brochure",
+      "subject": "Oonjal Vinayagar Nagar layout brochure",
+      "placement": "Projects archive documents, document preview dialog",
+      "aspectRatio": "3:4",
+      "recommendedCrop": "Document preview: contain entire page on a neutral surface",
+      "alt": "Company-supplied Oonjal Vinayagar Nagar layout brochure cover with a house image and Tamil text",
+      "relatedWork": null,
+      "relatedDocument": "oonjal-vinayagar-nagar",
+      "relatedVideo": null,
+      "verification": "supplied",
+      "note": "The supplied brochure contains promotional and pricing statements. They are not repeated as verified facts on this website."
+    },
+    {
+      "id": "selva-vinayagar-nagar-brochure",
+      "originalFilename": "Selva Vinayagar nagar layout Broucher.jpeg",
+      "path": "/viruksham-asset/Layout%20Sketch%20%26%20Broucher/Selva%20Vinayagar%20nagar%20layout%20Broucher.jpeg",
+      "type": "layout-brochure",
+      "subject": "Selva Vinayagar Nagar layout brochure",
+      "placement": "Projects archive documents, document preview dialog",
+      "aspectRatio": "706:1128",
+      "recommendedCrop": "Document preview: contain entire page on a neutral surface",
+      "alt": "Company-supplied Selva Vinayagar Nagar layout brochure with a house visual and Tamil text",
+      "relatedWork": null,
+      "relatedDocument": "selva-vinayagar-nagar-brochure",
+      "relatedVideo": null,
+      "verification": "supplied",
+      "note": "The supplied brochure includes pricing, contact numbers and promotional offers. Confirm all terms with the company before relying on them."
+    },
+    {
+      "id": "selvavinayagar-nagar-sketch",
+      "originalFilename": "Selvavinayagar nagar Sketch.jpeg",
+      "path": "/viruksham-asset/Layout%20Sketch%20%26%20Broucher/Selvavinayagar%20nagar%20Sketch.jpeg",
+      "type": "layout-sketch",
+      "subject": "Selva Vinayagar Nagar plot layout sketch",
+      "placement": "Projects archive documents, document preview dialog",
+      "aspectRatio": "1491:1055 (about 1.41:1)",
+      "recommendedCrop": "Landscape; show the full plan and plot table",
+      "alt": "Company-supplied plot layout plan for Selva Vinayagar Nagar showing numbered plots and a plot area table",
+      "relatedWork": null,
+      "relatedDocument": "selva-vinayagar-nagar-sketch",
+      "relatedVideo": null,
+      "verification": "supplied",
+      "note": "A working layout drawing supplied for reference. Plot dimensions and availability must be confirmed with the company."
+    },
+    {
+      "id": "viruksham-office-video",
+      "originalFilename": "Viruksham Office Video.mp4",
+      "path": "/viruksham-asset/Office%20Video/Viruksham%20Office%20Video.mp4",
+      "type": "video",
+      "subject": "Viruksham Estates office film",
+      "placement": "About page office feature, contact page, projects archive film section",
+      "aspectRatio": "landscape video (displayed in a 16:9 player frame)",
+      "recommendedCrop": "Native video player, object-contain, user-controlled playback",
+      "alt": "Viruksham Estates office film",
+      "relatedWork": null,
+      "relatedDocument": null,
+      "relatedVideo": "office-film",
+      "verification": "supplied",
+      "note": "No verified poster still has been supplied. The first video frame loads with metadata."
+    },
+    {
+      "id": "site-launch-video-1",
+      "originalFilename": "Site Launch Video 1.mp4",
+      "path": "/viruksham-asset/Site%20Launch%20Videos/Site%20Launch%20Video%201.mp4",
+      "type": "video",
+      "subject": "Site launch documentary footage 1",
+      "placement": "Projects archive film section",
+      "aspectRatio": "landscape video (displayed in a 16:9 player frame)",
+      "recommendedCrop": "Native video player, object-contain, user-controlled playback",
+      "alt": "Site launch documentary footage 1 supplied by Viruksham Estates",
+      "relatedWork": null,
+      "relatedDocument": null,
+      "relatedVideo": "site-launch-film-1",
+      "verification": "association-unconfirmed",
+      "note": "The specific project shown in this footage is not confirmed. It is presented only as company site-launch footage."
+    },
+    {
+      "id": "site-launch-video-2",
+      "originalFilename": "Site Launch Video 2.mp4",
+      "path": "/viruksham-asset/Site%20Launch%20Videos/Site%20Launch%20Video%202.mp4",
+      "type": "video",
+      "subject": "Site launch documentary footage 2",
+      "placement": "Projects archive film section",
+      "aspectRatio": "landscape video (displayed in a 16:9 player frame)",
+      "recommendedCrop": "Native video player, object-contain, user-controlled playback",
+      "alt": "Site launch documentary footage 2 supplied by Viruksham Estates",
+      "relatedWork": null,
+      "relatedDocument": null,
+      "relatedVideo": "site-launch-film-2",
+      "verification": "association-unconfirmed",
+      "note": "The specific project shown in this footage is not confirmed. It is presented only as company site-launch footage."
+    }
+  ],
+  "projectAssignments": [
+    {
+      "slug": "commercial-complex-chitlapakkam",
+      "title": "Commercial Complex",
+      "location": "Chitlapakkam",
+      "category": "COMMERCIAL",
+      "coverAssetId": "commercial-complex-chitlapakkam",
+      "visualLabel": "Architectural visualisation"
+    },
+    {
+      "slug": "gopal-house-east-tambaram",
+      "title": "Gopal House",
+      "location": "East Tambaram",
+      "category": "RESIDENTIAL",
+      "coverAssetId": "gopal-house-east-tambaram",
+      "visualLabel": "Architectural visualisation"
+    },
+    {
+      "slug": "madambakkam",
+      "title": "Madambakkam Residence",
+      "location": "Madambakkam",
+      "category": "RESIDENTIAL",
+      "coverAssetId": "madambakkam",
+      "visualLabel": "Architectural visualisation"
+    },
+    {
+      "slug": "ramesh-house-chitlapakkam",
+      "title": "Ramesh House",
+      "location": "Chitlapakkam",
+      "category": "RESIDENTIAL",
+      "coverAssetId": "ramesh-house-chitlapakkam",
+      "visualLabel": "Architectural visualisation"
+    },
+    {
+      "slug": "sathish-house-chitlapakkam",
+      "title": "Sathish House",
+      "location": "Chitlapakkam",
+      "category": "RESIDENTIAL",
+      "coverAssetId": "sathish-house-chitlapakkam",
+      "visualLabel": "Architectural visualisation"
+    },
+    {
+      "slug": "varun-house-chitlapakkam",
+      "title": "Varun House",
+      "location": "Chitlapakkam",
+      "category": "RESIDENTIAL",
+      "coverAssetId": "varun-house-chitlapakkam",
+      "visualLabel": "Architectural visualisation"
+    },
+    {
+      "slug": "velmurugan-house-iyyappanthangal",
+      "title": "Velmurugan House",
+      "location": "Iyyappanthangal",
+      "category": "RESIDENTIAL",
+      "coverAssetId": "velmurugan-house-iyyappanthangal",
+      "visualLabel": "Architectural visualisation"
+    }
+  ],
+  "documentAssignments": [
+    {
+      "id": "oonjal-vinayagar-nagar",
+      "title": "Oonjal Vinayagar Nagar",
+      "assetId": "oonjal-vinayagar-nagar-brochure",
+      "location": "Avalur Panchayat, Walajabad Taluk, Kancheepuram District"
+    },
+    {
+      "id": "selva-vinayagar-nagar-brochure",
+      "title": "Selva Vinayagar Nagar",
+      "assetId": "selva-vinayagar-nagar-brochure",
+      "location": "Seeyamangalam Village, Walajabad"
+    },
+    {
+      "id": "selvavinayagar-nagar-sketch",
+      "title": "Selva Vinayagar Nagar plot plan",
+      "assetId": "selvavinayagar-nagar-sketch",
+      "location": "Seeyamangalam Village, Walajabad"
+    }
+  ],
+  "videoAssignments": [
+    {
+      "id": "office-film",
+      "title": "Inside the Viruksham office",
+      "assetId": "viruksham-office-video",
+      "duration": "01:23",
+      "posterAssetId": null,
+      "note": "Playback is user-controlled. No verified poster still is supplied, so the first frame loads with metadata."
+    },
+    {
+      "id": "site-launch-film-1",
+      "title": "Site launch film · 01",
+      "assetId": "site-launch-video-1",
+      "duration": "00:26",
+      "posterAssetId": null,
+      "note": "Project association is unconfirmed. Presented as company site-launch footage only."
+    },
+    {
+      "id": "site-launch-film-2",
+      "title": "Site launch film · 02",
+      "assetId": "site-launch-video-2",
+      "duration": "00:37",
+      "posterAssetId": null,
+      "note": "Project association is unconfirmed. Presented as company site-launch footage only."
+    }
+  ],
+  "documentaryPhotos": [
+    {
+      "id": "launch-photo-1",
+      "assetId": "launch-photo-1",
+      "caption": "Visitors on the paved plot"
+    },
+    {
+      "id": "launch-photo-2",
+      "assetId": "launch-photo-2",
+      "caption": "Gathering under the canopy"
+    },
+    {
+      "id": "launch-photo-3",
+      "assetId": "launch-photo-3",
+      "caption": "Plot markers and parked vehicles"
+    },
+    {
+      "id": "launch-photo-4",
+      "assetId": "launch-photo-4",
+      "caption": "Guests and speaker under the canopy"
+    },
+    {
+      "id": "launch-photo-5",
+      "assetId": "launch-photo-5",
+      "caption": "A portrait view of the gathering"
+    }
+  ],
+  "unconfirmedAssociations": [
+    "Site Launch Video 1 and Site Launch Video 2 are not linked to any specific project, because the supplied material does not confirm which project they show.",
+    "Site Launch Photos 1-5 are not linked to any named project, event date or attendee identity.",
+    "No video poster stills are linked, because no verified stills were supplied for the films."
+  ]
+}
