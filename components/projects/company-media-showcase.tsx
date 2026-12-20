@@ -1,6 +1,6 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
-import { ArrowUpRight, Camera, Clapperboard, FileImage, Play, Sparkles } from "lucide-react";
+import { ArrowUpRight, Clapperboard, FileImage, Play } from "lucide-react";
 import { Container } from "@/components/ui/container";
 
 const root = "/viruksham-asset/";
@@ -31,7 +31,7 @@ const launchPhotos = [1,2,3,4,5].map((n) => ({
   alt: `Viruksham Estates site launch documentary photograph ${n}`,
 }));
 
-function SectionIntro({ eyebrow, title, copy, number }: { eyebrow: string; title: ReactNode; copy: string }) {
+function SectionIntro({ eyebrow, title, copy }: { eyebrow: string; title: ReactNode; copy: string }) {
   return (
     <div className="mb-10 flex flex-col justify-between gap-6 md:mb-14 md:flex-row md:items-end">
       <div className="max-w-3xl">
@@ -103,7 +103,7 @@ export function CompanyMediaShowcase() {
           <SectionIntro eyebrow="Moments on the ground" title={<>A story shaped <span className="italic text-[#b7d96a]">together.</span></>} copy="A documentary glimpse of site-launch moments and the people who have been part of them." />
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-6 sm:gap-4">
             {launchPhotos.map((photo, index) => (
-              <a key={photo.src} href={photo.src} target="_blank" rel="noreferrer" aria-label={`Open site launch photograph ${index+1}`} className={`media-card group relative block overflow-hidden rounded-2xl border border-white/10 ${index === 0 ? "col-span-2 aspect-[16/10] sm:col-span-3 sm:row-span-2 sm:aspect-auto" : "aspect-[4/5] sm:col-span-1"}`}>
+              <a key={photo.src} href={photo.src} target="_blank" rel="noreferrer" aria-label={`Open site launch photograph ${index+1}`} className={`media-card group relative block overflow-hidden rounded-2xl border border-white/10 ${index === 0 ? "col-span-2 aspect-[16/10] sm:col-span-2 sm:row-span-2 sm:aspect-auto" : "aspect-[4/5] sm:col-span-1"}`}>
                 <Image src={photo.src} alt={photo.alt} fill sizes="(max-width: 640px) 50vw, 25vw" className="media-image object-cover"/>
                 <div className="absolute inset-0 bg-gradient-to-t from-black/45 to-transparent opacity-60 transition group-hover:opacity-100"/>
                 <span className="absolute bottom-3 left-3 rounded-full border border-white/25 bg-black/20 px-3 py-1 text-[9px] uppercase tracking-[.14em] text-white backdrop-blur-lg">Launch moment 0{index+1}</span>
