@@ -67,12 +67,12 @@ export function Hero() {
                   height={1500}
                   sizes="(max-width: 768px) 100vw, 52vw"
                   src="/viruksham-asset/Construction%20Site%20Photos/Commercial%20Complex%20%40%20Chitlapakkam.jpeg"
-                  alt="Architectural visualisation of a commercial complex in Chitlapakkam"
+                  alt="Company-supplied photograph of the commercial complex in Chitlapakkam"
                   className="h-full min-h-[420px] w-full object-cover"
                   priority
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#171916]/35 via-transparent to-transparent" />
-                <span className="absolute bottom-4 right-4 bg-[#222522]/85 px-3 py-1.5 text-[10px] tracking-wide text-white">Architectural visualisation</span>
+                <span className="absolute bottom-4 right-4 bg-[#222522]/85 px-3 py-1.5 text-[10px] tracking-wide text-white">Company project photograph</span>
               </div>
               <div className="glass-panel float-slow absolute -bottom-7 left-3 max-w-[290px] rounded-2xl border border-white/65 p-5 shadow-[0_22px_55px_rgba(36,37,34,.16)] sm:-left-9 sm:p-6">
                 <p className="editorial-kicker text-[#477044]">The Viruksham outlook</p>
