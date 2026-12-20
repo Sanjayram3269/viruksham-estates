@@ -3,6 +3,7 @@ import { ArrowRight, Building2, Compass, Layers3 } from "lucide-react";
 import Link from "next/link";
 import { Container } from "@/components/ui/container";
 import { PublishedProjectGrid } from "@/components/projects/published-project-grid";
+import { CompanyMediaShowcase } from "@/components/projects/company-media-showcase";
 import { createClient } from "@/lib/supabase/server";
 
 
@@ -53,6 +54,8 @@ export default async function ProjectsPage() {
           <PublishedProjectGrid projects={projects} />
         )}
       </section>
+
+      <CompanyMediaShowcase />
 
       <section className="border-y border-[#dce7d5] bg-[#edf3e5]">
         <Container className="flex flex-col gap-5 py-10 sm:flex-row sm:items-center sm:justify-between sm:py-12">
