@@ -60,8 +60,8 @@ export function Hero() {
           </div>
           <HeroFadeIn delay={0.24} className="relative mx-auto w-full max-w-[700px] lg:ml-auto">
             <div className="relative">
-              <div className="absolute -right-3 -top-3 h-full w-full border border-[#a77c51]/45 sm:-right-5 sm:-top-5" />
-              <div className="relative aspect-[4/4.4] overflow-hidden bg-[#d8d0c3] shadow-[0_30px_90px_rgba(36,37,34,.16)] sm:aspect-[4/4.1]">
+              <div className="absolute -right-3 -top-3 h-full w-full rounded-[1.6rem] border border-[#a77c51]/45 sm:-right-5 sm:-top-5" />
+              <div className="relative aspect-[4/4.25] overflow-hidden rounded-[1.6rem] bg-[#d8d0c3] shadow-[0_38px_100px_rgba(36,37,34,.20)] ring-1 ring-white/50 sm:aspect-[4/4.1]">
                 <Image
                   width={1400}
                   height={1500}
@@ -74,8 +74,8 @@ export function Hero() {
                 <div className="absolute inset-0 bg-gradient-to-t from-[#171916]/35 via-transparent to-transparent" />
                 <span className="absolute bottom-4 right-4 bg-[#222522]/85 px-3 py-1.5 text-[10px] tracking-wide text-white">Architectural visualisation</span>
               </div>
-              <div className="float-slow absolute -bottom-6 left-3 max-w-[270px] border border-[#d9d2c6] bg-[#f4f1ea] p-4 shadow-[0_18px_40px_rgba(36,37,34,.12)] sm:-left-8 sm:p-5">
-                <p className="editorial-kicker text-[#a77c51]">The Viruksham outlook</p>
+              <div className="glass-panel float-slow absolute -bottom-7 left-3 max-w-[290px] rounded-2xl border border-white/65 p-5 shadow-[0_22px_55px_rgba(36,37,34,.16)] sm:-left-9 sm:p-6">
+                <p className="editorial-kicker text-[#477044]">The Viruksham outlook</p>
                 <p className="display-serif mt-2 text-xl leading-tight text-[#292b27] sm:text-2xl">Designed for the life you imagine.</p>
               </div>
               <div className="absolute -right-2 top-8 hidden -rotate-90 origin-right text-[9px] font-semibold uppercase tracking-[.32em] text-[#343b32]/55 sm:block">Spaces with meaning · Est. with intention</div>
