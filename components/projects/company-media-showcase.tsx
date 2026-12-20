@@ -1,4 +1,5 @@
 import Image from "next/image";
+import type { ReactNode } from "react";
 import { ArrowUpRight, Camera, Clapperboard, FileImage, Play, Sparkles } from "lucide-react";
 import { Container } from "@/components/ui/container";
 
@@ -30,7 +31,7 @@ const launchPhotos = [1,2,3,4,5].map((n) => ({
   alt: `Viruksham Estates site launch documentary photograph ${n}`,
 }));
 
-function SectionIntro({ eyebrow, title, copy, number }: { eyebrow: string; title: string; copy: string; number: string }) {
+function SectionIntro({ eyebrow, title, copy, number }: { eyebrow: string; title: ReactNode; copy: string }) {
   return (
     <div className="mb-10 flex flex-col justify-between gap-6 md:mb-14 md:flex-row md:items-end">
       <div className="max-w-3xl">
@@ -99,7 +100,7 @@ export function CompanyMediaShowcase() {
 
       <section className="py-20 sm:py-28">
         <Container>
-          <SectionIntro eyebrow="Moments on the ground" title={<>A story shaped <span className="italic text-[#b7d96a]">together.</span></>} copy="A documentary glimpse of site-launch moments and the people who have been part of them." number="03" />
+          <SectionIntro eyebrow="Moments on the ground" title={<>A story shaped <span className="italic text-[#b7d96a]">together.</span></>} copy="A documentary glimpse of site-launch moments and the people who have been part of them." />
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-6 sm:gap-4">
             {launchPhotos.map((photo, index) => (
               <a key={photo.src} href={photo.src} target="_blank" rel="noreferrer" aria-label={`Open site launch photograph ${index+1}`} className={`media-card group relative block overflow-hidden rounded-2xl border border-white/10 ${index === 0 ? "col-span-2 aspect-[16/10] sm:col-span-3 sm:row-span-2 sm:aspect-auto" : "aspect-[4/5] sm:col-span-1"}`}>
