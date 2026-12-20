@@ -93,14 +93,14 @@ export function MediaGallery({ items, variant = "photos", className }: MediaGall
             key={item.id}
             type="button"
             onClick={() => setIndex(i)}
-            aria-label={`Open preview: ${item.title}`}
             className={cn(
-              "media-card group relative block overflow-hidden rounded-[1.2rem] border text-left focus-visible:outline-none",
+              "media-card group relative block overflow-hidden rounded-[1.2rem] border text-left",
               isDocuments
                 ? "border-[var(--line)] bg-[var(--cream)]"
                 : cn("border-black/10 bg-[var(--sand)]", photoSpans[i % photoSpans.length])
             )}
           >
+            <span className="sr-only">Open preview: </span>
             {isDocuments ? (
               <>
                 <span className="relative flex aspect-[4/3] w-full items-center justify-center overflow-hidden bg-[#efe9de] p-4 sm:p-6">

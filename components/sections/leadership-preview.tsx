@@ -91,7 +91,7 @@ export function LeadershipPreview() {
           </div>
         </div>
 
-        <p className="mt-8 max-w-3xl text-[11px] leading-6 text-white/45">
+        <p className="mt-8 max-w-3xl text-[11px] leading-6 text-white/60">
           Only verified company information is presented here. Team profiles will be
           added when approved names, roles, biographies and portraits are supplied.
         </p>

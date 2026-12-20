@@ -12,9 +12,9 @@ export function BrandMark({ inverse = false, compact = false, href = "/" }: Bran
   const lime = "#a8cf24";
 
   return (
-    <Link href={href} aria-label="Viruksham Estates home" className="group inline-flex items-center gap-3">
+    <Link href={href} className="group inline-flex items-center gap-3">
       <span className="flex h-14 w-14 shrink-0 items-center justify-center transition duration-500 group-hover:-translate-y-0.5 sm:h-16 sm:w-16">
-        <svg viewBox="0 0 100 100" role="img" aria-label="Viruksham Estates tree emblem" className="h-full w-full">
+        <svg viewBox="0 0 100 100" aria-hidden="true" className="h-full w-full">
           <circle cx="50" cy="50" r="46" fill="none" stroke={leaf} strokeWidth="4" />
           <g fill={leaf}>
             <path d="M50 13C42 24 43 31 50 38C57 30 58 23 50 13Z" />
@@ -43,7 +43,9 @@ export function BrandMark({ inverse = false, compact = false, href = "/" }: Bran
           <path d="M43 77H57" stroke={leaf} strokeWidth="2" />
         </svg>
       </span>
-      {!compact && (
+      {compact ? (
+        <span className="sr-only">Viruksham Estates home</span>
+      ) : (
         <span className="flex flex-col leading-none">
           <span
             className="font-[family-name:var(--font-display)] text-[1.45rem] font-semibold tracking-[-0.03em]"
@@ -57,6 +59,7 @@ export function BrandMark({ inverse = false, compact = false, href = "/" }: Bran
           >
             Spaces with meaning
           </span>
+          <span className="sr-only"> — home</span>
         </span>
       )}
     </Link>

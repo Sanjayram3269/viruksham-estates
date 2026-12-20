@@ -77,7 +77,7 @@ export function SiteFooter() {
             </div>
           </div>
         </div>
-        <div className="flex flex-col gap-4 pt-7 text-[10px] uppercase tracking-[0.16em] text-white/45 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex flex-col gap-4 pt-7 text-[10px] uppercase tracking-[0.16em] text-white/60 sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} Viruksham Estates. All rights reserved.</p>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
             <Link href="/admin/login" className="inline-flex items-center gap-1.5 transition hover:text-white">

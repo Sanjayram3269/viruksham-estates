@@ -59,7 +59,7 @@ export function CompanyMediaShowcase() {
 
           <WorkExplorer works={workProjects} />
 
-          <div className="mt-8 flex flex-col gap-3 border-t border-white/10 pt-6 text-[11px] leading-6 text-white/45 sm:flex-row sm:items-center sm:justify-between">
+          <div className="mt-8 flex flex-col gap-3 border-t border-white/10 pt-6 text-[11px] leading-6 text-white/60 sm:flex-row sm:items-center sm:justify-between">
             <p className="max-w-2xl">
               Visualisations are presented as supplied. They are design visuals, not photographs
               of completed buildings. Completion status, specifications and availability should
@@ -117,7 +117,7 @@ export function CompanyMediaShowcase() {
             </p>
           </div>
           <MediaGallery items={photoItems} variant="photos" />
-          <p className="mt-6 max-w-3xl text-[11px] leading-6 text-white/45">
+          <p className="mt-6 max-w-3xl text-[11px] leading-6 text-white/60">
             These photographs are company event imagery. They are not tied to a named project,
             event date or attendee identity in the supplied material. Confirm consent for
             identifiable people before wider public use.
@@ -148,7 +148,7 @@ export function CompanyMediaShowcase() {
               />
             ))}
           </div>
-          <p className="mt-6 max-w-3xl text-[11px] leading-6 text-white/45">
+          <p className="mt-6 max-w-3xl text-[11px] leading-6 text-white/60">
             The office film is presented as company media. The site-launch films are not
             linked to a specific project because the supplied material does not confirm the
             project shown. No poster stills are used where none were supplied.

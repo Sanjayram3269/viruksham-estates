@@ -16,13 +16,13 @@ export async function FeaturedProjects() {
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div className="max-w-2xl">
             <div className="mb-5 flex items-center gap-3">
-              <span className="h-px w-9 bg-[#a77c51]" />
+              <span className="h-px w-9 bg-[var(--bronze)]" />
               <span className="editorial-kicker text-[#69685f]">A considered collection</span>
             </div>
-            <h2 className="display-serif text-4xl leading-[1.02] text-[#343b32] sm:text-5xl lg:text-6xl">Places with a <span className="italic text-[#a77c51]">point of view.</span></h2>
+            <h2 className="display-serif text-4xl leading-[1.02] text-[#343b32] sm:text-5xl lg:text-6xl">Places with a <span className="italic text-[var(--bronze)]">point of view.</span></h2>
             <p className="mt-5 max-w-xl text-sm leading-7 text-[#69685f] sm:text-base">Discover spaces shaped with care — from thoughtfully planned homes to places that bring people together.</p>
           </div>
-          <Link href="/projects" className="group inline-flex w-fit items-center gap-3 border-b border-[#a77c51]/70 pb-2 text-xs font-bold uppercase tracking-[.14em] text-[#343b32]">
+          <Link href="/projects" className="group inline-flex w-fit items-center gap-3 border-b border-[var(--bronze)]/70 pb-2 text-xs font-bold uppercase tracking-[.14em] text-[#343b32]">
             Explore all projects <ArrowRight size={15} className="transition group-hover:translate-x-1" />
           </Link>
         </div>
@@ -53,7 +53,7 @@ export async function FeaturedProjects() {
                     <p className="mt-3 min-h-[48px] text-sm leading-6 text-[#69685f]">{item.text}</p>
                     <div className="mt-6 flex items-center justify-between border-t border-[#d9d2c6] pt-4">
                       <span className="text-[10px] uppercase tracking-[.15em] text-[#69685f]">Portfolio preview</span>
-                      <Link href="/projects" aria-label={`Explore ${item.title}`} className="flex h-9 w-9 items-center justify-center rounded-full border border-[#cfc6b8] text-[#343b32] transition hover:border-[#a77c51] hover:bg-[#a77c51] hover:text-white"><ArrowUpRight size={15} /></Link>
+                      <Link href="/projects" aria-label={`Explore ${item.title}`} className="flex h-9 w-9 items-center justify-center rounded-full border border-[#cfc6b8] text-[#343b32] transition hover:border-[var(--bronze)] hover:bg-[var(--bronze)] hover:text-white"><ArrowUpRight size={15} /></Link>
                     </div>
                   </div>
                 </article>
@@ -62,8 +62,8 @@ export async function FeaturedProjects() {
           </div>
         )}
         <div className="flex flex-col items-start gap-4 border-t border-[#d9d2c6] pt-6 text-xs text-[#69685f] sm:flex-row sm:items-center sm:justify-between">
-          <p className="flex items-center gap-2"><Sparkles size={14} className="text-[#a77c51]" /> Company-supplied project photographs and architectural visuals.</p>
-          <Link href="/contact" className="font-semibold text-[#343b32] underline decoration-[#a77c51]/60 underline-offset-4 transition hover:text-[#a77c51]">Ask about upcoming projects</Link>
+          <p className="flex items-center gap-2"><Sparkles size={14} className="text-[var(--bronze)]" /> Company-supplied project photographs and architectural visuals.</p>
+          <Link href="/contact" className="font-semibold text-[#343b32] underline decoration-[var(--bronze)]/60 underline-offset-4 transition hover:text-[var(--bronze)]">Ask about upcoming projects</Link>
         </div>
       </Container>
     </Section>

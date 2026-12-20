@@ -34,9 +34,9 @@ export function JournalCard({ post, className, featured = false }: JournalCardPr
     >
       <Link
         href={`/journal/${post.slug}`}
-        aria-label={`Read ${post.title}`}
         className="relative block overflow-hidden"
       >
+        <span className="sr-only">Read {post.title}:{" "}</span>
         <div className={cn("relative overflow-hidden bg-[var(--sand)]", featured ? "aspect-[16/10] sm:aspect-[16/8]" : "aspect-[4/3]")}>
           {hasCover ? (
             <Image

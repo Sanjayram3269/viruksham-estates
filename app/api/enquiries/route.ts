@@ -4,9 +4,25 @@ import { enquirySchema } from "@/lib/validations/enquiry";
 import { consumeEnquiryLimit } from "@/lib/enquiries/rate-limit";
 import { createHash } from "node:crypto";
 
+function isSameOrigin(request: NextRequest, origin: string) {
+  if (origin === request.nextUrl.origin) return true;
+  try {
+    const parsed = new URL(origin);
+    if (parsed.protocol !== "http:" && parsed.protocol !== "https:") return false;
+    const hosts = new Set<string>();
+    const host = request.headers.get("host");
+    if (host) hosts.add(host.toLowerCase());
+    const forwardedHost = request.headers.get("x-forwarded-host")?.split(",")[0]?.trim();
+    if (forwardedHost) hosts.add(forwardedHost.toLowerCase());
+    return hosts.has(parsed.host.toLowerCase());
+  } catch {
+    return false;
+  }
+}
+
 export async function POST(request: NextRequest) {
   const origin = request.headers.get("origin");
-  if (origin && origin !== request.nextUrl.origin) return NextResponse.json({ error: "Submit the form from this website." }, { status: 403 });
+  if (origin && !isSameOrigin(request, origin)) return NextResponse.json({ error: "Submit the form from this website." }, { status: 403 });
   if (Number(request.headers.get("content-length") || 0) > 16_384) return NextResponse.json({ error: "Enquiry is too large." }, { status: 413 });
   const identity = createHash("sha256").update(request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "local").digest("hex");
   if (!consumeEnquiryLimit(identity)) return NextResponse.json({ error: "Too many enquiries. Please try again in 15 minutes." }, { status: 429, headers: { "Retry-After": "900" } });

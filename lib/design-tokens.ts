@@ -10,7 +10,7 @@ export const colors = {
   cream: "#fbf8f2",
   warmSand: "#e9e2d5",
   charcoal: "#1d221e",
-  bronze: "#9c744a",
+  bronze: "#7d5730",
   champagne: "#dfc9a7",
   mutedStone: "#66655c",
   softBorder: "#d8d0c2",

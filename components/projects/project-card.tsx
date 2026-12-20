@@ -38,9 +38,11 @@ export function ProjectCard({ project, className, index = 0, featured = false }:
     >
       <Link
         href={`/projects/${project.slug}`}
-        aria-label={`Explore ${project.title}`}
         className="relative block overflow-hidden"
       >
+        <span className="sr-only">
+          Explore {project.title}, {project.location}:{" "}
+        </span>
         <div className={cn("relative overflow-hidden", featured ? "aspect-[16/9]" : "aspect-[4/3]")}>
           <ProjectMedia
             type="cover"

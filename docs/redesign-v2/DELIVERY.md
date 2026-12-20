@@ -2,7 +2,7 @@
 
 Date: 20 December 2026
 Branch: `feature/editorial-luxury-redesign-v2`
-Design system: Cormorant Garamond (display) + Manrope (body) via `next/font/google`; palette tokens in `app/globals.css` and `lib/design-tokens.ts` (ivory `#f5f1e8`, cream `#fbf8f2`, sand `#e9e2d5`, charcoal `#1d221e`, forest `#1d4934`, forest-deep `#142f22`, leaf `#2f7d4f`, bronze `#9c744a`, champagne `#dfc9a7`). Lime is gone from every UI accent; the original green tree logo is unchanged.
+Design system: Cormorant Garamond (display) + Manrope (body) via `next/font/google`; palette tokens in `app/globals.css` and `lib/design-tokens.ts` (ivory `#f5f1e8`, cream `#fbf8f2`, sand `#e9e2d5`, charcoal `#1d221e`, forest `#1d4934`, forest-deep `#142f22`, leaf `#2f7d4f`, bronze `#7d5730`, champagne `#dfc9a7`). Lime is gone from every UI accent; the original green tree logo is unchanged.
 
 ## 1. Page-by-page summary
 
@@ -17,7 +17,7 @@ Design system: Cormorant Garamond (display) + Manrope (body) via `next/font/goog
 | `/journal/[slug]` | Preserved DB detail layout, editorial styling, cover image when present, placeholder when not, article tools, related posts. Unknown slugs render the custom 404. |
 | `/contact` | Dark hero with documentary photo; contact details (phone, email, address, map link) and office film; enquiry form with unchanged validation plus `interestLabel` support; no invented opening hours. |
 | `not-found` | Custom editorial 404 ("This space is not on the plan.") with links to Home and Projects. |
-| `(site)/loading` | Skeleton loading state for streamed site routes. |
+| `(site)/loading` | Removed in post-redesign hardening (it caused HTTP 200 on not-found routes). |
 | `/admin/*` | Untouched. |
 
 ## 2. Components built and changed

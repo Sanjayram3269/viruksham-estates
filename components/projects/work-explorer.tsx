@@ -44,14 +44,14 @@ export function WorkExplorer({ works }: { works: WorkProject[] }) {
                 )}
               >
                 {item.label}
-                <span className={cn("text-[9px]", filter === item.value ? "text-[var(--charcoal)]/60" : "text-white/40")}>
+                <span className={cn("text-[9px]", filter === item.value ? "text-[var(--charcoal)]/80" : "text-white/60")}>
                   {String(count).padStart(2, "0")}
                 </span>
               </button>
             );
           })}
         </div>
-        <p className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.17em] text-white/50" aria-live="polite">
+        <p className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.17em] text-white/65" aria-live="polite">
           <LayoutGrid size={14} className="text-[var(--champagne)]" />
           {visible.length} {visible.length === 1 ? "work" : "works"} shown
         </p>

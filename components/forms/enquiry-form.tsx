@@ -116,13 +116,13 @@ export function EnquiryForm({
       ) : (
         <div className="space-y-2">
           <label htmlFor="projectSlug" className={labelClass}>Project interest</label>
-          <select id="projectSlug" name="projectSlug" value={formData.projectSlug} onChange={handleChange} className={fieldClass}>
+          <select id="projectSlug" name="projectSlug" value={formData.projectSlug} onChange={handleChange} className={fieldClass} aria-invalid={Boolean(errors.projectSlug)} aria-describedby={errors.projectSlug ? "enquiry-project-error" : undefined}>
             <option value="">General enquiry / help me choose</option>
             {projects.map((project) => (
               <option key={project.slug} value={project.slug}>{project.title}</option>
             ))}
           </select>
-          {errors.projectSlug && <p role="alert" className="text-xs text-[#a33d2c]">{errors.projectSlug}</p>}
+          {errors.projectSlug && <p id="enquiry-project-error" role="alert" className="text-xs text-[#a33d2c]">{errors.projectSlug}</p>}
         </div>
       )}
 

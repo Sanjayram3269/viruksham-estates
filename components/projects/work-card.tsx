@@ -28,9 +28,11 @@ export function WorkCard({
     >
       <Link
         href={`/projects/${work.slug}`}
-        aria-label={`View ${work.title}, ${work.location}`}
         className="relative block overflow-hidden"
       >
+        <span className="sr-only">
+          View {work.title}, {work.location} project profile:{" "}
+        </span>
         <div className={cn("relative overflow-hidden", featured ? "aspect-[16/10]" : "aspect-[3/2]")}>
           <Image
             src={cover.src}

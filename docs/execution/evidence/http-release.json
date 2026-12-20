@@ -1,6 +1,6 @@
 {
-  "base": "http://localhost:3001",
-  "date": "2026-11-01T19:50:20.151Z",
+  "base": "http://127.0.0.1:3001",
+  "date": "2026-12-20T18:55:58.521Z",
   "checks": [
     {
       "name": "Public availability",

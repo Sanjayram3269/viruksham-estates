@@ -47,7 +47,7 @@ export function AboutStory() {
                 Documentary photograph · Site launch
               </span>
             </div>
-            <div className="mt-5 flex items-center justify-between text-[10px] uppercase tracking-[0.2em] text-white/45">
+            <div className="mt-5 flex items-center justify-between text-[10px] uppercase tracking-[0.2em] text-white/60">
               <span>Thoughtful by design</span>
               <ArrowDownRight size={16} className="text-[var(--champagne)]" />
             </div>

@@ -77,7 +77,7 @@ export function CompanyInMotion() {
         <div className="mt-6">
           <MediaGallery items={photos} variant="photos" />
         </div>
-        <p className="mt-5 text-[11px] leading-6 text-white/45">
+        <p className="mt-5 text-[11px] leading-6 text-white/60">
           Photographs and films are supplied as company media. Confirm consent for
           identifiable people before wider public use.
         </p>
