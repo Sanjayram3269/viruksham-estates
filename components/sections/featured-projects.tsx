@@ -42,16 +42,8 @@ export async function FeaturedProjects() {
             ].map((item) => {
               const Icon = item.icon;
               return (
-                <article key={item.number} className="lift-card group overflow-hidden border border-[#d9d1c4] bg-[#f4f1ea]">
+                <article key={item.number} className="lift-card group overflow-hidden rounded-[1.35rem] border border-[#d9d1c4] bg-[#f4f1ea]">
                   <div className={`architecture-grid relative flex aspect-[5/4] items-end overflow-hidden bg-gradient-to-br ${item.tone} bg-cover bg-center p-5 sm:p-6`} style={{ backgroundImage: `linear-gradient(180deg, rgba(15,42,28,.08), rgba(15,42,28,.46)), url(${item.image})` }}>
-                    <div className="absolute inset-0 opacity-50 transition-transform duration-700 group-hover:scale-105" aria-hidden="true">
-                      <svg viewBox="0 0 460 330" preserveAspectRatio="xMidYMid slice" className="h-full w-full">
-                        <path d="M50 330V90L190 32L330 75V330Z" fill="#f6f0e5" fillOpacity=".72" stroke="#343b32" strokeOpacity=".25" />
-                        <path d="M83 112L190 69L295 104V330H83Z" fill="#536e62" fillOpacity=".65" />
-                        {Array.from({ length: 8 }).map((_, i) => <path key={i} d={`M${98 + (i%4)*49} 100V330M${80} ${145 + Math.floor(i/4)*90}H298`} stroke="#f8f3e9" strokeWidth="3" strokeOpacity=".72" />)}
-                        <path d="M0 300L130 260L255 287L460 230V330H0Z" fill="#343b32" fillOpacity=".28" />
-                      </svg>
-                    </div>
                     <span className="relative z-10 rounded-full border border-white/70 bg-[#f4f1ea]/80 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.17em] text-[#343b32] backdrop-blur-md">{item.label}</span>
                     <span className="absolute right-5 top-5 flex h-10 w-10 items-center justify-center rounded-full border border-white/60 bg-white/50 text-[#343b32] backdrop-blur-sm transition duration-300 group-hover:-translate-y-1 group-hover:translate-x-1"><Icon size={18} /></span>
                     <span className="absolute left-5 top-5 text-[10px] font-semibold tracking-[.2em] text-[#343b32]/60">{item.number}</span>
