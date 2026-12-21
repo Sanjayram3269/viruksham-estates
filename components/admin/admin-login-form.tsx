@@ -104,18 +104,18 @@ export function AdminLoginForm() {
       )}
 
       {/* Main Login Card */}
-      <div className="rounded-2xl border border-[#dce7d5] bg-white p-8 shadow-[0_24px_80px_rgba(16,58,40,.12)] sm:p-10">
+      <div className="rounded-2xl border border-[var(--line)] bg-[var(--cream)] p-8 shadow-[0_24px_80px_rgba(28,29,26,.12)] sm:p-10">
         <div className="text-center mb-8">
-          <div className="inline-flex h-12 w-12 items-center justify-center rounded-full bg-emerald-950/5 text-emerald-900 mb-3">
+          <div className="inline-flex h-12 w-12 items-center justify-center rounded-full border border-[var(--bronze)]/35 text-[var(--bronze)] mb-3">
             <Shield className="h-6 w-6" />
           </div>
-          <h1 className="text-2xl font-serif font-bold tracking-tight text-[#103a28] sm:text-3xl">
+          <h1 className="text-2xl font-serif font-bold tracking-tight text-[var(--charcoal)] sm:text-3xl">
             Viruksham Estates
           </h1>
-          <p className="mt-2 text-sm font-extrabold uppercase tracking-[.2em] text-[#24763d]">
+          <p className="mt-2 text-sm font-extrabold uppercase tracking-[.2em] text-[var(--bronze)]">
             Admin Portal
           </p>
-          <p className="mt-3 text-sm leading-6 text-[#596b5d]">
+          <p className="mt-3 text-sm leading-6 text-[var(--muted-stone)]">
             Use your authorised administrator account. Public visitors cannot access this workspace.
           </p>
         </div>
@@ -132,12 +132,12 @@ export function AdminLoginForm() {
           <div>
             <label
               htmlFor="email"
-              className="mb-2 block text-sm font-bold text-[#294636]"
+              className="mb-2 block text-sm font-bold text-[var(--charcoal)]"
             >
               Email Address
             </label>
             <div className="relative">
-              <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-stone-400">
+              <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-[var(--bronze)]">
                 <Mail className="h-4 w-4" />
               </div>
               <input
@@ -149,7 +149,7 @@ export function AdminLoginForm() {
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="Your administrator email"
                 disabled={isLoading}
-                className="block w-full rounded-xl border border-[#cfe0c6] bg-[#fbfcf7] pl-10 pr-4 py-3.5 text-base font-medium text-[#173c29] placeholder-[#829184] focus:border-[#24763d] focus:outline-none focus:ring-4 focus:ring-[#24763d]/10 disabled:bg-stone-50 disabled:text-stone-500"
+                className="block w-full rounded-xl border border-[#cdc4b4] bg-white pl-10 pr-4 py-3.5 text-base font-medium text-[var(--ink)] placeholder-[#8d887d] focus:border-[var(--bronze)] focus:outline-none focus:ring-4 focus:ring-[var(--bronze)]/15 disabled:bg-stone-50 disabled:text-stone-500"
               />
             </div>
           </div>
@@ -157,12 +157,12 @@ export function AdminLoginForm() {
           <div>
             <label
               htmlFor="password"
-              className="mb-2 block text-sm font-bold text-[#294636]"
+              className="mb-2 block text-sm font-bold text-[var(--charcoal)]"
             >
               Password
             </label>
             <div className="relative">
-              <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-stone-400">
+              <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-[var(--bronze)]">
                 <Lock className="h-4 w-4" />
               </div>
               <input
@@ -174,7 +174,7 @@ export function AdminLoginForm() {
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="Your password"
                 disabled={isLoading}
-                className="block w-full rounded-xl border border-[#cfe0c6] bg-[#fbfcf7] pl-10 pr-4 py-3.5 text-base font-medium text-[#173c29] placeholder-[#829184] focus:border-[#24763d] focus:outline-none focus:ring-4 focus:ring-[#24763d]/10 disabled:bg-stone-50 disabled:text-stone-500"
+                className="block w-full rounded-xl border border-[#cdc4b4] bg-white pl-10 pr-4 py-3.5 text-base font-medium text-[var(--ink)] placeholder-[#8d887d] focus:border-[var(--bronze)] focus:outline-none focus:ring-4 focus:ring-[var(--bronze)]/15 disabled:bg-stone-50 disabled:text-stone-500"
               />
             </div>
           </div>
@@ -182,7 +182,7 @@ export function AdminLoginForm() {
           <button
             type="submit"
             disabled={isLoading}
-            className="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#174f35] px-5 py-4 text-sm font-extrabold tracking-wide text-white shadow-lg shadow-[#174f35]/15 transition hover:-translate-y-0.5 hover:bg-[#24763d] focus:outline-none focus:ring-4 focus:ring-[#24763d]/20 disabled:opacity-60"
+            className="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[var(--charcoal)] px-5 py-4 text-sm font-extrabold tracking-wide text-[var(--cream)] shadow-lg shadow-black/15 transition hover:-translate-y-0.5 hover:bg-[var(--bronze)] focus:outline-none focus:ring-4 focus:ring-[var(--bronze)]/20 disabled:opacity-60"
           >
             {isLoading ? (
               <>
@@ -195,7 +195,7 @@ export function AdminLoginForm() {
           </button>
         </form>
 
-        <div className="mt-6 pt-6 border-t border-stone-100 text-center text-xs font-medium text-[#596b5d]">
+        <div className="mt-6 pt-6 border-t border-[var(--line)] text-center text-xs font-medium text-[var(--muted-stone)]">
           <p>Protected System — Authorized Access Only</p>
           <p className="mt-0.5">Session state is server-validated and encrypted.</p>
         </div>

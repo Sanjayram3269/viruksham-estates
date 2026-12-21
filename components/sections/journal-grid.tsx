@@ -10,12 +10,23 @@ import { getAsset } from "@/lib/media/manifest";
 export async function JournalGrid() {
   const journalPosts = await getJournalPosts();
   const founderPhoto = getAsset("launch-photo-4");
+  const heroPhoto = getAsset("gopal-house-east-tambaram");
   const [featured, ...rest] = journalPosts;
 
   return (
     <div className="bg-[var(--ivory)] text-[var(--charcoal)]">
       <section className="relative isolate overflow-hidden bg-[#14261d] text-[var(--cream)]">
-        <div className="architecture-grid-light pointer-events-none absolute inset-0 opacity-70" aria-hidden="true" />
+        <Image
+          src={heroPhoto.src}
+          alt=""
+          aria-hidden="true"
+          fill
+          priority
+          sizes="100vw"
+          className="-z-10 object-cover object-right opacity-25"
+        />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#14261d] via-[#14261d]/92 to-[#14261d]/55" aria-hidden="true" />
+        <div className="architecture-grid-light pointer-events-none absolute inset-0 -z-10 opacity-70" aria-hidden="true" />
         <div className="pointer-events-none absolute -right-40 -top-48 h-[620px] w-[620px] rounded-full border border-white/10" aria-hidden="true" />
         <div className="pointer-events-none absolute -right-16 -top-24 h-[370px] w-[370px] rounded-full border border-white/10" aria-hidden="true" />
         <Container className="relative py-20 sm:py-24 lg:py-32">

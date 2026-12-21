@@ -4,8 +4,10 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "dev:local-dns": "node --import ./scripts/local-doh-resolver.mjs ./node_modules/next/dist/bin/next dev",
     "build": "next build",
     "start": "next start",
+    "start:local-dns": "node --import ./scripts/local-doh-resolver.mjs ./node_modules/next/dist/bin/next start",
     "lint": "eslint",
     "test:foundation": "node --experimental-strip-types --test tests/*.test.mjs",
     "check:supabase": "node --env-file=.env.local --experimental-strip-types scripts/check-supabase.mjs",

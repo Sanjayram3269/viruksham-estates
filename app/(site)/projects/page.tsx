@@ -1,10 +1,12 @@
 import { pageMetadata } from "@/lib/seo";
+import Image from "next/image";
 import { ArrowUpRight, Building2, Compass, Layers3 } from "lucide-react";
 import Link from "next/link";
 import { Container } from "@/components/ui/container";
 import { PublishedProjectGrid } from "@/components/projects/published-project-grid";
 import { CompanyMediaShowcase } from "@/components/projects/company-media-showcase";
 import { createClient } from "@/lib/supabase/server";
+import { getAsset } from "@/lib/media/manifest";
 
 export const metadata = pageMetadata(
   "Our Projects | Viruksham Estates",
@@ -21,11 +23,22 @@ export default async function ProjectsPage() {
     .order("display_order", { ascending: true });
 
   const projects = data ?? [];
+  const heroAsset = getAsset("commercial-complex-chitlapakkam");
 
   return (
     <div className="min-h-screen bg-[var(--ivory)]">
-      <section className="relative overflow-hidden bg-[#14261d] text-[var(--cream)]">
-        <div className="architecture-grid-light pointer-events-none absolute inset-0 opacity-70" aria-hidden="true" />
+      <section className="relative isolate overflow-hidden bg-[#14261d] text-[var(--cream)]">
+        <Image
+          src={heroAsset.src}
+          alt=""
+          aria-hidden="true"
+          fill
+          priority
+          sizes="100vw"
+          className="-z-10 object-cover object-center opacity-25"
+        />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#14261d] via-[#14261d]/90 to-[#14261d]/55" aria-hidden="true" />
+        <div className="architecture-grid-light pointer-events-none absolute inset-0 -z-10 opacity-70" aria-hidden="true" />
         <div className="pointer-events-none absolute -right-32 -top-40 h-[520px] w-[520px] rounded-full border border-white/10" aria-hidden="true" />
         <div className="pointer-events-none absolute -right-12 -top-20 h-[360px] w-[360px] rounded-full border border-white/10" aria-hidden="true" />
         <Container className="relative grid gap-10 py-16 sm:py-20 lg:grid-cols-[1fr_.7fr] lg:items-end lg:py-28">
