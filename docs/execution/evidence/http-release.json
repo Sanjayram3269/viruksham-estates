@@ -1,6 +1,6 @@
 {
   "base": "http://127.0.0.1:3001",
-  "date": "2026-12-21T17:38:27.565Z",
+  "date": "2026-12-21T18:51:37.931Z",
   "checks": [
     {
       "name": "Public availability",
@@ -161,6 +161,14 @@
       "status": 307,
       "passed": true,
       "redirect": "/admin/login?next=%2Fadmin%2Fjournal&error=unauthorized"
+    },
+    {
+      "name": "Protected route",
+      "path": "/admin/content",
+      "expected": 307,
+      "status": 307,
+      "passed": true,
+      "redirect": "/admin/login?next=%2Fadmin%2Fcontent&error=unauthorized"
     },
     {
       "name": "Anonymous read denied",

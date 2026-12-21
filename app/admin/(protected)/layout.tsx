@@ -19,6 +19,7 @@ const ACTIVE_NAV = [
   { href: "/admin/analytics", label: "Analytics", iconName: "analytics" },
   { href: "/admin/settings", label: "Settings", iconName: "settings" },
   { href: "/admin/journal", label: "Journal", iconName: "enquiries" },
+  { href: "/admin/content", label: "Content", iconName: "content" },
 ] as const;
 const LATER_NAV = [
   { label: "Construction services", icon: Hammer },

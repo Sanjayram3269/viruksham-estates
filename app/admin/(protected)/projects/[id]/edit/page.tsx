@@ -39,6 +39,7 @@ export default function AdminProjectEditPage() {
 
   useEffect(() => {
     if (!projectId) return;
+    let cancelled = false;
     fetch(`${window.location.origin}/api/admin/projects`, {
       method: "GET",
       credentials: "include",
@@ -48,17 +49,24 @@ export default function AdminProjectEditPage() {
         return res.json();
       })
       .then((data) => {
+        if (cancelled) return;
         const foundProject = (data.projects as readonly AdminProject[]).find(
           (p) => p.id === projectId
         );
         setProject(foundProject ?? null);
-        setLoading(false);
       })
       .catch((err) => {
+        if (cancelled) return;
         setError(
           err instanceof Error ? err.message : "Failed to fetch project"
         );
+      })
+      .finally(() => {
+        if (!cancelled) setLoading(false);
       });
+    return () => {
+      cancelled = true;
+    };
   }, [projectId]);
 
   const onSubmit = async (event: React.SubmitEvent<HTMLFormElement>) => {
@@ -135,7 +143,13 @@ export default function AdminProjectEditPage() {
         </div>
       )}
 
-      {!project && (
+      {loading && !project && (
+        <div role="status" className="py-8 text-center text-sm text-stone-600">
+          Loading project…
+        </div>
+      )}
+
+      {!loading && !project && (
         <div className="py-8 text-center">
           <h1 className="text-3xl font-bold tracking-tight text-stone-900">
             Project Not Found
@@ -299,7 +313,7 @@ export default function AdminProjectEditPage() {
                   <div className="relative">
                     <textarea
                       name="highlights"
-                      defaultValue={String(project?.highlights ?? "")}
+                      defaultValue={Array.isArray(project?.highlights) ? project.highlights.join(", ") : String(project?.highlights ?? "")}
                       rows={2}
                       placeholder="e.g. Gated community, 24/7 security, Landscaped gardens"
                       className="block w-full rounded-md border border-stone-300 pl-3 py-2 text-sm text-stone-900 placeholder-stone-400 focus:border-emerald-800 focus:outline-none focus:ring-1 focus:ring-emerald-800 resize-none"
@@ -314,7 +328,7 @@ export default function AdminProjectEditPage() {
                   <div className="relative">
                     <textarea
                       name="amenities"
-                      defaultValue={String(project?.amenities ?? "")}
+                      defaultValue={Array.isArray(project?.amenities) ? project.amenities.join(", ") : String(project?.amenities ?? "")}
                       rows={2}
                       placeholder="e.g. Swimming pool, Gym, Parking"
                       className="block w-full rounded-md border border-stone-300 pl-3 py-2 text-sm text-stone-900 placeholder-stone-400 focus:border-emerald-800 focus:outline-none focus:ring-1 focus:ring-emerald-800 resize-none"

@@ -8,7 +8,7 @@ async function check(name,path,expected,options={}){
 }
 for(const path of ['/','/about','/projects','/journal','/contact','/founder-journey','/robots.txt','/sitemap.xml','/opengraph-image'])await check('Public availability',path,200);
 for(const path of ['/projects/not-a-published-project','/journal/not-a-published-article'])await check('Unavailable content stays private',path,404);
-for(const path of ['/admin/dashboard','/admin/projects','/admin/projects/new','/admin/enquiries','/admin/followups','/admin/notifications','/admin/settings','/admin/analytics','/admin/journal'])await check('Protected route',path,307);
+for(const path of ['/admin/dashboard','/admin/projects','/admin/projects/new','/admin/enquiries','/admin/followups','/admin/notifications','/admin/settings','/admin/analytics','/admin/journal','/admin/content'])await check('Protected route',path,307);
 for(const path of ['/api/admin/projects','/api/admin/enquiries','/api/admin/operations','/api/admin/journal','/api/admin/projects/media'])await check('Anonymous read denied',path,401);
 for(const path of ['/api/admin/projects/actions','/api/admin/operations','/api/admin/journal','/api/admin/projects/media'])await check('Anonymous write denied',path,401,{method:'POST',body:'{}',headers:{'Content-Type':'application/json'}});
 const post=body=>({method:'POST',body:JSON.stringify(body),headers:{'Content-Type':'application/json','x-forwarded-for':runAddress}});

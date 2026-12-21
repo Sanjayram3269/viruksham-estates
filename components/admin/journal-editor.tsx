@@ -8,13 +8,18 @@ type Post = {
   content: string;
   category: string;
   author_name: string;
+  author_role?: string | null;
+  cover_media_url?: string | null;
   is_published: boolean;
 };
+const fieldClass = "mt-2 w-full border p-3";
 export function JournalEditor() {
   const [posts, setPosts] = useState<Post[]>([]);
   const [selected, setSelected] = useState<Post | null>(null);
   const [message, setMessage] = useState("");
+  const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
+  const [loading, setLoading] = useState(true);
   const load = useCallback(
     () =>
       fetch("/api/admin/journal")
@@ -22,13 +27,40 @@ export function JournalEditor() {
           const body = await response.json();
           if (!response.ok) throw new Error(body.error);
           setPosts(body.posts);
+          setError("");
         })
-        .catch((e) => setMessage(e.message)),
+        .catch((e) => setError(e.message))
+        .finally(() => setLoading(false)),
     [],
   );
   useEffect(() => {
     void load();
   }, [load]);
+
+  async function deleteSelected() {
+    if (!selected) return;
+    if (!window.confirm(`Delete “${selected.title}”? This cannot be undone.`)) return;
+    setBusy(true);
+    setError("");
+    setMessage("");
+    try {
+      const response = await fetch("/api/admin/journal", {
+        method: "DELETE",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ id: selected.id }),
+      });
+      const body = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(body.error || "Article could not be deleted.");
+      setSelected(null);
+      setMessage("Article deleted.");
+      await load();
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "Article could not be deleted.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
   return (
     <section className="mx-auto max-w-6xl">
       <p className="editorial-kicker">Editorial / approved content</p>
@@ -37,20 +69,41 @@ export function JournalEditor() {
         Write plain text, separated into paragraphs. Drafts stay private.
         Publish only approved company content.
       </p>
-      <div role="status">{message}</div>
+      {error && (
+        <div role="alert" className="mb-4 border border-red-300 bg-red-50 p-4 text-red-900">
+          {error}
+        </div>
+      )}
+      {message && (
+        <div role="status" className="mb-4 border border-green-300 bg-green-50 p-4">
+          {message}
+        </div>
+      )}
       <div className="mt-6 grid gap-6 lg:grid-cols-[.6fr_1.4fr]">
         <aside className="space-y-3">
           <button
-            className="border bg-white p-3"
-            onClick={() => setSelected(null)}
+            type="button"
+            className="w-full border bg-white p-3"
+            onClick={() => {
+              setSelected(null);
+              setMessage("");
+              setError("");
+            }}
           >
             New article
           </button>
+          {loading && <p role="status">Loading articles…</p>}
+          {!loading && posts.length === 0 && <p>No articles yet.</p>}
           {posts.map((post) => (
             <button
+              type="button"
               className="block w-full border bg-white p-4 text-left"
               key={post.id}
-              onClick={() => setSelected(post)}
+              onClick={() => {
+                setSelected(post);
+                setMessage("");
+                setError("");
+              }}
             >
               {post.title}
               <small className="mt-2 block">
@@ -65,7 +118,10 @@ export function JournalEditor() {
           onSubmit={async (e) => {
             e.preventDefault();
             setBusy(true);
-            const form = new FormData(e.currentTarget);
+            setMessage("");
+            setError("");
+            const formElement = e.currentTarget;
+            const form = new FormData(formElement);
             const values = Object.fromEntries(form);
             try {
               const response = await fetch("/api/admin/journal", {
@@ -84,7 +140,7 @@ export function JournalEditor() {
               setMessage("Article saved.");
               await load();
             } catch (e) {
-              setMessage(e instanceof Error ? e.message : "Save failed");
+              setError(e instanceof Error ? e.message : "Save failed");
             } finally {
               setBusy(false);
             }
@@ -96,6 +152,8 @@ export function JournalEditor() {
               "slug",
               "category",
               "author_name",
+              "author_role",
+              "cover_media_url",
               "excerpt",
               "content",
             ] as const
@@ -105,17 +163,30 @@ export function JournalEditor() {
               {["content", "excerpt"].includes(field) ? (
                 <textarea
                   name={field}
-                  required
+                  required={field !== "author_role"}
                   rows={field === "content" ? 15 : 3}
                   defaultValue={selected?.[field] || ""}
-                  className="mt-2 w-full border p-3"
+                  className={fieldClass}
                 />
               ) : (
                 <input
                   name={field}
-                  required
+                  required={
+                    field !== "author_role" &&
+                    field !== "cover_media_url"
+                  }
+                  type={field === "cover_media_url" ? "url" : "text"}
                   defaultValue={selected?.[field] || ""}
-                  className="mt-2 w-full border p-3"
+                  placeholder={
+                    field === "cover_media_url"
+                      ? "Optional HTTPS image URL or site path"
+                      : field === "slug"
+                        ? "lowercase-words-with-hyphens"
+                        : field === "author_role"
+                          ? "Optional, e.g. Founder"
+                          : undefined
+                  }
+                  className={fieldClass}
                 />
               )}
             </label>
@@ -132,12 +203,24 @@ export function JournalEditor() {
             <input type="checkbox" name="approved" /> I confirm the content and
             attribution are approved for publication.
           </label>
-          <button
-            disabled={busy}
-            className="rounded bg-[#174f35] px-5 py-3 text-white"
-          >
-            {busy ? "Saving…" : "Save article"}
-          </button>
+          <div className="flex flex-wrap gap-3">
+            <button
+              disabled={busy}
+              className="rounded bg-[#174f35] px-5 py-3 text-white disabled:opacity-50"
+            >
+              {busy ? "Saving…" : "Save article"}
+            </button>
+            {selected && (
+              <button
+                type="button"
+                disabled={busy}
+                onClick={() => void deleteSelected()}
+                className="rounded border border-red-300 px-5 py-3 text-red-800 hover:bg-red-50 disabled:opacity-50"
+              >
+                Delete article
+              </button>
+            )}
+          </div>
         </form>
       </div>
     </section>

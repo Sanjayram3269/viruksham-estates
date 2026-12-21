@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { LayoutDashboard, Building2, MessageSquare, Bell, CalendarDays, Settings, ChartNoAxesCombined } from "lucide-react";
+import { LayoutDashboard, Building2, MessageSquare, Bell, CalendarDays, Settings, ChartNoAxesCombined, Layers } from "lucide-react";
 
 const icons = {
   overview: LayoutDashboard,
@@ -12,6 +12,7 @@ const icons = {
   followups: CalendarDays,
   settings: Settings,
   analytics: ChartNoAxesCombined,
+  content: Layers,
 } as const;
 
 type AdminNavLinkProps = {

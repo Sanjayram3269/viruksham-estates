@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState } from "react";
 import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
@@ -11,10 +11,6 @@ export default function AdminProjectCreatePage() {
   const router = useRouter();
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
-
-  useEffect(() => {
-    // Admin status is checked via API route; initialize form state
-  }, []);
 
   const onSubmit = async (event: React.SubmitEvent<HTMLFormElement>) => {
     event.preventDefault();
@@ -34,9 +30,6 @@ export default function AdminProjectCreatePage() {
           },
           body: JSON.stringify({
             ...formData,
-            slug: typeof formData.slug === "string" && formData.slug.trim()
-              ? formData.slug
-              : String(formData.title ?? ""),
             is_published: formData.is_published === "true",
             display_order: Number(formData.display_order ?? 0),
             highlights: String(formData.highlights ?? ""),
@@ -143,6 +136,7 @@ export default function AdminProjectCreatePage() {
             <div className="relative">
               <select
                 name="category"
+                required
                 className="block w-full rounded-md border border-stone-300 pl-3 py-2 text-sm text-stone-900 placeholder-stone-400 focus:border-emerald-800 focus:outline-none focus:ring-1 focus:ring-emerald-800"
               >
                 <option value="">Select category</option>
@@ -163,6 +157,7 @@ export default function AdminProjectCreatePage() {
             <div className="relative">
               <select
                 name="status"
+                required
                 className="block w-full rounded-md border border-stone-300 pl-3 py-2 text-sm text-stone-900 placeholder-stone-400 focus:border-emerald-800 focus:outline-none focus:ring-1 focus:ring-emerald-800"
               >
                 <option value="">Select status</option>
@@ -218,6 +213,7 @@ export default function AdminProjectCreatePage() {
               <textarea
                 rows={3}
                 name="description"
+                required
                 placeholder="Describe the project highlights and features..."
                 className="block w-full rounded-md border border-stone-300 pl-3 py-2 text-sm text-stone-900 placeholder-stone-400 focus:border-emerald-800 focus:outline-none focus:ring-1 focus:ring-emerald-800 resize-none"
               />

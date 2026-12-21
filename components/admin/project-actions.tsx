@@ -5,9 +5,11 @@ import { useState } from "react";
 export function ProjectActions({
   id,
   archived,
+  onChanged,
 }: {
   id: string;
   archived?: boolean;
+  onChanged?: () => void;
 }) {
   const [message, setMessage] = useState("");
   const [busy, setBusy] = useState(false);
@@ -26,8 +28,9 @@ export function ProjectActions({
       if (action === "duplicate")
         router.push(`/admin/projects/${data.project.id}/edit`);
       else {
-        setMessage("Saved. Refresh the project list to see the latest state.");
+        setMessage(action === "archive" ? "Project archived and unpublished." : "Project restored as a draft.");
         router.refresh();
+        onChanged?.();
       }
     } catch (e) {
       setMessage(e instanceof Error ? e.message : "Action failed");
