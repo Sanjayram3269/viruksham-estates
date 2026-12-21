@@ -1,6 +1,6 @@
 {
   "base": "http://127.0.0.1:3001",
-  "date": "2026-12-20T18:55:58.521Z",
+  "date": "2026-12-21T16:54:07.241Z",
   "checks": [
     {
       "name": "Public availability",
@@ -96,7 +96,7 @@
       "expected": 307,
       "status": 307,
       "passed": true,
-      "redirect": "/admin/login?next=%2Fadmin%2Fdashboard"
+      "redirect": "/admin/login?next=%2Fadmin%2Fdashboard&error=unauthorized"
     },
     {
       "name": "Protected route",
@@ -104,7 +104,7 @@
       "expected": 307,
       "status": 307,
       "passed": true,
-      "redirect": "/admin/login?next=%2Fadmin%2Fprojects"
+      "redirect": "/admin/login?next=%2Fadmin%2Fprojects&error=unauthorized"
     },
     {
       "name": "Protected route",
@@ -112,7 +112,7 @@
       "expected": 307,
       "status": 307,
       "passed": true,
-      "redirect": "/admin/login?next=%2Fadmin%2Fprojects%2Fnew"
+      "redirect": "/admin/login?next=%2Fadmin%2Fprojects%2Fnew&error=unauthorized"
     },
     {
       "name": "Protected route",
@@ -120,7 +120,7 @@
       "expected": 307,
       "status": 307,
       "passed": true,
-      "redirect": "/admin/login?next=%2Fadmin%2Fenquiries"
+      "redirect": "/admin/login?next=%2Fadmin%2Fenquiries&error=unauthorized"
     },
     {
       "name": "Protected route",
@@ -128,7 +128,7 @@
       "expected": 307,
       "status": 307,
       "passed": true,
-      "redirect": "/admin/login?next=%2Fadmin%2Ffollowups"
+      "redirect": "/admin/login?next=%2Fadmin%2Ffollowups&error=unauthorized"
     },
     {
       "name": "Protected route",
@@ -136,7 +136,7 @@
       "expected": 307,
       "status": 307,
       "passed": true,
-      "redirect": "/admin/login?next=%2Fadmin%2Fnotifications"
+      "redirect": "/admin/login?next=%2Fadmin%2Fnotifications&error=unauthorized"
     },
     {
       "name": "Protected route",
@@ -144,7 +144,7 @@
       "expected": 307,
       "status": 307,
       "passed": true,
-      "redirect": "/admin/login?next=%2Fadmin%2Fsettings"
+      "redirect": "/admin/login?next=%2Fadmin%2Fsettings&error=unauthorized"
     },
     {
       "name": "Protected route",
@@ -152,7 +152,7 @@
       "expected": 307,
       "status": 307,
       "passed": true,
-      "redirect": "/admin/login?next=%2Fadmin%2Fanalytics"
+      "redirect": "/admin/login?next=%2Fadmin%2Fanalytics&error=unauthorized"
     },
     {
       "name": "Protected route",
@@ -160,7 +160,7 @@
       "expected": 307,
       "status": 307,
       "passed": true,
-      "redirect": "/admin/login?next=%2Fadmin%2Fjournal"
+      "redirect": "/admin/login?next=%2Fadmin%2Fjournal&error=unauthorized"
     },
     {
       "name": "Anonymous read denied",

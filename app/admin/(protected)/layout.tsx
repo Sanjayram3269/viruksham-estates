@@ -31,8 +31,14 @@ const LATER_NAV = [
 ];
 
 async function ProtectedAdminShell({ children }: { children: React.ReactNode }) {
-  const { profile, isAdmin } = await getAdminUser();
-  if (!isAdmin || !profile) redirect("/admin/login?error=unauthorized");
+  const { profile, isAdmin, errorCode } = await getAdminUser();
+  if (!isAdmin || !profile) {
+    redirect(
+      errorCode === "unavailable"
+        ? "/admin/login?error=unavailable"
+        : "/admin/login?error=unauthorized",
+    );
+  }
 
   return (
     <div className="min-h-screen bg-[#f8f9f2] text-[#172c20] md:flex">

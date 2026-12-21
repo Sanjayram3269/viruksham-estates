@@ -4,6 +4,8 @@ import { useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
 import { getSafeRedirectPath } from "@/lib/auth/redirect";
+import { executeAdminLogin } from "@/lib/auth/login";
+import { AUTH_REQUEST_TIMEOUT_MS } from "@/lib/auth/timeout";
 import { Shield, Lock, Mail, AlertCircle, Loader2 } from "lucide-react";
 
 export function AdminLoginForm() {
@@ -38,50 +40,26 @@ export function AdminLoginForm() {
 
     try {
       const supabase = createClient();
-      const { data, error: authError } = await supabase.auth.signInWithPassword({
-        email: trimmedEmail,
-        password,
-      });
-
-      if (authError) {
-        setError(authError.message || "Invalid credentials. Please try again.");
-        setIsLoading(false);
-        return;
-      }
-
-      if (!data.user) {
-        setError("Authentication failed. No session established.");
-        setIsLoading(false);
-        return;
-      }
-
-      // Check profile role client-side for immediate user feedback (middleware and server layout also enforce this)
-      const { data: profile } = await supabase
-        .from("profiles")
-        .select("role")
-        .eq("id", data.user.id)
-        .maybeSingle();
-
-      const isAdmin =
-        profile && (profile.role === "admin" || profile.role === "superadmin");
-
-      if (!isAdmin) {
-        // Sign out invalid user session immediately
-        await supabase.auth.signOut();
-        setError(
-          "Access Denied: Your account does not hold administrator privileges."
-        );
-        setIsLoading(false);
-        return;
-      }
-
-      // Redirect to target path and refresh server components
-      router.push(targetPath);
-      router.refresh();
-    } catch (err) {
-      setError(
-        err instanceof Error ? err.message : "An unexpected error occurred."
+      const result = await executeAdminLogin(
+        supabase as unknown as Parameters<typeof executeAdminLogin>[0],
+        { email: trimmedEmail, password },
+        { timeoutMs: AUTH_REQUEST_TIMEOUT_MS }
       );
+
+      if (!result.ok) {
+        setError(result.message);
+        return;
+      }
+
+      // Redirect to target path and refresh server components.
+      // The proxy and server layout re-check the session and profiles.role.
+      router.replace(targetPath);
+      router.refresh();
+    } catch {
+      setError(
+        "Sign-in failed unexpectedly. Please check your connection and try again."
+      );
+    } finally {
       setIsLoading(false);
     }
   }
@@ -96,6 +74,18 @@ export function AdminLoginForm() {
             <p className="font-semibold">Access Denied</p>
             <p className="mt-0.5 text-amber-700">
               Your account does not have administrator privileges required to access the admin portal.
+            </p>
+          </div>
+        </div>
+      )}
+
+      {queryError === "unavailable" && !error && (
+        <div className="mb-6 rounded-md border border-red-200 bg-red-50 p-4 text-xs text-red-900 flex items-start gap-3">
+          <AlertCircle className="h-4 w-4 text-red-600 shrink-0 mt-0.5" />
+          <div>
+            <p className="font-semibold">Authentication Service Unavailable</p>
+            <p className="mt-0.5 text-red-700">
+              Your session could not be verified because the authentication service did not respond. Check your connection and try again.
             </p>
           </div>
         </div>
