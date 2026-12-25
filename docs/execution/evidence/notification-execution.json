@@ -2,22 +2,22 @@
   "engine": "PGlite PostgreSQL (isolated in-memory test DB, not deployed Supabase)",
   "newEnquiryExecution": {
     "failed": 0,
-    "run_id": "f8316805-a53c-44ab-b741-49ff64adf20e",
-    "delivered": 2
+    "run_id": "14bb0b5f-3215-40b8-9982-ae0148760f34",
+    "delivered": 4
   },
   "followupExecution": {
     "failed": 0,
-    "run_id": "95b0e15f-bbb6-4f3c-ae46-7cc086528040",
+    "run_id": "a3c1e45a-96ff-4889-97d6-ab78f4d71491",
     "delivered": 2
   },
   "retryFailure": {
     "failed": 1,
-    "run_id": "8790829c-9baf-47bf-bbb6-a0b5a042d7b1",
+    "run_id": "10c008df-1ab3-4468-91fc-8709fb8ccb60",
     "delivered": 0
   },
   "recoveredExecution": {
     "failed": 0,
-    "run_id": "9eab252d-f115-4212-92fb-5859111b7173",
+    "run_id": "9743a15d-c08b-4604-a092-655374013c7c",
     "delivered": 1
   },
   "auditRollbackVerified": true,
@@ -36,6 +36,14 @@
       "title": "Enquiry awaiting contact"
     },
     {
+      "category": "DAILY_SUMMARY",
+      "title": "Daily activity"
+    },
+    {
+      "category": "WEEKLY_SUMMARY",
+      "title": "Weekly activity"
+    },
+    {
       "category": "ENQUIRY_UPDATED",
       "title": "ENQUIRY UPDATED"
     },
@@ -50,19 +58,11 @@
     {
       "category": "SYSTEM_HEALTH",
       "title": "Notification needs attention"
-    },
-    {
-      "category": "DAILY_SUMMARY",
-      "title": "Daily activity"
-    },
-    {
-      "category": "WEEKLY_SUMMARY",
-      "title": "Weekly activity"
     }
   ],
   "runs": [
     {
-      "delivered": 2,
+      "delivered": 4,
       "failed": 0
     },
     {
@@ -114,7 +114,7 @@
       "failed": 0
     },
     {
-      "delivered": 2,
+      "delivered": 0,
       "failed": 0
     },
     {

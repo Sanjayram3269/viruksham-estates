@@ -47,9 +47,74 @@ Copy the required Supabase URL and publishable key into an ignored local .env.lo
 
 The ordered Supabase migrations live in supabase/migrations. Apply them with the Supabase CLI using the intended linked project and review the migration plan before applying schema or permission changes. Provision administrators through the checked-in safe provisioning snippet; there is no public admin sign-up.
 
+For local development, start the local stack with `npx supabase start` and apply pending local migrations with `npx supabase migration up --local`. Do not run `supabase db reset` against any database that holds data you need.
+
+## Testing
+
+There are two groups of tests. Both live in `tests/*.test.mjs`.
+
+### Unit and source tests
+
+These need no running services: schema source checks, validation tests, auth unit tests, SEO checks and the in-memory PGlite database tests. They run in any Node.js 22 environment:
+
+```bash
+node --experimental-strip-types --test tests/admin-auth.test.mjs
+node --experimental-strip-types --test tests/operations-database.test.mjs
+```
+
+`npm run test:foundation` runs all test files. It needs the live test environment below, because the integration tests must not silently skip.
+
+### Live integration tests
+
+These need a running local Supabase stack and a running application server:
+
+- `tests/schema-integration.test.mjs` runtime suite — live RLS, consent, audit and ownership checks.
+- `tests/admin-projects-api.test.mjs` — live admin project API against the running app.
+
+Prerequisite: `npx supabase start` with migrations applied locally. Use only local or disposable test credentials. Never point these variables at staging or production.
+
+Required environment variables:
+
+| Variable | Purpose |
+|---|---|
+| `NEXT_PUBLIC_SUPABASE_URL` | Local API URL, for example `http://127.0.0.1:54321` |
+| `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | Local `sb_publishable_...` key from `npx supabase status -o env` |
+| `NEXT_PUBLIC_SITE_URL` | `http://127.0.0.1:3000` |
+| `SUPABASE_SERVICE_ROLE_KEY` | Local service-role key, server-side only |
+| `TEST_SUPABASE_URL` | Local API URL, same as `NEXT_PUBLIC_SUPABASE_URL` |
+| `TEST_SUPABASE_ANON_KEY` | Local anon/publishable key |
+| `TEST_SUPABASE_SERVICE_KEY` | Local service-role key |
+| `TEST_SUPABASE_ISOLATED` | Must be `true`; enables runtime integration tests |
+| `TEST_APP_URL` | `http://127.0.0.1:3000`; must point to the running app |
+| `TEST_ADMIN_EMAIL`, `TEST_ADMIN_PASSWORD` | Disposable local admin user with an `admin` profile |
+| `TEST_NONADMIN_EMAIL`, `TEST_NONADMIN_PASSWORD` | Disposable local customer user |
+| `APP_INTEGRATION_TEST_MODE` | Must be `true` on the app server for the admin API test |
+
+Start the app with `APP_INTEGRATION_TEST_MODE=true` and the same local Supabase values. When a required integration variable is missing, the runtime and API tests report `SKIP` with a `BLOCKED` reason instead of passing. CI treats any skipped test as a failure.
+
+### Sequential test run
+
+Run the test files one at a time. Live tests share the same local database and rate-limit buckets, so parallel runs can interfere:
+
+```bash
+for f in tests/*.test.mjs; do
+  node --experimental-strip-types --test "$f" || exit 1
+done
+```
+
+### Lint status
+
+`npm run lint` runs repository-wide ESLint. The repository currently has known pre-existing lint debt, so run lint on changed files as the required check:
+
+```bash
+npx eslint path/to/changed-file.ts
+```
+
+Do not report repository-wide lint as clean while this debt remains. Do not add new lint errors.
+
 ## Verification notes
 
-The premium refresh has been committed to branch feat/premium-estate-experience for review. A local npm run lint, npm run build, and relevant API/foundation tests still need to be run against this branch before merge. Some database integration tests require their local Supabase test environment.
+The earlier premium refresh was committed on branch feat/premium-estate-experience. Current Phase 0–5 local verification results are in `ACCELERATED_DELIVERY_STATUS.md`, `BACKEND_VERIFICATION_REPORT.md`, and `PHASE_0_TO_5_CLOSURE_MATRIX.md`. Hosted staging verification is still blocked pending a database pooler connection and approval.
 
 ## Production checklist
 

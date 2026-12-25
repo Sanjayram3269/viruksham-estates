@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createClient } from "@/lib/supabase/server";
+import { createAdminClient, isAdminConfigured } from "@/lib/supabase/admin";
 import { enquirySchema } from "@/lib/validations/enquiry";
 import { consumeEnquiryLimit } from "@/lib/enquiries/rate-limit";
 import { createHash } from "node:crypto";
@@ -47,14 +48,15 @@ export async function POST(request: NextRequest) {
   if (values.website) return NextResponse.json({ error: "Please leave the website field empty." }, { status: 422 });
 
   try {
-    const supabase = await createClient();
+    const publicClient = await createClient();
     let projectId: string | null = null;
     if (values.projectSlug) {
-      const { data: project } = await supabase.from("projects").select("id").eq("slug", values.projectSlug).eq("is_published", true).maybeSingle();
+      const { data: project } = await publicClient.from("projects").select("id").eq("slug", values.projectSlug).eq("is_published", true).maybeSingle();
       if (!project) return NextResponse.json({ error: "Please select a currently published project." }, { status: 422 });
       projectId = project.id;
     }
-    const { error } = await supabase.from("enquiries").insert({
+
+    const enquiryRow = {
       name: values.name.trim(),
       email: values.email.trim().toLowerCase(),
       phone: values.phone.trim(),
@@ -64,12 +66,47 @@ export async function POST(request: NextRequest) {
       enquiry_type: values.enquiryType,
       preferred_contact: values.preferredContact,
       consent: values.consent,
-    });
+    };
 
-    if (error) {
+    if (!isAdminConfigured()) {
+      // Without the service-role key we can still accept the enquiry through RLS,
+      // but we cannot read the inserted id to link a consent record.
+      const { error } = await publicClient.from("enquiries").insert(enquiryRow);
+      if (error) {
+        return NextResponse.json({
+          error: "Your enquiry could not be submitted right now. Please try again or contact our team.",
+        }, { status: 500 });
+      }
+      return NextResponse.json({ success: true, message: "Thank you. Your enquiry has been received." }, { status: 201 });
+    }
+
+    // Insert with the server-side service client so the enquiry id can be read
+    // to record the linked consent row. Database triggers still validate input,
+    // rate limits and archived-project rules.
+    const db = createAdminClient();
+
+    const { data: inserted, error } = await db.from("enquiries").insert(enquiryRow).select("id").single();
+
+    if (error || !inserted) {
       return NextResponse.json({
         error: "Your enquiry could not be submitted right now. Please try again or contact our team.",
       }, { status: 500 });
+    }
+
+    // Consent recorded on submission is TRANSACTIONAL for the preferred channel.
+    // Marketing consent is never inferred from an enquiry form submission.
+    const consentChannel = values.preferredContact === "WHATSAPP" ? "WHATSAPP" : "EMAIL";
+    const { error: consentError } = await db.from("consent_records").insert({
+      customer_id: null,
+      enquiry_id: inserted.id,
+      channel: consentChannel,
+      purpose: "TRANSACTIONAL",
+      status: "GRANTED",
+      source: "enquiry_form",
+      wording_version: "v1.0",
+    });
+    if (consentError) {
+      console.error("[enquiries] Consent record could not be stored:", consentError.message);
     }
 
     return NextResponse.json({ success: true, message: "Thank you. Your enquiry has been received." }, { status: 201 });

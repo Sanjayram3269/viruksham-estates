@@ -1,0 +1,29 @@
+-- =============================================================================
+-- Migration 021: Project Customer Access
+-- Viruksham Estates — Phase 5 Customer Portal M5
+-- Depends on: 003_public_content.sql, 005_crm.sql, 007_rls.sql
+-- =============================================================================
+
+-- INTENTIONAL NO-OP MIGRATION
+-- This migration documents that customer access to published projects is already
+-- handled by existing RLS policies from migration 007:
+--
+-- 1. "Public can read published projects" — allows anon/authenticated to read
+--    published projects (is_published = true). Customers access via this policy.
+-- 2. "Public can read media of published projects" — allows reading media of
+--    published projects.
+-- 3. "Public can read units of published projects" — allows reading units of
+--    published projects.
+--
+-- No additional schema changes, policies, or functions are needed.
+-- If customer-specific project access features are required in the future
+-- (e.g., customer-specific document access, personalized project views),
+-- they should be implemented in a NEW migration, not by modifying this one.
+--
+-- This migration is intentionally kept as a documented no-op to preserve
+-- migration numbering continuity. It does not modify any database objects.
+
+-- No schema changes
+-- No policy changes
+-- No function changes
+-- No data changes

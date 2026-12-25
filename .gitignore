@@ -41,6 +41,62 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+# database backups and dumps (never commit)
+*.dump
+*.sql.bak
+backup_*.sql
+*_pre-migration.sql
+viruksham-staging-pre-migration.sql
+
+# local-only helper scripts (may contain test credentials or staging targets)
+/scripts/admin-crud-tests.mjs
+/scripts/admin-crud-v2.mjs
+/scripts/admin-workflow-part1.mjs
+/scripts/admin-workflow-part2.mjs
+/scripts/admin-workflow-tests.mjs
+/scripts/create-staging-test-users.mjs
+/scripts/final-three-tests.mjs
+/scripts/phase5-isolation-test.mjs
+/scripts/phase5-task1-test.mjs
+/scripts/start-staging-dev.mjs
+
+# local/staging demo seed data (not a required deliverable)
+supabase/seeds/phase5_demo_data.sql
+
+# failed or duplicate QA screenshots (not published evidence)
+docs/product/screenshots/journal-404.png
+docs/product/screenshots/project-detail-desktop.png
+docs/product/screenshots/about-final.png
+docs/product/screenshots/about-mobile.png
+docs/product/screenshots/journal-listing-final.png
+docs/product/screenshots/journal-mobile.png
+
+# duplicate launch-photo copies (original files live in public/viruksham-asset/)
+public/images/viruksham/
+
+# superseded pre-closure reports that contradict final closure state
+DATABASE_CONNECTION_DIAGNOSIS.md
+DATABASE_INTEGRATION_STATUS.md
+FINAL_OWNERSHIP_VERIFICATION_REPORT.md
+FINAL_PRE_DEPLOYMENT_REPORT.md
+FINAL_PRODUCTION_DECISION.md
+FINAL_STAGING_VERIFICATION.md
+FINAL_SUMMARY.md
+FINAL_VERIFICATION_REPORT.md
+IMPLEMENTATION_STATUS.md
+NEXT_IMPLEMENTATION_TASKS.md
+PHASE4_BACKEND_AUDIT.md
+PHASE5_COMPLETION_REPORT.md
+PHASE5_EXECUTION_READINESS.md
+PHASE5_IMPLEMENTATION_STATUS.md
+PHASE5_REMAINING_TASKS.md
+PHASE5_TEST_REPORT.md
+STAGING_CONNECTION_VALIDATION.md
+STAGING_MIGRATION_EXECUTION_PLAN.md
+docs/product/PHASE_4_STAGING_READINESS_REVIEW.md
+docs/product/PHASE_4_FINAL_READINESS_AND_STAGING_PLAN.md
+docs/redesign-v2/MIGRATION_008_HARDENING_AND_REHEARSAL.md
+
 # supabase local CLI temporary state
 supabase/.temp/
 supabase/.branches/
